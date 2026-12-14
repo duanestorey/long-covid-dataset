@@ -1,5 +1,7 @@
 # 2025-10-05 Amatica Health whole blood RNA-seq
 
+> **Independent analysis.** Amatica Health supplied the raw sequencing reads (FASTQ). Everything in this folder (alignment, quantification, pathway scores, cell-type estimates, repertoire and other results) comes from the patient's own processing of those reads, described below. It is not supplied, reviewed or endorsed by Amatica Health.
+
 ## Sample
 - **Collection date:** 2025-10-05
 - **Sample type:** whole blood
