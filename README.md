@@ -103,6 +103,14 @@ The source documents (PDFs in Spanish, English, Polish, Bulgarian and Catalan) w
 
 **Original documents and raw sequencing data** are held privately and may be made available to researchers on request: [open a data request](https://github.com/duanestorey/long-covid-dataset/issues/new/choose) or get in touch through [duanestorey.com](https://duanestorey.com).
 
+## Supporting this work
+
+Building this dataset has cost the patient about €20,000 in lab tests, sequencing and medical reports, plus countless hours collecting, translating and processing the results. If you'd like to help offset past and future costs, and help add new data for researchers, you can [sponsor this work on GitHub](https://github.com/sponsors/duanestorey).
+
+Sponsorship is a contribution, not a purchase. It does not grant commercial-use rights (those still need separate written permission; see [License and terms of use](#license-and-terms-of-use)), and it does not influence what is tested, what is published, or how the data is processed. The data stays freely available under the same license either way.
+
+Collaboration is just as welcome: if you can run an assay or an analysis, or are interested in the raw data, [open an issue](https://github.com/duanestorey/long-covid-dataset/issues/new/choose).
+
 ## Contact
 
 Questions, corrections, collaboration, data or commercial-use requests: [open an issue](https://github.com/duanestorey/long-covid-dataset/issues/new/choose) or get in touch through [duanestorey.com](https://duanestorey.com).
