@@ -1,6 +1,6 @@
 # Examples
 
-Runnable DuckDB queries showing how to use the lab results and RNA-seq data **together**. Each file is self-contained and uses the ready-made views in `data/longcovid.duckdb` (defined in [`data/views.sql`](../data/views.sql)).
+Runnable DuckDB queries showing how to use the lab results, RNA-seq and wearable data **together**. Each file is self-contained and uses the ready-made views in `data/longcovid.duckdb` (defined in [`data/views.sql`](../data/views.sql) and, for wearables, [`data/views_wearables.sql`](../data/views_wearables.sql)).
 
 ```sh
 # from the repository root
@@ -24,6 +24,10 @@ duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql
 | [`08_sars_cov2_persistence.sql`](08_sars_cov2_persistence.sql) | Persistent SARS-CoV-2 antigen keeps the immune system engaged | Spike/N IgG, IgM and SARS-CoV-2-specific T-cell/NK responses with the interferon-stimulated gene score |
 | [`09_cortisol_response.sql`](09_cortisol_response.sql) | Low or blunted cortisol | Morning serum cortisol with glucocorticoid-responsive genes (`TSC22D3`/GILZ, `FKBP5`, `DUSP1`, `PER1`…) |
 | [`10_herv_expression.sql`](10_herv_expression.sql) | Endogenous retroviruses (HERV-W, HERV-K) are reactivated | HERV loci and ERV families over time with CRP and serum IL-6 |
+| [`13_wearables_basics.sql`](13_wearables_basics.sql) | *Wearables:* what the watches recorded | Coverage per device; monthly resting HR, HRV and sleep; the year before vs after the infection (same Garmin); daily HR profile; a hypnogram; an ECG trace |
+| [`14_wearables_with_labs.sql`](14_wearables_with_labs.sql) | Sleep, resting HR and HRV move with inflammation and blood counts | Sleep the night before each draw with CRP, IL-6, WBC and lymphocytes; 7-day watch data vs CRP; correlations; the week before each RNA-seq sample |
+| [`15_wearables_treatment_periods.sql`](15_wearables_treatment_periods.sql) | Treatments and illness phases show up in heart rate, HRV and sleep | Before infection, acute phase, the 2026 antiviral protocol and bisoprolol, with weekly CRP and IL-6 |
+| [`16_activity_vitals_with_labs.sql`](16_activity_vitals_with_labs.sql) | Activity falls after infection; exertion precedes crashes; breathing and temperature rise with inflammation | Daily steps by year; the 3 days after big-activity days; the night before each draw (respiratory rate, SpO2, wrist temperature) with CRP, IL-6 and WBC; nights with raised wrist temperature and CRP that week |
 | [`12_everything_at_once.sql`](12_everything_at_once.sql) | *Showcase:* what DuckDB can do | ~30 features per RNA sample (antiviral/OAS genes, cytokines, ISG and glucocorticoid scores, pathways, TCR clonality, HERVs, mitochondria, cell estimates) with the nearest labs via ASOF JOIN, change since previous sample, within-provider z-scores, and an RNA × labs correlation matrix. ~1 M rows in ~0.4 s |
 
 ## Views used
@@ -42,6 +46,12 @@ duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql
 | `rna_te`, `rna_te_families` | Transposable elements incl. endogenous retroviruses, per element and per family |
 | `rna_isg_score` | Interferon-stimulated gene score per sample (mean log2 TPM+1 of six ISGs) |
 | `rna_lab_pairs` | Every RNA sample paired with every lab result drawn within 3 days |
+| `wearable_daily`, `wearable_hr_hourly`, `wearable_hrv` | Watch heart rate (daily and hourly), resting HR and HRV readings |
+| `wearable_sleep`, `wearable_sleep_stages` | Sleep per night (duration, core/deep/REM/awake) and every stage segment |
+| `wearable_ecg`, `wearable_ecg_samples` | Apple Watch ECG recordings and their 512 Hz waveforms |
+| `wearable_lab_days` | Each lab draw date with the 7-day resting HR and HRV before it |
+| `wearable_activity`, `wearable_activity_hourly` | Steps, active energy and exercise minutes per day and hour |
+| `wearable_respiratory_rate`, `wearable_spo2`, `wearable_wrist_temp`, `wearable_nightly_vitals` | Breathing, blood oxygen and wrist temperature during sleep; one row per night with all of them |
 
 ## Things to keep in mind
 - **Compare RNA samples within a provider.** Amatica and Novogene sequenced whole blood (ribo-depleted); Plasmidsaurus sequenced PBMC (poly-A, which excludes neutrophils). Across providers, use ranks or batch-aware methods.

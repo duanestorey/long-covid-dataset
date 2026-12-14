@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and include the release version you used."
 type: dataset
-version: "1.0.0"
+version: "2.0.0"
 date-released: "2026-12-14"
-title: "Long COVID patient data release: one patient's medical records (2020–2026)"
+title: "Long COVID patient data release: one patient's medical records, RNA-seq and wearable data (2020–2026)"
 authors:
   - family-names: Storey
     given-names: Duane
@@ -19,8 +19,13 @@ keywords:
   - HLA
   - RNA-seq
   - transcriptomics
+  - wearables
+  - heart rate variability
+  - sleep
+  - ECG
 abstract: >-
   Structured English records of one long COVID patient's laboratory results, imaging and
   clinical reports from Spain, Canada, Poland and Bulgaria (2020–2026), with harmonised
   analyte identifiers, standard units and per-test trends, plus processed blood RNA-seq from
-  14 timepoints (omics/rna-seq/, indexed in DATASETS.md).
+  14 timepoints (omics/rna-seq/, indexed in DATASETS.md) and wearable data (heart rate and
+  sleep 2021–2026, HRV and single-lead ECGs 2024–2026; wearables/).

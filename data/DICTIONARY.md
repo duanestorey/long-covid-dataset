@@ -59,6 +59,27 @@ One row per result printed on a source document.
 | `sections[]` | Faithful English translations of the clinical text (history, findings, impression, plan…). Clinicians appear as roles; `[redacted]` marks text the patient chose to withhold. |
 | `quality_notes[]` | Known problems in the source: wrong sex recorded, implausible units, lab labelling errors, unit mix-ups, ambiguous dates. Values are never changed; these notes explain how to read them. |
 
+## Wearable views (`data/longcovid.duckdb`)
+
+Defined in [`data/views_wearables.sql`](views_wearables.sql), separately from the lab and RNA-seq views, over the files in [`wearables/`](../wearables/README.md). Times are local wall-clock time (no UTC offset). `device` is `garmin_instinct2`, `apple_watch_ultra2` or `apple_watch_ultra4`: **compare within one device**.
+
+| View | One row per | Columns |
+|---|---|---|
+| `wearable_daily` | day × device | `resting_hr` (watch's daily estimate, bpm), `hr_mean` / `hr_min` / `hr_max` (from raw samples), `hours_with_hr` (hours with any HR data; low = watch off), `hrv_sdnn_mean` (ms, Apple only), `hrv_n` (HRV readings that day) |
+| `wearable_hr_hourly` | local hour × device | `date`, `hour` (0–23), `hr_mean`, `hr_min`, `hr_max`, `n_samples` |
+| `wearable_hrv` | HRV reading | `local_time`, `device`, `hrv_sdnn_ms` (Apple SDNN; not comparable to Holter RMSSD) |
+| `wearable_lab_days` | lab date × device | `lab_date`, `resting_hr_7d`, `hrv_sdnn_7d` (means over the 7 days up to the draw), `days_with_data` |
+| `wearable_sleep` | night × device | `night` (wake-up date), `sleep_start`, `sleep_end` (local), `total_sleep_h`, `core_h` (light), `deep_h`, `rem_h`, `asleep_unstaged_h` (sleep without stages; Garmin before 2023-09-12), `awake_h`, `in_bed_h` (Garmin only) |
+| `wearable_sleep_stages` | sleep-stage segment | `start`, `end` (local), `stage` (`core`, `deep`, `rem`, `awake`, `asleep_unstaged`, `in_bed`), `device`, `minutes` |
+| `wearable_activity` | day | `steps`, `active_energy_kj`, `exercise_min` (Apple only, from 2024-09), `hours_with_data`. All sources merged and de-duplicated by Apple Health; no `device` |
+| `wearable_activity_hourly` | local hour | `date`, `hour`, `steps`, `active_energy_kj`, `exercise_min` |
+| `wearable_respiratory_rate` | reading | `local_time`, `device`, `breaths_per_min` (mostly during sleep) |
+| `wearable_spo2` | reading | `local_time`, `device` (Apple watches or `pulse_oximeter`), `spo2_pct` |
+| `wearable_wrist_temp` | night × device | `night` (wake-up date), `device`, `wrist_temp_c` (absolute °C; use changes from the patient's own median) |
+| `wearable_nightly_vitals` | night × Apple device | `total_sleep_h`, `deep_h`, `rem_h`, `awake_h`, `resp_rate_mean`, `resp_n`, `spo2_mean`, `spo2_min`, `spo2_n`, `wrist_temp_c` (readings 18:00–12:00) |
+| `wearable_ecg` | ECG recording | `ecg_id` (local start time; the key), `device`, `classification` (Apple's automated result), `avg_hr`, `sampling_hz` (512), `n_samples`, `duration_s` |
+| `wearable_ecg_samples` | ECG sample | `ecg_id`, `t_s` (seconds from start), `voltage_uv` (single lead, µV) |
+
 ## RNA-seq views (`data/longcovid.duckdb`)
 
 Views over the files in [`omics/rna-seq/`](../omics/rna-seq/README.md); file-level details, library preps and tool versions are in that README and each sample's README. Every view carries `sample` (folder name, `YYYY-MM-DD_Provider_specimen`) and `collection_date`. **Compare samples within a provider**: Amatica and Novogene are whole blood (ribo-depleted total RNA), Plasmidsaurus is PBMC (poly-A, no neutrophils).

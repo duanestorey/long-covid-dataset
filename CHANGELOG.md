@@ -2,6 +2,21 @@
 
 All notable changes to this dataset. Versions follow [semantic versioning](https://semver.org/). **1.0.0** is the first public release. This is a living dataset: corrections and new data are expected, and changes that break existing queries are marked **Breaking**.
 
+## [2.0.0]: 2026-12-14, wearables
+
+A new data type: continuous watch data alongside the clinical records and RNA-seq. Nothing was removed or renamed; the major version marks the new dataset.
+
+### Added
+- **Wearables** (`wearables/`): heart rate from 2021-04-22 to 2026-12-14 (Garmin Instinct 2, then Apple Watch Ultra 2 from 2024-09-20 and Ultra 4 from 2026-12-04) and HRV (SDNN) from the Apple watches. Daily, hourly and per-reading tables in local time, with DuckDB views `wearable_daily`, `wearable_hr_hourly`, `wearable_hrv` and `wearable_lab_days` (defined separately in `data/views_wearables.sql`).
+- **Sleep**: 1,760 nights (2021-04-23 to 2026-12-14) of watch-measured sleep with time per stage (core, deep, REM, awake) and every stage segment, in views `wearable_sleep` and `wearable_sleep_stages`. Garmin nights before 2023-09-12 have total sleep only.
+- Examples 13–16: wearables basics, wearables with lab results and RNA-seq samples, wearables across illness and treatment periods, and activity and nightly vital signs with lab results.
+- **Activity, breathing, blood oxygen and temperature**: daily and hourly steps, active energy and exercise minutes from 2021-04-01; respiratory rate (38,073 readings), SpO2 (18,605) and nightly wrist temperature (658 nights) from the Apple watches. Views `wearable_activity`, `wearable_activity_hourly`, `wearable_respiratory_rate`, `wearable_spo2`, `wearable_wrist_temp` and `wearable_nightly_vitals`.
+- **Apple Watch ECGs**: 209 single-lead recordings (2024-09-20 to 2026-12-14) with Apple's classification and the full 512 Hz waveforms, in views `wearable_ecg` and `wearable_ecg_samples`.
+
+### Changed
+- README, AGENTS.md and `llms.txt` state that long COVID began in early 2024; records from 2020–2023 are prior history.
+- `llms.txt` result count excludes invalid results (5,105).
+
 ## [1.0.0]: 2026-12-14, first public release
 
 ### Added
@@ -74,4 +89,5 @@ First internal release.
 - Body-weight-related details removed at the patient's request.
 - Licensed CC BY-NC 4.0; commercial use by request.
 
+[2.0.0]: https://github.com/duanestorey/long-covid-dataset/releases/tag/v2.0.0
 [1.0.0]: https://github.com/duanestorey/long-covid-dataset/releases/tag/v1.0.0

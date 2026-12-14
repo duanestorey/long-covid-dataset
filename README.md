@@ -1,14 +1,14 @@
 # Long COVID patient data release
 
-One patient's medical records (labs, imaging and clinical reports, 2020–2026) as structured English text, plus **blood RNA-seq from 14 timepoints** (2025–2026), released for long COVID research.
+One patient's medical records (labs, imaging and clinical reports, 2020–2026) as structured English text, plus **blood RNA-seq from 14 timepoints** (2025–2026) and **wearable data** (heart rate and sleep from 2021, HRV and ECGs from 2024), released for long COVID research.
 
-> **Version 1.0.0**, the first public release. A living dataset: corrections and new data are added in tagged releases (see [Versioning](#versioning-and-stability)). Licensed [CC BY-NC 4.0](LICENSE); commercial use by request.
+> **Version 2.0.0** adds wearable data: heart rate, HRV, sleep, activity, breathing, blood oxygen, temperature and ECGs from the patient's watches. A living dataset: corrections and new data are added in tagged releases (see [Versioning](#versioning-and-stability)). Licensed [CC BY-NC 4.0](LICENSE); commercial use by request.
 
 **Start with [`PATIENT.md`](PATIENT.md)** for the overview, symptom timeline, key findings and HLA typing. AI tools should start with [`llms.txt`](llms.txt).
 
 ## What's in it
 
-Six years of one patient's long COVID illness, documented in unusual depth and linked across clinical labs and gene expression.
+One patient's long COVID, documented in unusual depth and linked across clinical labs and gene expression. **Long COVID began in early 2024**, after a SARS-CoV-2 infection in December 2023. Records from 2020 to 2023 are earlier medical history, included for context (baseline labs, a 2021 vaccine reaction, neurological symptoms in 2023).
 
 **Clinical records**
 - **About 4,900 lab results** across **513 distinct lab tests**, from **202 medical documents** (December 2020 to November 2026); 5,105 results in all when Holter, EMG, sleep-study, echo and vital-sign measurements are included
@@ -24,7 +24,16 @@ Six years of one patient's long COVID illness, documented in unusual depth and l
 - **About 5,900 gene sets and 757 transcription factors scored per sample**, plus immune cell-type estimates, TCR/BCR clonotypes, transposable elements including HERVs (688 subfamilies), about 29,600 circular RNAs, pre-rRNA processing and mitochondrial expression
 - **13 of the 14 samples have a blood draw within 3 days**, linking 1,001 lab results to the gene-expression data
 
-**Ready to analyse**: about 9 million rows of RNA tables, a DuckDB database of ready-made views over everything, an MCP server configuration for AI assistants, and 11 worked SQL examples. No download step: clone and query.
+**Wearables**
+- **Heart rate on 1,877 days from April 2021 to December 2026**, starting more than two and a half years before the infection: about **1.07 million readings**, summarised into 42,628 hourly and 1,880 daily rows (Garmin Instinct 2, then Apple Watch Ultra 2 and Ultra 4)
+- **10,939 HRV (SDNN) readings** from September 2024, plus the watch's daily resting heart rate
+- **1,760 nights of sleep** (April 2021 to December 2026): duration and time in core, deep and REM sleep and awake, with every stage segment (staged from September 2023)
+- **Activity on 2,078 days** from April 2021 (14.6 million steps, active energy and exercise minutes, by day and by hour)
+- **Breathing, blood oxygen and temperature during sleep** (Apple Watch, from late 2024): 38,073 respiratory-rate readings, 18,605 SpO2 readings and 658 nights of wrist temperature
+- **209 single-lead ECG recordings** (September 2024 to December 2026): about 104 minutes of 512 Hz waveforms, **3.2 million voltage samples**, each with Apple's rhythm classification
+- **116 lab blood-draw dates linked** to the week of watch data before them
+
+**Ready to analyse**: about 9 million rows of RNA tables plus 3.4 million rows of wearable data, a DuckDB database of ready-made views over everything, an MCP server configuration for AI assistants, and 15 worked SQL examples. No download step: clone and query.
 
 ## Quick start
 
@@ -52,6 +61,7 @@ duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql 
 | [`llms.txt`](llms.txt) / [`llms-full.txt`](llms-full.txt) | AI-oriented index / everything in one file |
 | [`omics/rna-seq/`](omics/rna-seq/) | Blood RNA-seq, 14 samples: expression, immune cell estimates, TCR/BCR clonotypes, pathway scores, QC (TSV + JSON Lines). See its README |
 | [`examples/`](examples/) | Runnable DuckDB queries combining labs and RNA-seq (cytokines in serum vs mRNA, TCR repertoire over time, cell types vs blood counts…) |
+| [`wearables/`](wearables/) | Heart rate, sleep and activity (2021–2026), HRV, breathing, SpO2 and wrist temperature (2024–2026) and 209 ECG waveforms from the patient's watches. See its README |
 | [`DATASETS.md`](DATASETS.md) | Index of omics datasets in this repo, with checksums; raw data on request |
 
 ## Using the data

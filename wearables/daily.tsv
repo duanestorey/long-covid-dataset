@@ -1,0 +1,1881 @@
+date	device	resting_hr	hr_mean	hr_min	hr_max	hours_with_hr	hrv_sdnn_mean	hrv_n
+2021-04-22	garmin_instinct2	66	72.4	58	106	4		
+2021-04-23	garmin_instinct2	54	67.3	48	118	24		
+2021-04-24	garmin_instinct2	48	63.9	46	160	24		
+2021-04-25	garmin_instinct2	52	66.5	51	161	24		
+2021-04-26	garmin_instinct2	47	66.1	44	119	22		
+2021-04-27	garmin_instinct2	60	78.9	57	122	10		
+2021-04-28	garmin_instinct2	50	63.0	46	109	22		
+2021-04-29	garmin_instinct2	54	81.9	46	151	24		
+2021-04-30	garmin_instinct2	57	73.4	52	143	24		
+2021-05-01	garmin_instinct2	57	73.7	55	128	24		
+2021-05-02	garmin_instinct2	51	61.2	48	98	22		
+2021-05-03	garmin_instinct2	51	63.2	48	108	24		
+2021-05-04	garmin_instinct2	52	63.3	48	161	23		
+2021-05-05	garmin_instinct2	50	64.7	44	115	24		
+2021-05-06	garmin_instinct2	63	75.0	62	118	24		
+2021-05-07	garmin_instinct2	58	69.1	54	119	23		
+2021-05-08	garmin_instinct2	60	89.4	63	146	14		
+2021-05-09	garmin_instinct2	53	73.3	50	106	22		
+2021-05-10	garmin_instinct2	50	64.1	47	108	23		
+2021-05-11	garmin_instinct2	50	69.3	45	116	24		
+2021-05-12	garmin_instinct2	51	88.9	47	153	23		
+2021-05-13	garmin_instinct2	65	78.9	59	132	24		
+2021-05-14	garmin_instinct2	68	81.1	62	119	23		
+2021-05-15	garmin_instinct2	58	81.3	51	132	24		
+2021-05-16	garmin_instinct2	56	82.9	50	142	23		
+2021-05-17	garmin_instinct2	58	82.4	51	141	22		
+2021-05-18	garmin_instinct2	59	82.7	54	133	20		
+2021-05-19	garmin_instinct2	56	67.4	51	116	22		
+2021-05-20	garmin_instinct2	60	80.7	56	133	21		
+2021-05-21	garmin_instinct2	54	69.9	48	107	24		
+2021-05-22	garmin_instinct2	58	71.3	54	143	24		
+2021-05-23	garmin_instinct2	50	61.3	48	139	24		
+2021-05-24	garmin_instinct2	53	65.0	47	111	24		
+2021-05-25	garmin_instinct2	50	72.1	46	172	24		
+2021-05-26	garmin_instinct2	52	69.7	49	121	24		
+2021-05-27	garmin_instinct2	52	63.0	48	103	24		
+2021-05-28	garmin_instinct2	48	69.0	45	175	24		
+2021-05-29	garmin_instinct2	65	74.8	57	111	24		
+2021-05-30	garmin_instinct2	58	69.9	45	116	24		
+2021-05-31	garmin_instinct2	50	59.9	47	107	20		
+2021-06-01	garmin_instinct2	50	75.8	46	129	24		
+2021-06-02	garmin_instinct2	67	80.9	59	133	24		
+2021-06-03	garmin_instinct2	55	64.5	49	104	23		
+2021-06-04	garmin_instinct2	47	63.2	44	154	21		
+2021-06-05	garmin_instinct2	54	67.8	48	107	22		
+2021-06-06	garmin_instinct2	57	73.8	49	165	24		
+2021-06-07	garmin_instinct2	55	71.6	52	120	24		
+2021-06-08	garmin_instinct2	50	58.1	44	105	24		
+2021-06-09	garmin_instinct2	47	64.3	43	148	24		
+2021-06-10	garmin_instinct2	50	62.5	46	111	24		
+2021-06-11	garmin_instinct2	46	75.0	42	119	24		
+2021-06-12	garmin_instinct2	58	90.2	68	124	15		
+2021-06-13	garmin_instinct2	55	70.6	51	111	24		
+2021-06-14	garmin_instinct2	48	56.7	44	97	21		
+2021-06-15	garmin_instinct2	44	58.5	42	105	19		
+2021-06-16	garmin_instinct2	56	70.5	53	107	15		
+2021-06-17	garmin_instinct2	48	66.5	44	156	22		
+2021-06-18	garmin_instinct2	57	94.3	60	156	18		
+2021-06-19	garmin_instinct2	54	61.0	47	98	18		
+2021-06-20	garmin_instinct2	55	73.9	52	123	14		
+2021-06-21	garmin_instinct2	44	59.0	41	104	24		
+2021-06-22	garmin_instinct2	46	61.4	43	113	24		
+2021-06-23	garmin_instinct2	54	68.5	47	160	23		
+2021-06-24	garmin_instinct2	57	80.6	60	128	16		
+2021-06-25	garmin_instinct2	52	68.1	47	117	20		
+2021-06-26	garmin_instinct2	47	67.0	44	123	24		
+2021-06-27	garmin_instinct2	60	78.8	56	131	24		
+2021-06-28	garmin_instinct2	47	71.8	45	124	24		
+2021-06-29	garmin_instinct2	61	79.5	50	132	23		
+2021-06-30	garmin_instinct2	61	77.6	56	120	24		
+2021-07-01	garmin_instinct2	50	86.6	46	157	24		
+2021-07-02	garmin_instinct2	61	87.0	63	123	15		
+2021-07-03	garmin_instinct2	64	89.1	59	137	24		
+2021-07-04	garmin_instinct2	55	72.4	49	115	24		
+2021-07-05	garmin_instinct2	58	83.7	54	165	24		
+2021-07-06	garmin_instinct2	65	96.4	55	151	24		
+2021-07-07	garmin_instinct2	68	96.2	57	163	24		
+2021-07-08	garmin_instinct2	74	91.3	67	145	22		
+2021-07-09	garmin_instinct2	63	77.3	57	133	24		
+2021-07-10	garmin_instinct2	66	76.3	56	120	24		
+2021-07-11	garmin_instinct2	57	72.9	50	140	24		
+2021-07-12	garmin_instinct2	69	82.7	60	150	24		
+2021-07-13	garmin_instinct2	62	78.3	56	123	24		
+2021-07-14	garmin_instinct2	55	67.0	47	116	24		
+2021-07-15	garmin_instinct2	51	65.5	48	107	24		
+2021-07-16	garmin_instinct2	65	79.9	56	123	10		
+2021-07-17	garmin_instinct2	52	71.3	47	111	24		
+2021-07-18	garmin_instinct2	55	75.4	52	125	15		
+2021-07-19	garmin_instinct2	50	70.3	46	113	24		
+2021-07-20	garmin_instinct2	54	77.4	50	133	24		
+2021-07-21	garmin_instinct2	57	67.3	54	109	24		
+2021-07-22	garmin_instinct2	54	72.4	52	118	24		
+2021-07-23	garmin_instinct2	55	71.8	50	115	24		
+2021-07-24	garmin_instinct2	53	70.5	48	117	24		
+2021-07-25	garmin_instinct2	60	76.5	55	111	23		
+2021-07-26	garmin_instinct2	52	63.9	45	108	24		
+2021-07-27	garmin_instinct2	47	66.1	44	113	24		
+2021-07-28	garmin_instinct2	59	71.2	55	113	24		
+2021-07-29	garmin_instinct2	57	75.5	54	118	24		
+2021-07-30	garmin_instinct2	52	74.0	49	125	24		
+2021-07-31	garmin_instinct2	59	77.1	54	113	24		
+2021-08-01	garmin_instinct2	53	67.3	49	106	24		
+2021-08-02	garmin_instinct2	49	65.8	46	107	21		
+2021-08-03	garmin_instinct2	50	69.8	46	115	18		
+2021-08-04	garmin_instinct2	50	66.3	47	112	23		
+2021-08-05	garmin_instinct2	50	82.5	48	130	16		
+2021-08-06	garmin_instinct2	56	70.8	52	109	24		
+2021-08-07	garmin_instinct2	52	67.6	47	110	24		
+2021-08-08	garmin_instinct2	52	64.2	48	105	24		
+2021-08-09	garmin_instinct2	49	68.5	48	114	23		
+2021-08-10	garmin_instinct2	65	78.7	60	127	24		
+2021-08-11	garmin_instinct2	56	72.7	52	107	24		
+2021-08-12	garmin_instinct2	55	70.4	51	116	23		
+2021-08-13	garmin_instinct2	58	70.2	53	108	23		
+2021-08-14	garmin_instinct2	51	71.5	48	121	22		
+2021-08-15	garmin_instinct2	64	82.9	65	124	23		
+2021-08-16	garmin_instinct2	53	70.8	54	114	13		
+2021-08-17	garmin_instinct2	58	71.4	53	107	14		
+2021-08-25	garmin_instinct2	58	80.2	57	118	16		
+2021-08-26	garmin_instinct2	51	73.0	49	115	24		
+2021-08-27	garmin_instinct2	54	77.7	50	133	23		
+2021-08-28	garmin_instinct2	60	75.5	51	130	23		
+2021-08-29	garmin_instinct2	60	74.7	53	132	24		
+2021-08-30	garmin_instinct2	51	71.1	48	126	24		
+2021-08-31	garmin_instinct2	51	65.1	46	108	14		
+2021-09-01	garmin_instinct2	60	83.6	62	141	15		
+2021-09-02	garmin_instinct2	61	80.1	57	119	15		
+2021-09-03	garmin_instinct2	52	75.7	48	145	19		
+2021-09-04	garmin_instinct2	57	73.2	53	127	15		
+2021-09-05	garmin_instinct2	51	64.1	45	138	22		
+2021-09-06	garmin_instinct2	49	64.4	47	109	24		
+2021-09-07	garmin_instinct2	48	70.5	43	128	24		
+2021-09-08	garmin_instinct2	65	78.0	57	132	21		
+2021-09-09	garmin_instinct2	54	64.4	47	112	22		
+2021-09-10	garmin_instinct2	51	75.8	46	149	21		
+2021-09-11	garmin_instinct2	59	80.8	63	124	8		
+2021-09-12	garmin_instinct2	56	64.3	51	112	17		
+2021-09-13	garmin_instinct2	63	90.6	72	130	15		
+2021-09-14	garmin_instinct2	55	68.8	51	119	22		
+2021-09-15	garmin_instinct2	53	72.2	48	126	23		
+2021-09-16	garmin_instinct2	53	70.0	48	116	23		
+2021-09-17	garmin_instinct2	63	86.0	68	117	7		
+2021-09-18	garmin_instinct2	64	79.4	69	99	3		
+2021-09-19	garmin_instinct2	55	66.5	53	109	12		
+2021-09-20	garmin_instinct2	48	65.4	44	113	20		
+2021-09-21	garmin_instinct2	51	72.2	43	108	14		
+2021-09-22	garmin_instinct2	47	68.1	45	136	24		
+2021-09-23	garmin_instinct2	52	75.3	52	131	17		
+2021-09-24	garmin_instinct2	47	67.9	45	126	19		
+2021-09-25	garmin_instinct2	59	71.1	53	101	15		
+2021-09-26	garmin_instinct2	61	77.3	52	147	20		
+2021-09-27	garmin_instinct2	47	66.8	47	108	20		
+2021-09-28	garmin_instinct2	49	71.8	49	108	11		
+2021-09-29	garmin_instinct2	45	62.7	44	107	24		
+2021-09-30	garmin_instinct2	55	73.8	44	111	16		
+2021-10-01	garmin_instinct2	65	80.5	53	125	17		
+2021-10-02	garmin_instinct2	54	64.9	50	129	19		
+2021-10-03	garmin_instinct2	48	66.2	44	122	17		
+2021-10-04	garmin_instinct2	52	71.9	50	109	16		
+2021-10-05	garmin_instinct2	55	75.1	52	118	13		
+2021-10-06	garmin_instinct2	61	88.1	64	137	11		
+2021-10-07	garmin_instinct2	53	66.9	51	123	20		
+2021-10-08	garmin_instinct2	45	63.3	43	112	24		
+2021-10-09	garmin_instinct2	60	83.6	56	143	14		
+2021-10-10	garmin_instinct2	49	73.7	47	132	24		
+2021-10-11	garmin_instinct2	52	65.3	48	107	24		
+2021-10-12	garmin_instinct2	51	71.7	48	140	24		
+2021-10-13	garmin_instinct2	57	78.3	60	122	15		
+2021-10-14	garmin_instinct2	54	75.5	51	131	24		
+2021-10-15	garmin_instinct2	58	95.9	56	152	17		
+2021-10-16	garmin_instinct2	59	71.6	53	121	18		
+2021-10-17	garmin_instinct2	62	96.0	72	151	13		
+2021-10-18	garmin_instinct2	56	73.0	44	120	24		
+2021-10-19	garmin_instinct2	64	89.0	68	121	11		
+2021-10-20	garmin_instinct2	55	68.7	48	119	18		
+2021-10-21	garmin_instinct2	56	69.5	55	105	14		
+2021-10-22	garmin_instinct2	54	71.4	47	112	24		
+2021-10-23	garmin_instinct2	74	88.2	70	138	16		
+2021-10-24	garmin_instinct2	53	64.0	50	110	22		
+2021-10-25	garmin_instinct2	48	64.1	46	107	18		
+2021-10-26	garmin_instinct2	53	66.5	51	107	15		
+2021-10-27	garmin_instinct2	50	69.2	48	137	24		
+2021-10-28	garmin_instinct2	61	84.8	67	133	14		
+2021-10-29	garmin_instinct2	61	72.9	57	98	4		
+2021-10-30	garmin_instinct2	56	81.9	54	151	13		
+2021-10-31	garmin_instinct2	64	79.4	63	125	21		
+2021-11-02	garmin_instinct2	64	83.4	59	126	9		
+2021-11-03	garmin_instinct2	68	79.8	73	92	2		
+2021-11-04	garmin_instinct2	71	81.0	71	87	2		
+2021-11-06	garmin_instinct2	73	98.2	67	159	9		
+2021-11-07	garmin_instinct2	72	95.9	71	133	10		
+2021-11-08	garmin_instinct2	62	84.2	56	165	21		
+2021-11-09	garmin_instinct2	62	79.1	60	125	14		
+2021-11-10	garmin_instinct2	61	77.4	53	130	14		
+2021-11-11	garmin_instinct2	59	74.5	56	121	18		
+2021-11-12	garmin_instinct2	65	83.7	56	118	11		
+2021-11-13	garmin_instinct2	53	70.9	52	113	14		
+2021-11-14	garmin_instinct2	56	88.1	52	140	11		
+2021-11-16	garmin_instinct2	56	71.1	47	108	11		
+2021-11-17	garmin_instinct2	59	75.6	56	110	14		
+2021-11-18	garmin_instinct2	57	63.5	53	114	13		
+2021-11-19	garmin_instinct2	62	83.2	59	152	7		
+2021-11-20	garmin_instinct2	55	65.9	51	110	14		
+2021-11-21	garmin_instinct2	59	73.6	57	134	24		
+2021-11-22	garmin_instinct2	53	59.1	49	107	11		
+2021-11-23	garmin_instinct2	55	70.3	53	113	8		
+2021-11-24	garmin_instinct2	64	85.0	62	133	14		
+2021-11-25	garmin_instinct2	54	73.5	52	124	24		
+2021-11-26	garmin_instinct2	52	65.1	49	103	18		
+2021-11-27	garmin_instinct2	58	79.1	55	112	6		
+2021-11-28	garmin_instinct2	55	80.6	53	109	14		
+2021-11-29	garmin_instinct2	57	74.4	56	111	10		
+2021-11-30	garmin_instinct2	51	68.8	47	145	24		
+2021-12-01	garmin_instinct2	55	68.9	52	132	22		
+2021-12-02	garmin_instinct2	53	66.0	47	143	24		
+2021-12-03	garmin_instinct2	53	66.0	49	109	24		
+2021-12-04	garmin_instinct2	55	92.0	54	172	16		
+2021-12-05	garmin_instinct2	55	71.7	54	120	22		
+2021-12-06	garmin_instinct2	59	77.3	58	116	14		
+2021-12-07	garmin_instinct2	56	70.9	51	135	24		
+2021-12-08	garmin_instinct2	57	66.8	54	119	24		
+2021-12-09	garmin_instinct2	58	70.6	53	129	23		
+2021-12-10	garmin_instinct2	56	70.3	53	106	24		
+2021-12-11	garmin_instinct2	48	74.5	48	109	24		
+2021-12-12	garmin_instinct2	62	79.4	59	120	24		
+2021-12-13	garmin_instinct2	57	73.8	51	117	24		
+2021-12-14	garmin_instinct2	63	76.1	60	140	22		
+2021-12-15	garmin_instinct2	54	78.6	52	159	15		
+2021-12-16	garmin_instinct2	75	87.7	64	120	24		
+2021-12-17	garmin_instinct2	62	74.1	58	113	23		
+2021-12-18	garmin_instinct2	53	72.0	50	136	24		
+2021-12-19	garmin_instinct2	60	71.7	55	126	24		
+2021-12-20	garmin_instinct2	64	75.7	56	110	24		
+2021-12-21	garmin_instinct2	63	78.5	55	144	24		
+2021-12-22	garmin_instinct2	57	73.6	52	119	24		
+2021-12-23	garmin_instinct2	59	70.0	56	112	23		
+2021-12-24	garmin_instinct2	56	78.9	53	120	15		
+2021-12-25	garmin_instinct2	69	83.2	66	120	19		
+2021-12-26	garmin_instinct2	65	79.7	38	155	24		
+2021-12-27	garmin_instinct2	61	77.2	58	118	24		
+2021-12-28	garmin_instinct2	63	77.1	60	128	24		
+2021-12-29	garmin_instinct2	61	75.6	56	160	24		
+2021-12-30	garmin_instinct2	55	72.5	54	121	24		
+2021-12-31	garmin_instinct2	70	78.8	63	129	20		
+2022-01-01	garmin_instinct2	64	77.9	56	155	22		
+2022-01-02	garmin_instinct2	58	71.9	54	117	24		
+2022-01-03	garmin_instinct2	57	69.4	52	130	23		
+2022-01-04	garmin_instinct2	58	73.4	53	156	22		
+2022-01-05	garmin_instinct2	57	69.4	50	115	24		
+2022-01-06	garmin_instinct2	61	74.8	57	160	24		
+2022-01-07	garmin_instinct2	61	75.9	54	127	23		
+2022-01-08	garmin_instinct2	56	74.8	52	159	24		
+2022-01-09	garmin_instinct2	59	75.2	55	157	24		
+2022-01-10	garmin_instinct2	63	78.3	56	135	24		
+2022-01-11	garmin_instinct2	59	71.1	54	114	24		
+2022-01-12	garmin_instinct2	58	71.4	52	170	23		
+2022-01-13	garmin_instinct2	57	65.9	55	108	24		
+2022-01-14	garmin_instinct2	60	72.6	54	136	24		
+2022-01-15	garmin_instinct2	53	68.2	50	106	24		
+2022-01-16	garmin_instinct2	57	69.9	51	147	24		
+2022-01-17	garmin_instinct2	54	67.9	51	109	24		
+2022-01-18	garmin_instinct2	59	79.3	56	175	24		
+2022-01-19	garmin_instinct2	61	71.8	56	173	23		
+2022-01-20	garmin_instinct2	59	74.9	56	141	24		
+2022-01-21	garmin_instinct2	59	68.9	56	111	24		
+2022-01-22	garmin_instinct2	59	82.4	56	176	18		
+2022-01-23	garmin_instinct2	50	67.5	48	115	24		
+2022-01-24	garmin_instinct2	56	70.8	52	112	22		
+2022-01-25	garmin_instinct2	55	68.3	52	103	24		
+2022-01-26	garmin_instinct2	70	82.8	67	125	24		
+2022-01-27	garmin_instinct2	50	70.6	48	111	24		
+2022-01-28	garmin_instinct2	54	68.5	53	107	24		
+2022-01-29	garmin_instinct2	57	72.4	55	112	24		
+2022-01-30	garmin_instinct2	60	76.2	56	125	24		
+2022-01-31	garmin_instinct2	58	72.0	54	114	24		
+2022-02-01	garmin_instinct2	59	72.9	57	113	24		
+2022-02-02	garmin_instinct2	56	69.9	54	110	23		
+2022-02-03	garmin_instinct2	54	90.6	53	178	24		
+2022-02-04	garmin_instinct2	62	77.7	55	115	24		
+2022-02-05	garmin_instinct2	60	71.0	56	107	24		
+2022-02-06	garmin_instinct2	55	69.9	53	113	24		
+2022-02-07	garmin_instinct2	60	72.0	56	112	24		
+2022-02-08	garmin_instinct2	55	72.4	53	115	24		
+2022-02-09	garmin_instinct2	71	82.6	66	114	24		
+2022-02-10	garmin_instinct2	58	71.6	56	112	24		
+2022-02-11	garmin_instinct2	55	72.0	54	127	24		
+2022-02-12	garmin_instinct2	60	72.1	53	114	24		
+2022-02-13	garmin_instinct2	55	70.6	53	207	24		
+2022-02-14	garmin_instinct2	63	76.2	61	140	23		
+2022-02-15	garmin_instinct2	59	72.9	57	116	24		
+2022-02-16	garmin_instinct2	59	72.2	57	129	24		
+2022-02-17	garmin_instinct2	57	68.8	51	123	24		
+2022-02-18	garmin_instinct2	54	74.3	50	184	24		
+2022-02-19	garmin_instinct2	54	67.6	53	123	24		
+2022-02-20	garmin_instinct2	62	90.3	72	124	15		
+2022-02-21	garmin_instinct2	60	72.7	55	118	24		
+2022-02-22	garmin_instinct2	53	68.3	47	120	24		
+2022-02-23	garmin_instinct2	53	66.4	52	110	24		
+2022-02-24	garmin_instinct2	53	74.0	51	123	22		
+2022-02-25	garmin_instinct2	60	86.7	69	119	11		
+2022-02-26	garmin_instinct2	59	77.6	58	119	24		
+2022-02-27	garmin_instinct2	57	80.3	56	126	24		
+2022-02-28	garmin_instinct2	61	78.8	59	125	24		
+2022-03-01	garmin_instinct2	57	82.8	54	141	24		
+2022-03-02	garmin_instinct2	67	86.1	65	125	23		
+2022-03-03	garmin_instinct2	59	74.1	49	117	24		
+2022-03-04	garmin_instinct2	59	70.0	53	110	24		
+2022-03-05	garmin_instinct2	53	76.0	51	166	24		
+2022-03-06	garmin_instinct2	63	99.0	60	177	23		
+2022-03-07	garmin_instinct2	64	94.8	62	166	24		
+2022-03-08	garmin_instinct2	57	84.2	55	139	21		
+2022-03-09	garmin_instinct2	55	73.9	53	142	23		
+2022-03-10	garmin_instinct2	56	73.3	46	115	24		
+2022-03-11	garmin_instinct2	55	75.7	53	139	24		
+2022-03-12	garmin_instinct2	69	80.5	65	107	24		
+2022-03-13	garmin_instinct2	67	77.4	64	108	24		
+2022-03-14	garmin_instinct2	54	68.0	52	109	24		
+2022-03-15	garmin_instinct2	55	65.1	51	99	24		
+2022-03-16	garmin_instinct2	53	65.9	51	120	24		
+2022-03-17	garmin_instinct2	55	69.9	53	112	24		
+2022-03-18	garmin_instinct2	56	72.6	54	128	24		
+2022-03-19	garmin_instinct2	59	76.2	57	151	24		
+2022-03-20	garmin_instinct2	68	81.0	64	123	24		
+2022-03-21	garmin_instinct2	55	65.2	53	104	24		
+2022-03-22	garmin_instinct2	50	61.0	48	106	24		
+2022-03-23	garmin_instinct2	51	64.5	49	121	24		
+2022-03-24	garmin_instinct2	51	71.6	49	116	24		
+2022-03-25	garmin_instinct2	61	74.4	57	109	24		
+2022-03-26	garmin_instinct2	59	75.9	57	121	24		
+2022-03-27	garmin_instinct2	65	82.8	63	119	23		
+2022-03-28	garmin_instinct2	53	67.2	50	118	24		
+2022-03-29	garmin_instinct2	52	67.1	50	122	24		
+2022-03-30	garmin_instinct2	53	67.7	50	121	24		
+2022-03-31	garmin_instinct2	54	69.4	52	124	24		
+2022-04-01	garmin_instinct2	58	80.9	55	142	24		
+2022-04-02	garmin_instinct2	62	80.9	54	125	24		
+2022-04-03	garmin_instinct2	57	78.0	55	122	24		
+2022-04-04	garmin_instinct2	57	77.4	53	119	24		
+2022-04-05	garmin_instinct2	61	85.5	43	123	24		
+2022-04-06	garmin_instinct2	61	75.8	56	129	24		
+2022-04-07	garmin_instinct2	60	84.7	58	156	24		
+2022-04-08	garmin_instinct2	64	89.4	64	155	24		
+2022-04-09	garmin_instinct2	68	80.5	65	128	24		
+2022-04-10	garmin_instinct2	57	82.4	52	150	23		
+2022-04-11	garmin_instinct2	57	72.7	54	132	24		
+2022-04-12	garmin_instinct2	59	72.1	58	118	24		
+2022-04-13	garmin_instinct2	56	71.4	53	117	24		
+2022-04-14	garmin_instinct2	56	67.4	53	112	24		
+2022-04-15	garmin_instinct2	53	65.0	50	121	24		
+2022-04-16	garmin_instinct2	54	70.0	43	109	24		
+2022-04-17	garmin_instinct2	68	86.4	64	126	24		
+2022-04-18	garmin_instinct2	59	69.5	56	101	14		
+2022-04-19	garmin_instinct2	56	66.3	54	106	23		
+2022-04-20	garmin_instinct2	56	69.0	53	110	24		
+2022-04-21	garmin_instinct2	65	73.3	57	126	24		
+2022-04-22	garmin_instinct2	58	76.3	55	143	24		
+2022-04-23	garmin_instinct2	61	76.3	55	123	24		
+2022-04-24	garmin_instinct2	56	74.0	50	168	24		
+2022-04-25	garmin_instinct2	59	67.0	57	121	17		
+2022-04-26	garmin_instinct2	56	70.0	51	132	24		
+2022-04-27	garmin_instinct2	63	74.4	57	123	24		
+2022-04-28	garmin_instinct2	56	65.5	53	107	24		
+2022-04-29	garmin_instinct2	54	65.5	53	109	24		
+2022-04-30	garmin_instinct2	56	73.1	53	140	24		
+2022-05-01	garmin_instinct2	63	84.2	58	167	24		
+2022-05-02	garmin_instinct2	62	71.6	59	115	24		
+2022-05-03	garmin_instinct2	61	73.4	55	121	24		
+2022-05-04	garmin_instinct2	55	65.2	53	111	24		
+2022-05-05	garmin_instinct2	52	71.5	50	133	24		
+2022-05-06	garmin_instinct2	60	72.7	55	120	24		
+2022-05-07	garmin_instinct2	54	68.4	52	128	24		
+2022-05-08	garmin_instinct2	55	77.1	41	153	23		
+2022-05-09	garmin_instinct2	57	69.8	46	118	23		
+2022-05-10	garmin_instinct2	57	71.0	50	110	16		
+2022-05-11	garmin_instinct2	55	73.6	54	130	24		
+2022-05-12	garmin_instinct2	60	73.3	55	130	24		
+2022-05-13	garmin_instinct2	58	76.2	53	139	24		
+2022-05-14	garmin_instinct2	57	70.0	55	126	24		
+2022-05-15	garmin_instinct2	56	74.6	51	114	24		
+2022-05-16	garmin_instinct2	61	77.8	56	184	24		
+2022-05-17	garmin_instinct2	61	94.8	58	175	24		
+2022-05-18	garmin_instinct2	62	97.4	64	176	24		
+2022-05-19	garmin_instinct2	62	90.9	64	165	24		
+2022-05-20	garmin_instinct2	64	80.5	57	148	24		
+2022-05-21	garmin_instinct2	61	86.3	60	169	23		
+2022-05-22	garmin_instinct2	58	90.8	57	172	24		
+2022-05-23	garmin_instinct2	64	76.0	57	158	24		
+2022-05-24	garmin_instinct2	59	71.4	56	124	24		
+2022-05-25	garmin_instinct2	58	73.8	56	132	23		
+2022-05-26	garmin_instinct2	53	69.4	46	120	24		
+2022-05-27	garmin_instinct2	55	70.2	47	130	24		
+2022-05-28	garmin_instinct2	55	64.7	50	106	24		
+2022-05-29	garmin_instinct2	58	68.3	56	118	24		
+2022-05-30	garmin_instinct2	57	74.2	55	124	24		
+2022-05-31	garmin_instinct2	60	73.5	58	127	24		
+2022-06-01	garmin_instinct2	55	71.8	53	120	24		
+2022-06-02	garmin_instinct2	59	70.7	52	119	23		
+2022-06-03	garmin_instinct2	61	78.4	61	122	24		
+2022-06-04	garmin_instinct2	60	77.0	58	133	24		
+2022-06-05	garmin_instinct2	62	75.8	56	128	24		
+2022-06-06	garmin_instinct2	57	69.8	53	113	24		
+2022-06-07	garmin_instinct2	57	71.0	54	122	24		
+2022-06-08	garmin_instinct2	53	71.3	51	133	24		
+2022-06-09	garmin_instinct2	55	71.2	53	127	24		
+2022-06-10	garmin_instinct2	55	80.0	52	132	24		
+2022-06-11	garmin_instinct2	58	80.9	56	156	17		
+2022-06-12	garmin_instinct2	59	71.3	54	130	16		
+2022-06-13	garmin_instinct2	53	74.3	51	134	24		
+2022-06-14	garmin_instinct2	54	70.2	45	133	24		
+2022-06-15	garmin_instinct2	55	79.4	53	155	24		
+2022-06-16	garmin_instinct2	60	78.1	60	128	23		
+2022-06-17	garmin_instinct2	52	66.0	49	136	24		
+2022-06-18	garmin_instinct2	51	73.1	50	143	24		
+2022-06-19	garmin_instinct2	53	67.8	51	124	24		
+2022-06-20	garmin_instinct2	50	64.1	47	113	24		
+2022-06-21	garmin_instinct2	52	64.4	49	119	24		
+2022-06-22	garmin_instinct2	51	77.2	49	156	24		
+2022-06-23	garmin_instinct2	56	88.4	69	130	5		
+2022-06-24	garmin_instinct2	56	82.2	59	112	16		
+2022-06-25	garmin_instinct2	57	76.7	58	141	24		
+2022-06-26	garmin_instinct2	56	65.4	53	109	24		
+2022-06-27	garmin_instinct2	52	62.6	50	123	24		
+2022-06-28	garmin_instinct2	52	73.8	50	121	24		
+2022-06-29	garmin_instinct2	60	69.3	55	104	24		
+2022-06-30	garmin_instinct2	58	72.3	57	111	24		
+2022-07-01	garmin_instinct2	58	75.7	55	155	24		
+2022-07-02	garmin_instinct2	60	75.1	59	121	24		
+2022-07-03	garmin_instinct2	58	66.0	55	99	24		
+2022-07-04	garmin_instinct2	56	71.8	53	126	24		
+2022-07-05	garmin_instinct2	62	81.0	59	129	24		
+2022-07-06	garmin_instinct2	58	72.5	55	118	24		
+2022-07-07	garmin_instinct2	58	75.4	55	117	24		
+2022-07-08	garmin_instinct2	63	76.3	60	114	24		
+2022-07-09	garmin_instinct2	59	78.0	57	115	24		
+2022-07-10	garmin_instinct2	63	83.1	61	122	23		
+2022-07-11	garmin_instinct2	55	75.0	53	118	24		
+2022-07-12	garmin_instinct2	53	71.2	50	115	24		
+2022-07-13	garmin_instinct2	57	73.9	54	111	18		
+2022-07-14	garmin_instinct2	58	79.9	56	139	24		
+2022-07-15	garmin_instinct2	58	74.3	55	117	24		
+2022-07-16	garmin_instinct2	61	74.3	62	107	24		
+2022-07-17	garmin_instinct2	53	72.6	52	119	24		
+2022-07-18	garmin_instinct2	61	81.7	66	135	24		
+2022-07-19	garmin_instinct2	60	77.8	60	128	24		
+2022-07-20	garmin_instinct2	53	70.8	50	152	24		
+2022-07-21	garmin_instinct2	58	73.6	55	108	24		
+2022-07-22	garmin_instinct2	55	73.3	54	116	23		
+2022-07-23	garmin_instinct2	59	77.3	56	125	23		
+2022-07-24	garmin_instinct2	60	76.8	57	107	24		
+2022-07-25	garmin_instinct2	70	87.9	66	160	24		
+2022-07-26	garmin_instinct2	60	74.4	57	120	24		
+2022-07-27	garmin_instinct2	59	76.6	56	142	24		
+2022-07-28	garmin_instinct2	57	72.6	52	120	24		
+2022-07-29	garmin_instinct2	52	80.8	55	136	24		
+2022-07-30	garmin_instinct2	57	68.1	53	119	24		
+2022-07-31	garmin_instinct2	55	70.8	53	138	24		
+2022-08-01	garmin_instinct2	55	68.3	48	132	24		
+2022-08-02	garmin_instinct2	52	69.6	53	149	24		
+2022-08-03	garmin_instinct2	54	66.8	51	125	24		
+2022-08-04	garmin_instinct2	52	69.6	54	154	24		
+2022-08-05	garmin_instinct2	56	80.9	63	127	24		
+2022-08-06	garmin_instinct2	58	69.7	52	119	24		
+2022-08-07	garmin_instinct2	53	65.7	49	127	24		
+2022-08-08	garmin_instinct2	51	63.4	47	127	22		
+2022-08-09	garmin_instinct2	49	62.8	40	108	24		
+2022-08-10	garmin_instinct2	49	71.3	50	130	24		
+2022-08-11	garmin_instinct2	52	75.5	52	121	24		
+2022-08-12	garmin_instinct2	54	70.6	47	133	24		
+2022-08-13	garmin_instinct2	53	67.6	50	132	24		
+2022-08-14	garmin_instinct2	52	76.0	53	131	24		
+2022-08-15	garmin_instinct2	56	66.3	52	109	22		
+2022-08-16	garmin_instinct2	53	73.3	59	137	23		
+2022-08-17	garmin_instinct2	57	83.9	61	136	24		
+2022-08-18	garmin_instinct2	58	77.5	56	153	24		
+2022-08-19	garmin_instinct2	59	77.3	56	157	24		
+2022-08-20	garmin_instinct2	58	68.9	50	121	24		
+2022-08-21	garmin_instinct2	52	73.3	55	201	24		
+2022-08-22	garmin_instinct2	55	67.1	50	112	24		
+2022-08-23	garmin_instinct2	51	59.9	46	108	24		
+2022-08-24	garmin_instinct2	48	58.1	46	115	24		
+2022-08-25	garmin_instinct2	48	66.9	47	116	24		
+2022-08-26	garmin_instinct2	50	78.9	60	145	24		
+2022-08-27	garmin_instinct2	55	70.9	52	122	24		
+2022-08-28	garmin_instinct2	55	67.6	49	112	24		
+2022-08-29	garmin_instinct2	52	68.5	50	160	24		
+2022-08-30	garmin_instinct2	51	74.0	52	122	24		
+2022-08-31	garmin_instinct2	54	84.2	64	136	24		
+2022-09-01	garmin_instinct2	57	78.1	54	132	24		
+2022-09-02	garmin_instinct2	57	91.1	69	149	24		
+2022-09-03	garmin_instinct2	58	84.0	64	139	24		
+2022-09-04	garmin_instinct2	62	81.7	61	125	21		
+2022-09-05	garmin_instinct2	69	85.5	59	142	13		
+2022-09-06	garmin_instinct2	64	78.3	60	129	24		
+2022-09-07	garmin_instinct2	58	75.5	55	132	22		
+2022-09-08	garmin_instinct2	53	70.4	52	124	24		
+2022-09-09	garmin_instinct2	53	79.3	51	134	24		
+2022-09-10	garmin_instinct2	64	86.1	63	139	24		
+2022-09-11	garmin_instinct2	55	68.0	53	109	24		
+2022-09-12	garmin_instinct2	51	67.0	50	123	24		
+2022-09-13	garmin_instinct2	52	71.0	48	122	24		
+2022-09-14	garmin_instinct2	51	80.4	50	147	24		
+2022-09-15	garmin_instinct2	55	79.9	53	177	24		
+2022-09-16	garmin_instinct2	55	73.3	51	111	24		
+2022-09-17	garmin_instinct2	55	74.1	50	134	24		
+2022-09-18	garmin_instinct2	57	75.9	60	118	23		
+2022-09-19	garmin_instinct2	56	78.7	51	150	23		
+2022-09-20	garmin_instinct2	57	74.8	50	135	24		
+2022-09-21	garmin_instinct2	53	80.1	51	125	24		
+2022-09-22	garmin_instinct2	59	73.9	56	125	22		
+2022-09-23	garmin_instinct2	54	84.2	51	180	19		
+2022-09-24	garmin_instinct2	61	80.6	59	125	22		
+2022-09-25	garmin_instinct2	53	66.4	49	116	24		
+2022-09-26	garmin_instinct2	51	65.8	48	137	24		
+2022-09-27	garmin_instinct2	50	74.0	46	170	24		
+2022-09-28	garmin_instinct2	59	77.3	61	123	24		
+2022-09-29	garmin_instinct2	53	70.0	50	129	24		
+2022-09-30	garmin_instinct2	58	78.5	54	129	24		
+2022-10-01	garmin_instinct2	54	71.1	51	110	17		
+2022-10-02	garmin_instinct2	58	85.9	60	132	15		
+2022-10-03	garmin_instinct2	53	68.2	49	111	24		
+2022-10-04	garmin_instinct2	54	66.9	53	125	24		
+2022-10-05	garmin_instinct2	52	68.9	49	123	24		
+2022-10-06	garmin_instinct2	50	65.0	48	104	24		
+2022-10-07	garmin_instinct2	50	65.9	48	114	24		
+2022-10-08	garmin_instinct2	51	66.6	48	117	24		
+2022-10-09	garmin_instinct2	52	66.7	50	119	22		
+2022-10-10	garmin_instinct2	51	64.3	48	127	22		
+2022-10-11	garmin_instinct2	55	88.3	61	127	14		
+2022-10-12	garmin_instinct2	51	63.4	48	106	24		
+2022-10-13	garmin_instinct2	51	73.6	49	172	24		
+2022-10-14	garmin_instinct2	51	66.5	49	124	22		
+2022-10-15	garmin_instinct2	51	67.3	47	166	24		
+2022-10-16	garmin_instinct2	51	60.4	50	114	14		
+2022-10-17	garmin_instinct2	50	66.5	48	117	24		
+2022-10-18	garmin_instinct2	58	70.2	54	122	24		
+2022-10-19	garmin_instinct2	47	65.5	46	127	24		
+2022-10-20	garmin_instinct2	48	61.2	47	138	24		
+2022-10-21	garmin_instinct2	49	62.7	48	114	24		
+2022-10-22	garmin_instinct2	49	65.3	47	118	18		
+2022-10-23	garmin_instinct2	54	77.6	57	120	6		
+2022-10-24	garmin_instinct2	52	63.4	49	114	24		
+2022-10-25	garmin_instinct2	50	62.8	49	118	24		
+2022-10-26	garmin_instinct2	48	62.4	47	121	24		
+2022-10-27	garmin_instinct2	48	62.4	45	128	24		
+2022-10-28	garmin_instinct2	47	65.4	44	131	24		
+2022-10-29	garmin_instinct2	49	63.1	48	106	24		
+2022-10-30	garmin_instinct2	48	64.0	45	114	24		
+2022-10-31	garmin_instinct2	50	65.9	45	117	24		
+2022-11-01	garmin_instinct2	47	54.8	45	83	10		
+2022-12-23	garmin_instinct2	53	84.6	55	146	15		
+2022-12-24	garmin_instinct2	50	72.6	49	131	24		
+2022-12-25	garmin_instinct2	51	66.6	49	121	24		
+2022-12-26	garmin_instinct2	53	69.4	51	114	22		
+2022-12-27	garmin_instinct2	50	69.3	48	138	24		
+2022-12-28	garmin_instinct2	51	66.3	49	113	24		
+2022-12-29	garmin_instinct2	44	63.5	42	116	24		
+2022-12-30	garmin_instinct2	54	76.0	54	123	15		
+2022-12-31	garmin_instinct2	44	65.3	43	137	23		
+2023-01-01	garmin_instinct2	51	68.2	48	117	24		
+2023-01-02	garmin_instinct2	46	52.2	46	69	11		
+2023-01-23	garmin_instinct2	50	71.1	48	139	24		
+2023-01-24	garmin_instinct2	50	60.0	47	102	12		
+2023-01-25	garmin_instinct2	49	68.9	46	121	22		
+2023-01-26	garmin_instinct2	60	81.1	58	130	24		
+2023-01-27	garmin_instinct2	48	55.0	47	71	10		
+2023-01-28	garmin_instinct2	56	78.3	56	139	10		
+2023-01-29	garmin_instinct2	47	65.1	47	110	21		
+2023-01-30	garmin_instinct2	50	63.6	47	117	24		
+2023-01-31	garmin_instinct2	45	65.9	44	126	24		
+2023-02-01	garmin_instinct2	47	69.8	47	133	24		
+2023-02-02	garmin_instinct2	53	74.2	57	119	24		
+2023-02-03	garmin_instinct2	49	68.2	47	138	24		
+2023-02-04	garmin_instinct2	49	70.1	46	118	23		
+2023-02-05	garmin_instinct2	53	66.7	52	119	23		
+2023-02-06	garmin_instinct2	48	67.8	46	157	24		
+2023-02-07	garmin_instinct2	47	65.2	45	126	24		
+2023-02-08	garmin_instinct2	49	64.3	43	119	24		
+2023-02-09	garmin_instinct2	48	72.4	45	128	24		
+2023-02-10	garmin_instinct2	53	76.1	57	133	24		
+2023-02-11	garmin_instinct2	47	71.2	46	133	24		
+2023-02-12	garmin_instinct2	56	77.6	55	140	24		
+2023-02-13	garmin_instinct2	50	73.5	49	133	23		
+2023-02-14	garmin_instinct2	46	64.8	46	130	24		
+2023-02-15	garmin_instinct2	45	68.8	44	142	24		
+2023-02-16	garmin_instinct2	54	79.2	52	142	24		
+2023-02-17	garmin_instinct2	52	75.9	50	139	24		
+2023-02-18	garmin_instinct2	53	74.1	49	139	24		
+2023-02-19	garmin_instinct2	54	78.1	53	125	24		
+2023-02-20	garmin_instinct2	50	72.0	48	146	22		
+2023-02-21	garmin_instinct2	48	71.9	48	125	24		
+2023-02-22	garmin_instinct2	47	73.0	46	135	24		
+2023-02-23	garmin_instinct2	61	75.4	56	140	24		
+2023-02-24	garmin_instinct2	60	72.2	57	117	24		
+2023-02-25	garmin_instinct2	51	66.0	48	113	24		
+2023-02-26	garmin_instinct2	48	65.7	46	118	24		
+2023-02-27	garmin_instinct2	50	66.8	47	112	24		
+2023-02-28	garmin_instinct2	55	71.2	53	120	24		
+2023-03-01	garmin_instinct2	52	65.6	48	113	23		
+2023-03-02	garmin_instinct2	49	65.6	45	118	24		
+2023-03-03	garmin_instinct2	49	72.8	47	129	24		
+2023-03-04	garmin_instinct2	55	74.0	58	122	22		
+2023-03-05	garmin_instinct2	54	68.1	49	112	24		
+2023-03-06	garmin_instinct2	56	74.5	55	127	24		
+2023-03-07	garmin_instinct2	49	73.1	47	127	24		
+2023-03-08	garmin_instinct2	49	73.3	44	152	24		
+2023-03-09	garmin_instinct2	51	71.4	48	124	24		
+2023-03-10	garmin_instinct2	54	70.0	52	113	24		
+2023-03-11	garmin_instinct2	51	85.6	49	160	24		
+2023-03-12	garmin_instinct2	53	66.1	45	116	22		
+2023-03-13	garmin_instinct2	47	64.8	44	114	24		
+2023-03-14	garmin_instinct2	47	64.1	46	119	24		
+2023-03-15	garmin_instinct2	55	71.6	54	116	24		
+2023-03-16	garmin_instinct2	49	65.5	47	131	24		
+2023-03-17	garmin_instinct2	46	63.8	44	131	24		
+2023-03-18	garmin_instinct2	55	68.0	52	130	24		
+2023-03-19	garmin_instinct2	50	65.3	49	124	24		
+2023-03-20	garmin_instinct2	47	62.5	45	123	24		
+2023-03-21	garmin_instinct2	47	61.3	44	114	23		
+2023-03-22	garmin_instinct2	46	58.7	43	112	20		
+2023-03-23	garmin_instinct2	51	67.8	49	131	24		
+2023-03-24	garmin_instinct2	45	64.8	44	135	24		
+2023-03-25	garmin_instinct2	52	76.7	55	136	24		
+2023-03-26	garmin_instinct2	52	73.0	49	147	23		
+2023-03-27	garmin_instinct2	48	58.2	41	107	24		
+2023-03-28	garmin_instinct2	44	57.1	43	106	19		
+2023-03-29	garmin_instinct2	46	63.0	43	119	24		
+2023-03-30	garmin_instinct2	45	61.7	44	109	24		
+2023-03-31	garmin_instinct2	46	62.0	45	120	24		
+2023-04-01	garmin_instinct2	45	65.2	42	127	24		
+2023-04-02	garmin_instinct2	46	59.7	44	109	24		
+2023-04-03	garmin_instinct2	46	58.8	44	116	24		
+2023-04-04	garmin_instinct2	45	63.0	43	113	24		
+2023-04-05	garmin_instinct2	50	74.9	52	132	24		
+2023-04-06	garmin_instinct2	48	62.1	46	109	24		
+2023-04-07	garmin_instinct2	45	72.0	43	151	24		
+2023-04-08	garmin_instinct2	59	73.1	57	121	24		
+2023-04-09	garmin_instinct2	46	59.2	44	110	24		
+2023-04-10	garmin_instinct2	46	61.3	46	119	23		
+2023-04-11	garmin_instinct2	47	64.2	44	116	24		
+2023-04-12	garmin_instinct2	50	66.3	47	126	24		
+2023-04-13	garmin_instinct2	47	66.0	45	127	24		
+2023-04-14	garmin_instinct2	53	92.9	53	170	24		
+2023-04-15	garmin_instinct2	52	88.0	58	169	24		
+2023-04-16	garmin_instinct2	53	69.6	52	109	24		
+2023-04-17	garmin_instinct2	49	63.8	46	131	24		
+2023-04-18	garmin_instinct2	48	60.3	46	101	24		
+2023-04-19	garmin_instinct2	47	62.9	44	129	24		
+2023-04-20	garmin_instinct2	47	64.7	44	122	24		
+2023-04-21	garmin_instinct2	51	68.7	49	114	21		
+2023-04-22	garmin_instinct2	49	68.8	47	116	24		
+2023-04-23	garmin_instinct2	53	71.5	54	127	24		
+2023-04-24	garmin_instinct2	48	63.9	47	119	22		
+2023-04-25	garmin_instinct2	49	60.9	47	121	24		
+2023-04-26	garmin_instinct2	46	59.4	44	103	24		
+2023-04-27	garmin_instinct2	48	63.5	43	126	24		
+2023-04-28	garmin_instinct2	47	64.6	46	132	24		
+2023-04-29	garmin_instinct2	49	65.4	46	104	24		
+2023-04-30	garmin_instinct2	52	67.2	52	112	22		
+2023-05-01	garmin_instinct2	53	68.8	51	115	14		
+2023-05-02	garmin_instinct2	46	62.4	44	115	24		
+2023-05-03	garmin_instinct2	48	69.2	45	125	24		
+2023-05-04	garmin_instinct2	58	74.9	57	125	24		
+2023-05-05	garmin_instinct2	51	73.7	49	121	24		
+2023-05-06	garmin_instinct2	51	71.3	50	108	24		
+2023-05-07	garmin_instinct2	52	73.5	48	122	24		
+2023-05-08	garmin_instinct2	52	73.4	49	123	24		
+2023-05-09	garmin_instinct2	55	78.9	53	123	24		
+2023-05-10	garmin_instinct2	50	72.3	48	142	24		
+2023-05-11	garmin_instinct2	51	70.5	48	114	24		
+2023-05-12	garmin_instinct2	52	81.6	48	144	24		
+2023-05-13	garmin_instinct2	56	78.8	53	130	24		
+2023-05-14	garmin_instinct2	56	79.5	54	133	21		
+2023-05-15	garmin_instinct2	56	75.5	53	123	24		
+2023-05-16	garmin_instinct2	53	73.3	49	126	24		
+2023-05-17	garmin_instinct2	51	71.9	49	112	23		
+2023-05-18	garmin_instinct2	52	71.2	51	142	21		
+2023-05-19	garmin_instinct2	50	71.9	48	132	24		
+2023-05-20	garmin_instinct2	48	67.6	47	115	24		
+2023-05-21	garmin_instinct2	48	73.9	45	135	24		
+2023-05-22	garmin_instinct2	53	70.8	49	134	24		
+2023-05-23	garmin_instinct2	49	71.4	48	135	24		
+2023-05-24	garmin_instinct2	50	67.9	48	121	23		
+2023-05-25	garmin_instinct2	47	66.2	45	118	24		
+2023-05-26	garmin_instinct2	48	79.3	46	171	24		
+2023-05-27	garmin_instinct2	48	67.4	46	115	24		
+2023-05-28	garmin_instinct2	51	72.8	49	159	24		
+2023-05-29	garmin_instinct2	50	70.0	46	126	24		
+2023-05-30	garmin_instinct2	51	64.7	47	111	24		
+2023-05-31	garmin_instinct2	46	67.9	43	167	24		
+2023-06-01	garmin_instinct2	49	67.3	46	111	24		
+2023-06-02	garmin_instinct2	48	68.6	46	130	24		
+2023-06-03	garmin_instinct2	48	83.6	45	171	24		
+2023-06-04	garmin_instinct2	50	69.4	48	113	21		
+2023-06-05	garmin_instinct2	47	65.2	45	110	24		
+2023-06-06	garmin_instinct2	46	63.6	43	124	24		
+2023-06-07	garmin_instinct2	48	67.4	44	114	24		
+2023-06-08	garmin_instinct2	46	69.0	43	104	24		
+2023-06-09	garmin_instinct2	52	68.2	51	100	23		
+2023-06-10	garmin_instinct2	47	76.2	45	131	24		
+2023-06-11	garmin_instinct2	52	75.4	51	127	23		
+2023-06-12	garmin_instinct2	45	64.2	44	110	24		
+2023-06-13	garmin_instinct2	47	66.7	45	116	24		
+2023-06-14	garmin_instinct2	45	86.3	44	149	24		
+2023-06-15	garmin_instinct2	52	73.9	50	126	24		
+2023-06-16	garmin_instinct2	47	65.5	45	116	24		
+2023-06-17	garmin_instinct2	45	68.7	44	169	22		
+2023-06-18	garmin_instinct2	46	58.5	45	109	24		
+2023-06-19	garmin_instinct2	49	64.7	46	108	21		
+2023-06-20	garmin_instinct2	44	64.0	42	135	24		
+2023-06-21	garmin_instinct2	51	70.1	49	140	24		
+2023-06-22	garmin_instinct2	43	64.6	42	113	24		
+2023-06-23	garmin_instinct2	41	62.9	40	151	24		
+2023-06-24	garmin_instinct2	44	67.1	43	136	24		
+2023-06-25	garmin_instinct2	47	62.5	46	128	24		
+2023-06-26	garmin_instinct2	45	65.2	40	146	23		
+2023-06-27	garmin_instinct2	45	62.4	44	124	24		
+2023-06-28	garmin_instinct2	44	60.5	43	116	24		
+2023-06-29	garmin_instinct2	44	75.3	42	154	24		
+2023-06-30	garmin_instinct2	49	64.7	48	121	22		
+2023-07-01	garmin_instinct2	44	73.2	43	173	24		
+2023-07-02	garmin_instinct2	47	60.5	45	114	22		
+2023-07-03	garmin_instinct2	49	65.5	47	126	16		
+2023-07-04	garmin_instinct2	44	66.5	42	134	24		
+2023-07-05	garmin_instinct2	48	61.5	39	120	24		
+2023-07-06	garmin_instinct2	46	58.2	44	110	24		
+2023-07-07	garmin_instinct2	42	59.0	41	108	24		
+2023-07-08	garmin_instinct2	45	63.3	43	128	16		
+2023-07-09	garmin_instinct2	50	75.4	52	117	24		
+2023-07-10	garmin_instinct2	48	65.0	47	133	24		
+2023-07-11	garmin_instinct2	47	62.8	45	115	24		
+2023-07-12	garmin_instinct2	44	59.5	43	129	22		
+2023-07-13	garmin_instinct2	43	73.2	42	150	24		
+2023-07-14	garmin_instinct2	50	69.5	49	125	24		
+2023-07-15	garmin_instinct2	45	65.5	42	144	24		
+2023-07-16	garmin_instinct2	50	60.4	42	114	24		
+2023-07-17	garmin_instinct2	44	58.3	41	122	24		
+2023-07-18	garmin_instinct2	41	60.2	40	114	24		
+2023-07-19	garmin_instinct2	44	61.3	42	112	24		
+2023-07-20	garmin_instinct2	49	69.1	50	111	18		
+2023-07-21	garmin_instinct2	45	60.5	44	117	24		
+2023-07-22	garmin_instinct2	43	60.5	42	120	24		
+2023-07-23	garmin_instinct2	43	65.5	42	118	24		
+2023-07-24	garmin_instinct2	48	75.8	49	133	24		
+2023-07-25	garmin_instinct2	47	54.5	45	68	8		
+2023-07-29	garmin_instinct2	46	60.0	44	110	24		
+2023-07-30	garmin_instinct2	47	59.8	44	116	24		
+2023-07-31	garmin_instinct2	44	59.0	43	114	24		
+2023-08-01	garmin_instinct2	44	58.4	42	103	24		
+2023-08-02	garmin_instinct2	47	72.6	44	139	24		
+2023-08-03	garmin_instinct2	56	73.3	54	124	24		
+2023-08-04	garmin_instinct2	47	60.2	45	99	23		
+2023-08-05	garmin_instinct2	45	65.7	44	162	17		
+2023-08-08	garmin_instinct2	49	76.7	46	129	24		
+2023-08-09	garmin_instinct2	50	73.8	48	131	23		
+2023-08-10	garmin_instinct2	48	63.3	47	110	24		
+2023-08-11	garmin_instinct2	50	77.1	48	134	24		
+2023-08-12	garmin_instinct2	62	76.0	60	122	24		
+2023-08-13	garmin_instinct2	50	67.3	48	121	24		
+2023-08-14	garmin_instinct2	48	66.1	46	149	24		
+2023-08-15	garmin_instinct2	45	56.0	44	115	14		
+2023-08-22	garmin_instinct2	49	69.4	47	129	24		
+2023-08-23	garmin_instinct2	48	68.2	46	145	24		
+2023-08-24	garmin_instinct2	46	63.5	45	125	24		
+2023-08-25	garmin_instinct2	49	67.9	47	122	17		
+2023-08-26	garmin_instinct2	46	71.8	45	147	24		
+2023-08-27	garmin_instinct2	52	68.9	54	96	12		
+2023-08-28	garmin_instinct2	46	64.9	45	124	24		
+2023-08-29	garmin_instinct2	52	89.9	59	125	21		
+2023-08-30	garmin_instinct2	52	68.0	49	135	24		
+2023-08-31	garmin_instinct2	47	63.3	46	130	24		
+2023-09-01	garmin_instinct2	45	62.0	44	120	24		
+2023-09-02	garmin_instinct2	47	63.7	45	121	24		
+2023-09-03	garmin_instinct2	46	61.2	44	111	24		
+2023-09-04	garmin_instinct2	46	60.3	45	104	23		
+2023-09-05	garmin_instinct2	45	59.3	43	111	24		
+2023-09-06	garmin_instinct2	46	60.2	44	107	24		
+2023-09-07	garmin_instinct2	50	64.5	49	119	15		
+2023-09-08	garmin_instinct2	50	65.5	52	117	24		
+2023-09-09	garmin_instinct2	44	66.6	43	131	24		
+2023-09-10	garmin_instinct2	51	63.5	49	113	24		
+2023-09-11	garmin_instinct2	46	62.4	44	109	22		
+2023-09-12	garmin_instinct2	48	61.2	46	116	17		
+2023-09-13	garmin_instinct2	52	66.6	49	109	16		
+2023-09-14	garmin_instinct2	45	60.8	43	124	24		
+2023-09-15	garmin_instinct2	44	63.0	42	120	24		
+2023-09-16	garmin_instinct2	52	70.9	51	124	24		
+2023-09-17	garmin_instinct2	44	63.5	42	110	24		
+2023-09-18	garmin_instinct2	43	59.3	42	105	24		
+2023-09-19	garmin_instinct2	51	67.7	47	120	16		
+2023-09-20	garmin_instinct2	51	60.6	54	68	3		
+2023-09-21	garmin_instinct2	49	65.3	47	118	24		
+2023-09-22	garmin_instinct2	46	67.8	44	137	24		
+2023-09-23	garmin_instinct2	54	71.9	47	126	24		
+2023-09-24	garmin_instinct2	53	77.5	55	113	24		
+2023-09-25	garmin_instinct2	54	70.0	52	117	24		
+2023-09-26	garmin_instinct2	55	71.2	52	140	24		
+2023-09-27	garmin_instinct2	50	65.7	43	117	24		
+2023-09-28	garmin_instinct2	48	63.3	45	119	24		
+2023-09-29	garmin_instinct2	48	60.7	46	119	24		
+2023-09-30	garmin_instinct2	47	62.7	45	145	23		
+2023-10-01	garmin_instinct2	44	65.3	42	151	24		
+2023-10-02	garmin_instinct2	47	61.3	44	112	24		
+2023-10-03	garmin_instinct2	46	65.2	43	145	24		
+2023-10-04	garmin_instinct2	45	65.4	43	116	24		
+2023-10-05	garmin_instinct2	50	72.3	53	116	15		
+2023-10-06	garmin_instinct2	44	59.1	41	111	24		
+2023-10-07	garmin_instinct2	45	63.9	42	134	24		
+2023-10-08	garmin_instinct2	44	63.6	43	164	24		
+2023-10-09	garmin_instinct2	45	59.2	43	122	21		
+2023-10-10	garmin_instinct2	50	61.8	48	114	14		
+2023-10-11	garmin_instinct2	45	66.7	42	152	24		
+2023-10-12	garmin_instinct2	46	58.2	45	99	24		
+2023-10-13	garmin_instinct2	44	58.7	42	106	24		
+2023-10-14	garmin_instinct2	44	62.1	43	106	22		
+2023-10-15	garmin_instinct2	50	70.8	49	126	22		
+2023-10-24	garmin_instinct2	44	59.0	43	116	24		
+2023-10-25	garmin_instinct2	44	60.3	42	115	17		
+2023-10-26	garmin_instinct2	50	68.3	49	108	16		
+2023-10-27	garmin_instinct2	48	62.8	46	116	24		
+2023-10-28	garmin_instinct2	47	62.3	46	132	24		
+2023-10-29	garmin_instinct2	45	62.6	43	110	21		
+2023-10-30	garmin_instinct2	50	72.2	53	129	16		
+2023-10-31	garmin_instinct2	47	62.6	44	122	24		
+2023-11-01	garmin_instinct2	48	62.9	46	120	17		
+2023-11-02	garmin_instinct2	52	54.8	50	74	1		
+2023-11-03	garmin_instinct2	48	78.5	45	161	14		
+2023-11-05	garmin_instinct2	51	65.4	49	127	16		
+2023-11-06	garmin_instinct2	46	66.3	44	119	24		
+2023-11-07	garmin_instinct2	45	66.7	43	130	20		
+2023-11-08	garmin_instinct2	44	61.0	43	109	22		
+2023-11-09	garmin_instinct2	66	66.0	66	66	1		
+2023-11-10	garmin_instinct2	51	69.2	45	115	17		
+2023-11-11	garmin_instinct2	47	58.5	45	74	10		
+2023-11-12	garmin_instinct2	48	71.9	46	170	21		
+2023-11-13	garmin_instinct2	45	63.4	43	121	24		
+2023-11-14	garmin_instinct2	45	62.3	44	114	24		
+2023-11-15	garmin_instinct2	50	68.3	49	102	13		
+2023-11-16	garmin_instinct2	45	65.4	42	121	23		
+2023-11-17	garmin_instinct2	45	66.8	43	102	24		
+2023-11-18	garmin_instinct2	46	67.3	44	109	24		
+2023-11-19	garmin_instinct2	47	70.6	44	151	21		
+2023-11-20	garmin_instinct2	50	67.2	48	103	23		
+2023-11-21	garmin_instinct2	47	66.2	45	112	24		
+2023-11-22	garmin_instinct2	46	62.4	44	104	24		
+2023-11-23	garmin_instinct2	51	74.5	52	124	24		
+2023-11-24	garmin_instinct2	49	71.1	48	120	24		
+2023-11-25	garmin_instinct2	50	64.8	49	103	24		
+2023-11-26	garmin_instinct2	49	61.9	47	91	24		
+2023-11-27	garmin_instinct2	50	63.8	48	112	24		
+2023-11-28	garmin_instinct2	51	62.5	48	104	24		
+2023-11-29	garmin_instinct2	48	62.9	45	111	24		
+2023-11-30	garmin_instinct2	51	63.8	48	103	24		
+2023-12-01	garmin_instinct2	49	65.5	48	121	24		
+2023-12-02	garmin_instinct2	49	68.2	47	118	24		
+2023-12-03	garmin_instinct2	50	69.6	48	131	24		
+2023-12-04	garmin_instinct2	50	64.4	50	94	24		
+2023-12-05	garmin_instinct2	48	68.4	46	132	24		
+2023-12-06	garmin_instinct2	52	67.2	50	112	24		
+2023-12-07	garmin_instinct2	53	74.3	57	114	24		
+2023-12-08	garmin_instinct2	50	69.7	47	94	24		
+2023-12-09	garmin_instinct2	50	68.6	47	107	24		
+2023-12-10	garmin_instinct2	52	68.6	50	117	24		
+2023-12-11	garmin_instinct2	54	77.2	34	121	15		
+2023-12-12	garmin_instinct2	55	76.5	56	129	24		
+2023-12-13	garmin_instinct2	54	67.8	49	111	23		
+2023-12-14	garmin_instinct2	51	62.8	48	114	24		
+2023-12-15	garmin_instinct2	50	65.1	48	120	24		
+2023-12-16	garmin_instinct2	48	67.9	46	121	24		
+2023-12-17	garmin_instinct2	47	64.1	45	108	24		
+2023-12-18	garmin_instinct2	51	67.7	48	121	24		
+2023-12-19	garmin_instinct2	46	66.4	44	148	24		
+2023-12-20	garmin_instinct2	45	61.6	44	115	24		
+2023-12-21	garmin_instinct2	47	71.2	45	124	24		
+2023-12-22	garmin_instinct2	52	66.1	49	115	24		
+2023-12-23	garmin_instinct2	49	76.9	45	167	24		
+2023-12-24	garmin_instinct2	52	76.4	56	129	24		
+2023-12-25	garmin_instinct2	48	76.2	46	138	24		
+2023-12-26	garmin_instinct2	53	70.5	48	127	24		
+2023-12-27	garmin_instinct2	52	76.1	54	132	24		
+2023-12-28	garmin_instinct2	49	69.8	47	136	24		
+2023-12-29	garmin_instinct2	56	70.8	51	128	24		
+2023-12-30	garmin_instinct2	47	71.0	45	125	24		
+2023-12-31	garmin_instinct2	50	62.8	48	111	24		
+2024-01-01	garmin_instinct2	50	72.0	47	134	24		
+2024-01-02	garmin_instinct2	49	71.1	48	141	24		
+2024-01-03	garmin_instinct2	50	67.3	48	132	24		
+2024-01-04	garmin_instinct2	50	76.3	48	135	24		
+2024-01-05	garmin_instinct2	52	77.6	51	157	24		
+2024-01-06	garmin_instinct2	53	69.8	52	139	24		
+2024-01-07	garmin_instinct2	50	66.5	48	122	24		
+2024-01-08	garmin_instinct2	50	66.9	48	136	24		
+2024-01-09	garmin_instinct2	51	66.6	48	121	24		
+2024-01-10	garmin_instinct2	49	64.4	48	118	24		
+2024-01-11	garmin_instinct2	49	68.6	48	122	24		
+2024-01-12	garmin_instinct2	53	70.8	49	138	24		
+2024-01-13	garmin_instinct2	51	67.2	49	124	24		
+2024-01-14	garmin_instinct2	51	64.0	48	126	24		
+2024-01-15	garmin_instinct2	52	69.3	49	148	24		
+2024-01-16	garmin_instinct2	48	76.7	46	131	24		
+2024-01-17	garmin_instinct2	52	69.5	48	137	24		
+2024-01-18	garmin_instinct2	51	70.9	49	128	24		
+2024-01-19	garmin_instinct2	51	68.7	48	120	24		
+2024-01-20	garmin_instinct2	48	68.3	47	138	24		
+2024-01-21	garmin_instinct2	47	61.6	47	130	24		
+2024-01-22	garmin_instinct2	48	62.5	44	117	24		
+2024-01-23	garmin_instinct2	47	67.9	46	122	24		
+2024-01-24	garmin_instinct2	50	70.6	49	138	24		
+2024-01-25	garmin_instinct2	51	77.2	48	172	24		
+2024-01-26	garmin_instinct2	49	70.3	48	129	24		
+2024-01-27	garmin_instinct2	48	64.2	46	134	24		
+2024-01-28	garmin_instinct2	46	58.7	45	136	23		
+2024-01-29	garmin_instinct2	45	71.5	44	132	21		
+2024-01-30	garmin_instinct2	52	69.1	48	112	16		
+2024-01-31	garmin_instinct2	46	71.0	43	126	24		
+2024-02-01	garmin_instinct2	50	69.5	47	124	24		
+2024-02-02	garmin_instinct2	48	76.1	47	131	21		
+2024-02-03	garmin_instinct2	48	70.7	47	136	24		
+2024-02-04	garmin_instinct2	49	67.5	48	124	24		
+2024-02-05	garmin_instinct2	52	73.6	47	125	24		
+2024-02-06	garmin_instinct2	53	70.7	50	132	24		
+2024-02-07	garmin_instinct2	50	66.4	48	111	18		
+2024-02-08	garmin_instinct2	50	69.2	47	128	23		
+2024-02-09	garmin_instinct2	48	63.7	46	118	24		
+2024-02-10	garmin_instinct2	48	67.8	44	116	24		
+2024-02-11	garmin_instinct2	47	68.4	46	117	24		
+2024-02-12	garmin_instinct2	46	74.3	44	148	23		
+2024-02-13	garmin_instinct2	52	74.9	50	134	24		
+2024-02-14	garmin_instinct2	53	75.3	52	117	21		
+2024-02-15	garmin_instinct2	52	82.4	50	129	24		
+2024-02-16	garmin_instinct2	55	95.2	38	161	24		
+2024-02-17	garmin_instinct2	56	78.4	69	118	2		
+2024-04-06	garmin_instinct2	60	76.1	55	121	11		
+2024-04-07	garmin_instinct2	64	79.2	61	108	21		
+2024-04-08	garmin_instinct2	52	70.8	49	113	24		
+2024-04-09	garmin_instinct2	55	77.4	50	152	24		
+2024-04-10	garmin_instinct2	53	70.6	48	139	24		
+2024-04-11	garmin_instinct2	56	72.7	52	115	24		
+2024-04-12	garmin_instinct2	49	68.9	43	112	24		
+2024-04-13	garmin_instinct2	59	79.4	59	126	24		
+2024-04-14	garmin_instinct2	52	73.8	47	152	24		
+2024-04-15	garmin_instinct2	53	72.8	50	120	24		
+2024-04-16	garmin_instinct2	49	65.6	46	108	24		
+2024-04-17	garmin_instinct2	49	68.5	47	119	24		
+2024-04-18	garmin_instinct2	53	69.3	51	118	24		
+2024-04-19	garmin_instinct2	48	69.5	46	122	23		
+2024-04-20	garmin_instinct2	55	76.0	57	122	24		
+2024-04-21	garmin_instinct2	55	74.7	55	119	24		
+2024-04-22	garmin_instinct2	51	62.7	49	112	24		
+2024-04-23	garmin_instinct2	50	64.9	49	109	24		
+2024-04-24	garmin_instinct2	51	65.9	47	111	24		
+2024-04-25	garmin_instinct2	53	64.5	50	129	24		
+2024-04-26	garmin_instinct2	51	77.0	49	117	24		
+2024-04-27	garmin_instinct2	56	77.3	59	116	19		
+2024-04-28	garmin_instinct2	55	80.2	48	131	24		
+2024-04-29	garmin_instinct2	57	79.2	55	121	21		
+2024-04-30	garmin_instinct2	51	74.4	50	122	12		
+2024-05-01	garmin_instinct2	51	63.0	47	126	24		
+2024-05-02	garmin_instinct2	48	66.5	47	122	24		
+2024-05-03	garmin_instinct2	46	63.4	45	131	24		
+2024-05-04	garmin_instinct2	49	71.4	47	131	24		
+2024-05-05	garmin_instinct2	47	61.2	47	122	24		
+2024-05-06	garmin_instinct2	48	65.7	46	125	14		
+2024-05-07	garmin_instinct2	52	80.2	55	139	15		
+2024-05-08	garmin_instinct2	50	67.3	49	107	24		
+2024-05-09	garmin_instinct2	48	66.2	46	118	24		
+2024-05-10	garmin_instinct2	49	65.4	48	111	24		
+2024-05-11	garmin_instinct2	50	73.9	48	131	24		
+2024-05-12	garmin_instinct2	53	74.8	52	130	24		
+2024-05-13	garmin_instinct2	53	73.7	53	118	24		
+2024-05-14	garmin_instinct2	52	76.0	51	130	24		
+2024-05-15	garmin_instinct2	55	81.4	54	125	24		
+2024-05-16	garmin_instinct2	53	77.0	50	124	24		
+2024-05-17	garmin_instinct2	55	81.6	52	123	24		
+2024-05-18	garmin_instinct2	56	82.6	55	122	24		
+2024-05-19	garmin_instinct2	57	82.7	56	122	24		
+2024-05-20	garmin_instinct2	57	80.3	52	141	24		
+2024-05-21	garmin_instinct2	52	74.5	49	121	23		
+2024-05-22	garmin_instinct2	55	61.2	51	87	8		
+2024-05-24	garmin_instinct2	59	79.3	60	133	17		
+2024-05-25	garmin_instinct2	54	76.8	49	114	24		
+2024-05-26	garmin_instinct2	58	74.9	47	136	24		
+2024-05-27	garmin_instinct2	54	73.7	49	119	24		
+2024-05-28	garmin_instinct2	58	75.0	54	117	24		
+2024-05-29	garmin_instinct2	55	77.6	50	132	24		
+2024-05-30	garmin_instinct2	56	74.2	51	115	23		
+2024-05-31	garmin_instinct2	55	75.5	50	131	24		
+2024-06-01	garmin_instinct2	50	71.5	47	131	24		
+2024-06-02	garmin_instinct2	53	68.4	49	139	24		
+2024-06-03	garmin_instinct2	52	72.1	49	152	24		
+2024-06-04	garmin_instinct2	55	71.7	50	129	24		
+2024-06-05	garmin_instinct2	52	71.6	50	133	24		
+2024-06-06	garmin_instinct2	54	76.5	52	141	23		
+2024-06-07	garmin_instinct2	55	85.0	52	135	24		
+2024-06-08	garmin_instinct2	57	79.5	55	121	24		
+2024-06-09	garmin_instinct2	53	77.7	49	144	24		
+2024-06-10	garmin_instinct2	55	71.8	52	118	24		
+2024-06-11	garmin_instinct2	50	66.8	47	120	24		
+2024-06-12	garmin_instinct2	50	71.8	49	155	24		
+2024-06-13	garmin_instinct2	54	70.6	48	110	16		
+2024-06-14	garmin_instinct2	55	69.4	50	104	24		
+2024-06-15	garmin_instinct2	53	68.3	49	98	24		
+2024-06-16	garmin_instinct2	50	72.7	48	135	24		
+2024-06-17	garmin_instinct2	54	74.6	51	116	24		
+2024-06-18	garmin_instinct2	51	75.3	48	133	24		
+2024-06-19	garmin_instinct2	53	72.0	50	132	24		
+2024-06-20	garmin_instinct2	52	73.1	49	121	24		
+2024-06-21	garmin_instinct2	52	78.8	50	134	24		
+2024-06-22	garmin_instinct2	53	74.5	51	130	24		
+2024-06-23	garmin_instinct2	51	72.0	49	106	24		
+2024-06-24	garmin_instinct2	54	75.4	52	143	23		
+2024-06-25	garmin_instinct2	54	82.5	51	123	24		
+2024-06-26	garmin_instinct2	56	78.9	60	146	24		
+2024-06-27	garmin_instinct2	53	91.4	49	152	24		
+2024-06-28	garmin_instinct2	54	73.8	51	113	24		
+2024-06-29	garmin_instinct2	50	80.5	47	141	24		
+2024-06-30	garmin_instinct2	53	69.1	48	124	24		
+2024-07-01	garmin_instinct2	52	72.2	47	124	24		
+2024-07-02	garmin_instinct2	54	72.4	48	117	22		
+2024-07-03	garmin_instinct2	55	72.7	52	121	24		
+2024-07-04	garmin_instinct2	56	69.6	52	122	24		
+2024-07-05	garmin_instinct2	55	66.8	51	96	24		
+2024-07-06	garmin_instinct2	52	58.6	49	93	9		
+2024-08-10	garmin_instinct2	57	73.6	53	108	24		
+2024-08-11	garmin_instinct2	53	67.0	50	122	24		
+2024-08-12	garmin_instinct2	51	63.8	49	110	24		
+2024-08-13	garmin_instinct2	49	64.5	47	114	24		
+2024-08-14	garmin_instinct2	51	69.7	49	130	24		
+2024-08-15	garmin_instinct2	51	75.8	48	148	24		
+2024-08-16	garmin_instinct2	54	72.0	50	126	24		
+2024-08-17	garmin_instinct2	52	69.8	50	102	17		
+2024-08-18	garmin_instinct2	52	68.3	49	102	24		
+2024-08-19	garmin_instinct2	51	68.2	49	105	23		
+2024-08-20	garmin_instinct2	54	59.1	51	75	8		
+2024-08-23	garmin_instinct2	59	72.5	54	108	24		
+2024-08-24	garmin_instinct2	53	67.4	50	107	24		
+2024-08-25	garmin_instinct2	51	73.1	49	116	24		
+2024-08-26	garmin_instinct2	53	68.6	50	104	24		
+2024-08-27	garmin_instinct2	52	71.7	50	114	20		
+2024-08-28	garmin_instinct2	58	81.7	64	117	14		
+2024-08-29	garmin_instinct2	57	76.7	54	131	24		
+2024-08-30	garmin_instinct2	54	77.7	51	126	24		
+2024-08-31	garmin_instinct2	57	74.2	54	112	24		
+2024-09-01	garmin_instinct2	55	71.9	53	107	24		
+2024-09-02	garmin_instinct2	58	65.9	54	91	13		
+2024-09-03	garmin_instinct2	51	76.8	49	126	24		
+2024-09-04	garmin_instinct2	59	78.9	57	118	24		
+2024-09-05	garmin_instinct2	57	82.2	53	120	24		
+2024-09-06	garmin_instinct2	54	79.3	51	129	24		
+2024-09-07	garmin_instinct2	57	75.8	55	121	24		
+2024-09-08	garmin_instinct2	57	84.6	53	153	24		
+2024-09-09	garmin_instinct2	60	81.8	56	139	24		
+2024-09-10	garmin_instinct2	56	77.1	51	161	24		
+2024-09-11	garmin_instinct2	53	73.6	51	136	24		
+2024-09-12	garmin_instinct2	54	70.5	51	109	24		
+2024-09-13	garmin_instinct2	53	66.9	49	111	24		
+2024-09-14	garmin_instinct2	48	63.3	46	100	24		
+2024-09-15	garmin_instinct2	49	67.6	46	114	24		
+2024-09-16	garmin_instinct2	48	69.4	46	131	24		
+2024-09-17	garmin_instinct2	51	67.0	47	119	22		
+2024-09-18	garmin_instinct2	51	74.2	48	124	24		
+2024-09-19	garmin_instinct2	51	67.0	49	121	24		
+2024-09-20	apple_watch_ultra2		71.7	60	100	7	28.9	2
+2024-09-20	garmin_instinct2	49	77.0	47	152	15		
+2024-09-21	apple_watch_ultra2	64	72.9	48	146	24	37.4	6
+2024-09-22	apple_watch_ultra2	63	71.5	45	143	23	47.6	5
+2024-09-23	apple_watch_ultra2	73	79.6	48	159	24	35.8	6
+2024-09-24	apple_watch_ultra2	71	79.2	51	141	23	31.0	6
+2024-09-25	apple_watch_ultra2	73	76.9	50	147	24	35.1	6
+2024-09-26	apple_watch_ultra2	71	80.3	50	145	24	27.1	6
+2024-09-27	apple_watch_ultra2	67	74.5	50	137	24	48.3	6
+2024-09-28	apple_watch_ultra2	59	70.9	48	126	24	39.2	6
+2024-09-29	apple_watch_ultra2	67	77.1	47	143	24	43.1	6
+2024-09-30	apple_watch_ultra2		76.2	53	130	24	34.2	6
+2024-10-01	apple_watch_ultra2	60	69.1	49	133	24	46.8	6
+2024-10-02	apple_watch_ultra2	70	79.2	46.00000000000001	138	23	43.2	6
+2024-10-03	apple_watch_ultra2	69	74.1	49	147	24	52.5	6
+2024-10-04	apple_watch_ultra2	58	66.2	48	137	24	66.0	6
+2024-10-05	apple_watch_ultra2	62.00000000000001	67.4	48	127	24	49.4	6
+2024-10-06	apple_watch_ultra2	64	76.1	47	143	24	49.1	6
+2024-10-07	apple_watch_ultra2	58	71.8	48	122	24	55.4	6
+2024-10-08	apple_watch_ultra2	60	70.7	47	149	23	33.5	5
+2024-10-09	apple_watch_ultra2	60	72.5	47	134	21	45.7	6
+2024-10-10	apple_watch_ultra2		81.5	53	145	17	34.5	4
+2024-10-11	apple_watch_ultra2	70	72.4	47	124.00000000000001	24	32.5	6
+2024-10-12	apple_watch_ultra2	63	83.0	51	140	23	34.3	6
+2024-10-13	apple_watch_ultra2	70	76.3	46.00000000000001	139.00000000000003	24	40.9	6
+2024-10-14	apple_watch_ultra2	59	70.6	48	122	24	57.4	6
+2024-10-15	apple_watch_ultra2	67	74.4	47	141	22	43.4	6
+2024-10-16	apple_watch_ultra2	62.00000000000001	72.7	46.00000000000001	137	24	40.3	6
+2024-10-17	apple_watch_ultra2	59	69.0	49	153	24	45.4	6
+2024-10-18	apple_watch_ultra2	60	68.9	45	127	24	56.6	6
+2024-10-19	apple_watch_ultra2	63	68.3	47	122.99999999999999	24	41.1	6
+2024-10-20	apple_watch_ultra2	60	69.1	47	135	24	49.6	6
+2024-10-21	apple_watch_ultra2	64	74.6	45	137	24	43.2	6
+2024-10-22	apple_watch_ultra2	63	73.9	47	138	24	42.5	6
+2024-10-23	apple_watch_ultra2	59	66.2	46	124.00000000000001	24	43.5	6
+2024-10-24	apple_watch_ultra2	63	73.6	47	142	22	61.3	6
+2024-10-25	apple_watch_ultra2		71.5	52	117	17	39.6	4
+2024-10-26	apple_watch_ultra2	64	68.1	46.00000000000001	119	24	39.2	6
+2024-10-27	apple_watch_ultra2	58	64.8	46	126	24	49.7	6
+2024-10-28	apple_watch_ultra2	60	68.9	45	135	24	51.0	6
+2024-10-29	apple_watch_ultra2	66	71.8	46	135	24	33.6	6
+2024-10-30	apple_watch_ultra2	64	67.9	47	138	23	53.3	6
+2024-10-31	apple_watch_ultra2		68.9	45	134	24	31.6	6
+2024-11-01	apple_watch_ultra2	59	65.6	46	124.00000000000001	24	57.1	5
+2024-11-02	apple_watch_ultra2	59	68.3	46.00000000000001	125.00000000000001	22	39.3	5
+2024-11-03	apple_watch_ultra2	64	70.9	48	119	24	43.2	7
+2024-11-04	apple_watch_ultra2	61	68.3	47	136	24	50.4	6
+2024-11-05	apple_watch_ultra2	61	79.0	50	153	24	32.9	6
+2024-11-06	apple_watch_ultra2	69	77.9	44	139.00000000000003	21	39.0	6
+2024-11-07	apple_watch_ultra2	68	76.6	49	132	20	47.4	4
+2024-11-08	apple_watch_ultra2	62.00000000000001	70.4	50	120	24	42.8	7
+2024-11-09	apple_watch_ultra2	59	69.7	55	133	18	44.0	6
+2024-11-10	apple_watch_ultra2	55	66.9	45	133	24	41.4	6
+2024-11-11	apple_watch_ultra2	61	67.9	47	141	24	50.8	5
+2024-11-12	apple_watch_ultra2	70	74.8	45	127	24	32.0	6
+2024-11-13	apple_watch_ultra2	64	77.1	48	145	23	36.2	6
+2024-11-14	apple_watch_ultra2	67	72.1	46.00000000000001	125.00000000000001	24	39.1	6
+2024-11-15	apple_watch_ultra2	79	76.6	49	132	15	33.5	4
+2024-11-16	apple_watch_ultra2	67	83.8	50	142	24	36.8	6
+2024-11-17	apple_watch_ultra2	59	70.2	49	139.00000000000003	24	36.9	6
+2024-11-18	apple_watch_ultra2	64	80.5	49	141	22	39.0	5
+2024-11-19	apple_watch_ultra2	59	72.5	48	151	23	57.6	7
+2024-11-20	apple_watch_ultra2	59	72.5	48	137	24	41.8	6
+2024-11-21	apple_watch_ultra2	59	76.7	48	143	24	26.8	6
+2024-11-22	apple_watch_ultra2	61	79.1	52	148	24	51.1	6
+2024-11-23	apple_watch_ultra2	63	72.8	54	122.99999999999999	24	46.0	6
+2024-11-24	apple_watch_ultra2	59	72.6	54	142	22	50.5	6
+2024-11-25	apple_watch_ultra2	58	68.4	50	137	24	37.6	6
+2024-11-26	apple_watch_ultra2	72	79.4	53	133	24	33.4	7
+2024-11-27	apple_watch_ultra2	70	80.9	55	142	24	39.6	6
+2024-11-28	apple_watch_ultra2	69	78.4	56	131	24	40.9	6
+2024-11-29	apple_watch_ultra2	64	75.0	54	138	24	46.3	5
+2024-11-30	apple_watch_ultra2	69	75.9	55	117	24	34.3	12
+2024-12-01	apple_watch_ultra2		72.3	57	115	24	41.0	12
+2024-12-02	apple_watch_ultra2	81	84.8	52	120	24	26.1	11
+2024-12-03	apple_watch_ultra2	69	84.7	59	133	24	29.5	13
+2024-12-04	apple_watch_ultra2	66	84.7	54	138	24	35.3	12
+2024-12-05	apple_watch_ultra2	66	74.3	53	127	24	46.5	12
+2024-12-06	apple_watch_ultra2	64	75.5	52	135	23	39.5	12
+2024-12-07	apple_watch_ultra2	67	79.4	56	135	24	39.7	12
+2024-12-08	apple_watch_ultra2	66	75.0	52	130	24	37.4	12
+2024-12-09	apple_watch_ultra2	65	79.1	55	132	24	37.2	11
+2024-12-10	apple_watch_ultra2	70	86.2	63	134	23	38.3	12
+2024-12-11	apple_watch_ultra2	66	77.4	55	125.00000000000001	23	35.5	11
+2024-12-12	apple_watch_ultra2	68	77.2	57	140	24	34.7	11
+2024-12-13	apple_watch_ultra2	72	85.8	47	133	22	28.6	11
+2024-12-14	apple_watch_ultra2	70	80.0	55	122.99999999999999	24	34.6	16
+2024-12-15	apple_watch_ultra2	66	70.9	54	105	22	46.3	11
+2024-12-16	apple_watch_ultra2	67	73.2	50	115	23	37.5	11
+2024-12-17	apple_watch_ultra2	73	77.9	56	126	23	29.8	11
+2024-12-18	apple_watch_ultra2	72	78.8	54	136	24	34.9	12
+2024-12-19	apple_watch_ultra2	67	73.8	52	124.00000000000001	23	36.4	12
+2024-12-20	apple_watch_ultra2	83	92.6	53	161	24	34.4	11
+2024-12-21	apple_watch_ultra2	69	70.8	53	87	13	38.7	6
+2024-12-22	apple_watch_ultra2	75	81.6	58	139.00000000000003	24	34.0	13
+2024-12-23	apple_watch_ultra2	73	78.3	52	140	24	37.2	12
+2024-12-24	apple_watch_ultra2	72	79.3	47	126	24	29.7	12
+2024-12-25	apple_watch_ultra2	69	71.1	50	116	24	39.6	12
+2024-12-26	apple_watch_ultra2	75	76.1	54	107.00000000000001	24	40.0	12
+2024-12-27	apple_watch_ultra2	70	77.2	57	130	23	38.1	12
+2024-12-28	apple_watch_ultra2	72	77.1	54	138	24	50.0	12
+2024-12-29	apple_watch_ultra2	63	71.3	54	109	24	52.5	12
+2024-12-30	apple_watch_ultra2	67	72.8	54	99	22	42.3	11
+2024-12-31	apple_watch_ultra2		79.8	66	117	13	31.9	6
+2025-01-01	apple_watch_ultra2	68	77.5	59	126	18	31.4	9
+2025-01-02	apple_watch_ultra2	65	71.2	51	108	24	50.1	12
+2025-01-03	apple_watch_ultra2	73	79.8	54	124.00000000000001	24	37.8	12
+2025-01-04	apple_watch_ultra2	69	74.7	58	125.00000000000001	15	45.0	7
+2025-01-05	apple_watch_ultra2	67	74.5	55	125.00000000000001	22	37.9	11
+2025-01-06	apple_watch_ultra2		84.2	60	124.00000000000001	17	35.5	9
+2025-01-07	apple_watch_ultra2	69	73.0	53	129	24	40.1	11
+2025-01-08	apple_watch_ultra2	73	79.6	51	132	24	37.2	12
+2025-01-09	apple_watch_ultra2	73	84.5	58	126	23	21.5	11
+2025-01-10	apple_watch_ultra2	80	85.7	56	119	24	30.4	12
+2025-01-11	apple_watch_ultra2	70	82.2	52	127	24	29.2	11
+2025-01-12	apple_watch_ultra2	66	75.1	54	125.00000000000001	24	46.0	13
+2025-01-13	apple_watch_ultra2	70	79.0	54	135	24	37.1	12
+2025-01-14	apple_watch_ultra2	64	69.6	53	131	23	49.4	12
+2025-01-15	apple_watch_ultra2	67	77.8	53	138	24	47.9	12
+2025-01-16	apple_watch_ultra2	63	68.7	55	110	24	48.9	12
+2025-01-17	apple_watch_ultra2	66	75.4	52	122	23	35.6	10
+2025-01-18	apple_watch_ultra2	64	71.5	55	129	24	40.0	11
+2025-01-19	apple_watch_ultra2	67	76.4	51	144	23	33.8	12
+2025-01-20	apple_watch_ultra2	79	83.5	45	139.00000000000003	24	24.1	12
+2025-01-21	apple_watch_ultra2	74	82.2	63	152	23	33.4	12
+2025-01-22	apple_watch_ultra2	80	85.7	46.00000000000001	136	23	37.7	11
+2025-01-23	apple_watch_ultra2	72	84.8	63	133	16	24.3	8
+2025-01-24	apple_watch_ultra2	58	77.9	53	143	24	40.3	12
+2025-01-25	apple_watch_ultra2	63	71.3	53	133	24	48.4	13
+2025-01-26	apple_watch_ultra2	63	71.9	49	135	24	41.8	12
+2025-01-27	apple_watch_ultra2	60	70.5	49	146	24	52.1	12
+2025-01-28	apple_watch_ultra2	62.00000000000001	69.5	50	137	24	44.0	10
+2025-01-29	apple_watch_ultra2	59	66.7	54	112	23	47.2	13
+2025-01-30	apple_watch_ultra2	64	80.5	52	160	24	38.2	11
+2025-01-31	apple_watch_ultra2	72	85.8	54.49282455444336	165	24	38.4	13
+2025-02-01	apple_watch_ultra2		76.0	58	137	24	44.5	12
+2025-02-02	apple_watch_ultra2	70	79.7	55	147	24	47.7	12
+2025-02-03	apple_watch_ultra2	67	78.1	54	143	24	39.9	12
+2025-02-04	apple_watch_ultra2	62.00000000000001	76.6	49	134	24	46.6	12
+2025-02-05	apple_watch_ultra2	72	82.1	60	133	24	39.3	11
+2025-02-06	apple_watch_ultra2	72	80.0	52	136	24	35.9	11
+2025-02-07	apple_watch_ultra2	66	78.4	48	136	23	52.5	13
+2025-02-08	apple_watch_ultra2	66	72.1	51	119	23	36.8	11
+2025-02-09	apple_watch_ultra2	64	68.3	47	127	24	53.4	13
+2025-02-10	apple_watch_ultra2	60	67.1	50	124.00000000000001	24	53.4	12
+2025-02-11	apple_watch_ultra2	58	65.6	48	118	24	46.0	12
+2025-02-12	apple_watch_ultra2	67	80.5	48	149	24	42.4	12
+2025-02-13	apple_watch_ultra2	61	72.8	49	138	24	68.0	12
+2025-02-14	apple_watch_ultra2	59	74.9	55	128	18	42.7	9
+2025-02-15	apple_watch_ultra2	58	77.2	47	167	23	47.0	10
+2025-02-16	apple_watch_ultra2	59	69.0	49	114	24	49.3	12
+2025-02-17	apple_watch_ultra2	60	69.8	48	128	24	54.9	12
+2025-02-18	apple_watch_ultra2	63	70.0	45	122	24	36.6	11
+2025-02-19	apple_watch_ultra2	60	68.5	48	115	23	62.5	12
+2025-02-20	apple_watch_ultra2	63	70.9	52	120	24	68.2	10
+2025-02-21	apple_watch_ultra2	60	70.5	53	149	24	56.8	10
+2025-02-22	apple_watch_ultra2	66	77.4	59	119	24	34.4	12
+2025-02-23	apple_watch_ultra2	59	66.5	49	112	24	37.8	12
+2025-02-24	apple_watch_ultra2	59	73.2	46.00000000000001	131	23	60.1	12
+2025-02-25	apple_watch_ultra2	59	66.8	47	115	23	54.4	12
+2025-02-26	apple_watch_ultra2	63	76.4	50	144	24	51.2	11
+2025-02-27	apple_watch_ultra2	60	69.5	53	121	24	54.6	12
+2025-02-28	apple_watch_ultra2	65	72.5	49	132	24	59.3	11
+2025-03-01	apple_watch_ultra2		68.9	56	117	24	57.0	12
+2025-03-02	apple_watch_ultra2	59	65.1	48	114	24	53.8	12
+2025-03-03	apple_watch_ultra2	60	67.0	52	130	21	64.5	11
+2025-03-04	apple_watch_ultra2	61	74.0	53	126	24	62.3	11
+2025-03-05	apple_watch_ultra2	68	76.3	52	125.00000000000001	24	37.5	10
+2025-03-06	apple_watch_ultra2	64	75.0	53	127	24	41.6	13
+2025-03-07	apple_watch_ultra2	63	75.2	52	122	24	43.0	10
+2025-03-08	apple_watch_ultra2	65	73.1	56	126	23	52.9	11
+2025-03-09	apple_watch_ultra2	63	70.0	48	154.00000000000003	23	60.0	12
+2025-03-10	apple_watch_ultra2	64	72.6	51	117	24	39.7	10
+2025-03-11	apple_watch_ultra2	63	71.7	58	126	24	36.0	12
+2025-03-12	apple_watch_ultra2	60	74.1	54	132	24	49.4	12
+2025-03-13	apple_watch_ultra2	57	67.3	50	120	24	43.0	11
+2025-03-14	apple_watch_ultra2	74	84.7	69	133	24	24.4	12
+2025-03-15	apple_watch_ultra2	60	73.0	57	108	24	43.0	11
+2025-03-16	apple_watch_ultra2	60	71.2	51	119	24	47.2	12
+2025-03-17	apple_watch_ultra2	66	74.8	58	135	24	36.8	12
+2025-03-18	apple_watch_ultra2	60	68.3	55	122	24	46.8	12
+2025-03-19	apple_watch_ultra2	59	65.8	48	122.99999999999999	23	49.1	12
+2025-03-20	apple_watch_ultra2	59	68.9	53	126	23	50.5	11
+2025-03-21	apple_watch_ultra2	59	73.3	49	128	23	45.7	13
+2025-03-22	apple_watch_ultra2	63	74.4	50	124.00000000000001	24	55.6	12
+2025-03-23	apple_watch_ultra2	59	76.3	49	166	23	42.8	12
+2025-03-24	apple_watch_ultra2	56	69.5	51	138	24	46.6	12
+2025-03-25	apple_watch_ultra2	57	62.4	52	109	24	50.7	11
+2025-03-26	apple_watch_ultra2	59	68.2	52	122.99999999999999	24	52.1	12
+2025-03-27	apple_watch_ultra2	70	80.9	63	135	24	28.4	12
+2025-03-28	apple_watch_ultra2	64	74.5	53	122	24	50.6	12
+2025-03-29	apple_watch_ultra2	57	67.3	55	152	16	59.4	10
+2025-03-30	apple_watch_ultra2	59	73.7	47	154.00000000000003	22	44.8	10
+2025-03-31	apple_watch_ultra2	63	77.7	59	122	21	40.1	12
+2025-04-01	apple_watch_ultra2		84.2	54	150	23	34.0	12
+2025-04-02	apple_watch_ultra2	63	77.4	57	140	24	46.9	12
+2025-04-03	apple_watch_ultra2	63	73.7	53	126	24	45.8	12
+2025-04-04	apple_watch_ultra2	63	79.9	53	161	24	50.7	12
+2025-04-05	apple_watch_ultra2	69	88.2	59	155	24	35.7	11
+2025-04-06	apple_watch_ultra2	63	77.6	58	157	24	40.3	11
+2025-04-07	apple_watch_ultra2	58	65.4	53	107.00000000000001	24	62.1	12
+2025-04-08	apple_watch_ultra2	61	67.3	54	113	23	55.1	11
+2025-04-09	apple_watch_ultra2	67	81.8	58	148	17	31.6	8
+2025-04-10	apple_watch_ultra2	60	68.6	53	114	24	48.6	12
+2025-04-11	apple_watch_ultra2	66	72.4	49	147	24	38.8	12
+2025-04-12	apple_watch_ultra2	60	64.7	52	111	24	47.4	12
+2025-04-13	apple_watch_ultra2	62.00000000000001	74.3	52	113	18	46.9	10
+2025-04-14	apple_watch_ultra2	60	67.4	49	118	21	50.7	10
+2025-04-15	apple_watch_ultra2	60	67.6	57	114	24	45.1	12
+2025-04-16	apple_watch_ultra2	67	73.7	54	127	24	45.8	11
+2025-04-17	apple_watch_ultra2	65	69.1	54	103	24	50.2	12
+2025-04-18	apple_watch_ultra2	66	71.4	58	108	24	38.7	11
+2025-04-19	apple_watch_ultra2	68	74.6	54	128	24	34.9	12
+2025-04-20	apple_watch_ultra2	67	78.1	54	140	24	43.9	12
+2025-04-21	apple_watch_ultra2	71	76.8	56	111	23	30.3	11
+2025-04-22	apple_watch_ultra2	75	84.4	59	140	19	39.1	10
+2025-04-23	apple_watch_ultra2	72	74.9	50	117	24	43.7	12
+2025-04-24	apple_watch_ultra2	80	85.7	54	138	23	34.1	11
+2025-04-25	apple_watch_ultra2	66	73.7	54	119	24	44.5	12
+2025-04-26	apple_watch_ultra2	70	75.6	54	106	24	39.0	11
+2025-04-27	apple_watch_ultra2	69	74.8	58	119	24	59.7	13
+2025-04-28	apple_watch_ultra2	67	72.9	58	120	24	40.1	12
+2025-04-29	apple_watch_ultra2	72	80.6	56	132	24	51.7	12
+2025-04-30	apple_watch_ultra2	74	83.3	52	167	24	35.7	12
+2025-05-01	apple_watch_ultra2		79.1	51	111	23	33.8	11
+2025-05-02	apple_watch_ultra2	69	76.2	52	120	24	37.8	12
+2025-05-03	apple_watch_ultra2	67	76.9	52	128	23	48.6	9
+2025-05-04	apple_watch_ultra2	74	84.8	51	130	24	31.5	12
+2025-05-05	apple_watch_ultra2	71	79.9	45	137	24	50.6	11
+2025-05-06	apple_watch_ultra2	72	84.4	48	134	24	36.4	11
+2025-05-07	apple_watch_ultra2	72	87.2	63	124.00000000000001	17	43.7	9
+2025-05-08	apple_watch_ultra2	71	82.0	58	122	20	33.7	11
+2025-05-09	apple_watch_ultra2	72	80.2	55	136	24	29.5	11
+2025-05-10	apple_watch_ultra2	69	75.4	50	128	24	55.4	13
+2025-05-11	apple_watch_ultra2	70	79.5	50	155	22	45.7	11
+2025-05-12	apple_watch_ultra2	69	71.5	52	130	23	40.8	12
+2025-05-13	apple_watch_ultra2	74	79.8	52	147	24	33.5	12
+2025-05-14	apple_watch_ultra2	67	80.3	58	131	24	37.8	12
+2025-05-15	apple_watch_ultra2	68	74.6	54	122.99999999999999	24	39.1	12
+2025-05-16	apple_watch_ultra2	73	76.5	49	110	24	34.4	11
+2025-05-17	apple_watch_ultra2	64	71.1	55	116	23	41.9	12
+2025-05-18	apple_watch_ultra2	62.00000000000001	66.7	52	110	23	44.3	12
+2025-05-19	apple_watch_ultra2	62.00000000000001	70.4	52	135	23	43.1	11
+2025-05-20	apple_watch_ultra2	63	69.5	52	111	24	59.6	11
+2025-05-21	apple_watch_ultra2	67	73.2	52	118	24	33.3	12
+2025-05-22	apple_watch_ultra2	71	80.2	50	136	24	40.2	11
+2025-05-23	apple_watch_ultra2	68	72.8	51	119	24	33.4	11
+2025-05-24	apple_watch_ultra2	62.00000000000001	71.8	48	124.00000000000001	24	50.1	11
+2025-05-25	apple_watch_ultra2	63	66.9	47	112	23	51.1	12
+2025-05-26	apple_watch_ultra2	67	75.3	52	128	24	42.3	12
+2025-05-27	apple_watch_ultra2	68	75.1	49	124.00000000000001	21	44.5	10
+2025-05-28	apple_watch_ultra2	64	70.9	52	125.00000000000001	24	55.8	12
+2025-05-29	apple_watch_ultra2	64	73.4	52	131	24	51.4	12
+2025-05-30	apple_watch_ultra2	62.00000000000001	69.4	51	106	24	46.1	11
+2025-05-31	apple_watch_ultra2	64	70.4	52	114	23	56.8	12
+2025-06-01	apple_watch_ultra2		71.8	52	127	24	52.6	12
+2025-06-02	apple_watch_ultra2	69	73.4	53	120	24	45.7	12
+2025-06-03	apple_watch_ultra2	63	76.6	49	127	24	36.3	12
+2025-06-04	apple_watch_ultra2	69	80.3	55	141	24	32.9	12
+2025-06-05	apple_watch_ultra2	64	72.1	52	124.00000000000001	22	41.9	12
+2025-06-06	apple_watch_ultra2	67	75.1	54	129	23	35.1	12
+2025-06-07	apple_watch_ultra2	65	76.1	59	125.00000000000001	24	31.4	12
+2025-06-08	apple_watch_ultra2	67	77.9	59	143	24	31.8	12
+2025-06-09	apple_watch_ultra2	68	75.2	57	134	24	31.8	12
+2025-06-10	apple_watch_ultra2	64	70.0	54	109	24	33.0	12
+2025-06-11	apple_watch_ultra2	66	72.3	54	122	23	55.0	12
+2025-06-12	apple_watch_ultra2	65	72.5	47	143	24	37.4	12
+2025-06-13	apple_watch_ultra2	73	82.6	53	136	24	30.5	12
+2025-06-14	apple_watch_ultra2	61	68.5	54	104	24	42.1	12
+2025-06-15	apple_watch_ultra2	72	78.2	52	140	23	36.2	12
+2025-06-16	apple_watch_ultra2	67	77.3	52	135	24	32.5	11
+2025-06-17	apple_watch_ultra2	72	81.6	55	137	24	31.1	12
+2025-06-18	apple_watch_ultra2	68	75.8	50	127	24	28.6	12
+2025-06-19	apple_watch_ultra2	64	74.0	53	125.00000000000001	24	48.8	12
+2025-06-20	apple_watch_ultra2	63	68.2	52	109	23	37.8	12
+2025-06-21	apple_watch_ultra2	62.00000000000001	70.0	53	125.00000000000001	24	40.1	12
+2025-06-22	apple_watch_ultra2	63	67.0	46.00000000000001	109	24	52.0	12
+2025-06-23	apple_watch_ultra2	68	75.6	52	133	24	51.6	12
+2025-06-24	apple_watch_ultra2	72	78.7	53	129	23	36.1	12
+2025-06-25	apple_watch_ultra2	72	84.7	53	141	24	35.3	12
+2025-06-26	apple_watch_ultra2	64	73.6	51	119	24	36.9	8
+2025-06-27	apple_watch_ultra2	66	72.2	53	122.99999999999999	24	41.2	12
+2025-06-28	apple_watch_ultra2	62.00000000000001	69.5	49	111	22	42.5	12
+2025-06-29	apple_watch_ultra2	60	68.9	52	115	24	45.0	12
+2025-06-30	apple_watch_ultra2	66	75.2	53	122	24	41.0	12
+2025-07-01	apple_watch_ultra2		74.1	54	116	24	39.8	12
+2025-07-02	apple_watch_ultra2	67	75.4	49	117	22	41.0	11
+2025-07-03	apple_watch_ultra2	66	72.8	54	141	24	54.8	12
+2025-07-04	apple_watch_ultra2	64	74.0	53	130	24	43.0	12
+2025-07-05	apple_watch_ultra2	67	73.8	54	149	23	30.2	11
+2025-07-06	apple_watch_ultra2	67	72.2	52	110	24	44.8	11
+2025-07-07	apple_watch_ultra2	67	78.4	54	129	24	37.8	12
+2025-07-08	apple_watch_ultra2	64	70.6	52	99	22	37.0	11
+2025-07-09	apple_watch_ultra2	64	68.1	49	110	24	47.6	12
+2025-07-10	apple_watch_ultra2	66	75.8	53	122.99999999999999	24	52.0	11
+2025-07-11	apple_watch_ultra2	64	73.6	49	110	23	38.4	12
+2025-07-12	apple_watch_ultra2	64	69.7	56	114	24	35.4	11
+2025-07-13	apple_watch_ultra2	67	73.6	55	117	24	36.7	12
+2025-07-14	apple_watch_ultra2	72	76.2	52	110	24	39.2	12
+2025-07-15	apple_watch_ultra2	72	80.8	52	124.00000000000001	22	29.2	11
+2025-07-16	apple_watch_ultra2	69	73.2	57	113	24	31.1	13
+2025-07-17	apple_watch_ultra2	74	82.5	52	129	24	41.8	13
+2025-07-18	apple_watch_ultra2	67	73.3	54	103	24	42.6	11
+2025-07-19	apple_watch_ultra2	68	82.0	48	136	17	39.4	9
+2025-07-20	apple_watch_ultra2	63	71.8	49	115	24	42.9	12
+2025-07-21	apple_watch_ultra2	71	76.1	52	116	24	31.6	12
+2025-07-22	apple_watch_ultra2	79	85.8	53	129	24	31.9	12
+2025-07-23	apple_watch_ultra2	72	81.8	59	130	23	33.6	11
+2025-07-24	apple_watch_ultra2	75	85.8	53	122.99999999999999	18	39.9	10
+2025-07-25	apple_watch_ultra2	79	83.6	58	134	24	37.2	10
+2025-07-26	apple_watch_ultra2	71	80.6	60	150	24	36.1	11
+2025-07-27	apple_watch_ultra2	73	79.8	52	114	24	36.3	12
+2025-07-28	apple_watch_ultra2	74	79.6	59	116	24	39.8	11
+2025-07-29	apple_watch_ultra2	73	84.7	63	125.00000000000001	24	40.5	11
+2025-07-30	apple_watch_ultra2	72	83.9	62	131	24	34.6	12
+2025-07-31	apple_watch_ultra2	64	74.1	59	114	24	49.0	12
+2025-08-01	apple_watch_ultra2		73.9	62	111	24	37.6	12
+2025-08-02	apple_watch_ultra2	70	77.5	59	128	24	33.1	11
+2025-08-03	apple_watch_ultra2	71	75.1	59	112	22	37.0	12
+2025-08-04	apple_watch_ultra2	73	81.3	59	127	24	30.3	11
+2025-08-05	apple_watch_ultra2	66	75.3	63	113	23	44.3	12
+2025-08-06	apple_watch_ultra2	65	73.2	63	114	24	46.8	12
+2025-08-07	apple_watch_ultra2	71	75.6	58	109	24	44.1	12
+2025-08-08	apple_watch_ultra2	73	82.1	61	130	24	31.9	12
+2025-08-09	apple_watch_ultra2	91	97.3	65	142	23	18.2	12
+2025-08-10	apple_watch_ultra2	84	95.3	72	126	24	17.6	13
+2025-08-11	apple_watch_ultra2	79	92.4	63	147	24	35.4	12
+2025-08-12	apple_watch_ultra2	71	77.3	59	115	24	49.5	12
+2025-08-13	apple_watch_ultra2	62.00000000000001	72.6	53	132	24	51.6	12
+2025-08-14	apple_watch_ultra2	71	81.7	60	127	24	32.1	12
+2025-08-15	apple_watch_ultra2	73	79.0	66.48094177246094	118	24	31.0	12
+2025-08-16	apple_watch_ultra2	81	90.2	65	121	24	25.0	12
+2025-08-17	apple_watch_ultra2	73	82.6	64	113	23	35.0	11
+2025-08-18	apple_watch_ultra2	71	77.4	54	111	24	34.2	12
+2025-08-19	apple_watch_ultra2	72	78.1	60	113	24	38.1	12
+2025-08-20	apple_watch_ultra2	68	76.5	63	119	24	37.2	12
+2025-08-21	apple_watch_ultra2	70	76.7	59	104	24	33.3	12
+2025-08-22	apple_watch_ultra2	70	78.4	63	114	24	36.9	11
+2025-08-23	apple_watch_ultra2	71	79.2	68	115	24	37.9	11
+2025-08-24	apple_watch_ultra2	75	80.8	67	121	24	37.5	12
+2025-08-25	apple_watch_ultra2	73	84.5	47	134	24	54.5	11
+2025-08-26	apple_watch_ultra2	67	77.2	58	119	23	37.5	12
+2025-08-27	apple_watch_ultra2	72	81.9	41	135	24	33.4	12
+2025-08-28	apple_watch_ultra2	75	82.7	65	117	24	29.1	12
+2025-08-29	apple_watch_ultra2	75	81.4	59	128	24	37.4	11
+2025-08-30	apple_watch_ultra2	78	82.7	60	136	23	33.8	12
+2025-08-31	apple_watch_ultra2	74	81.5	63	121	23	32.8	13
+2025-09-01	apple_watch_ultra2		77.4	60	112	23	31.4	11
+2025-09-02	apple_watch_ultra2	71	77.3	58	119	24	44.7	12
+2025-09-03	apple_watch_ultra2	72	80.6	59	134	24	33.1	12
+2025-09-04	apple_watch_ultra2	70	81.2	50	130	24	28.2	12
+2025-09-05	apple_watch_ultra2	73	82.4	58	137	23	35.2	12
+2025-09-06	apple_watch_ultra2	72	78.5	52	121	23	37.9	12
+2025-09-07	apple_watch_ultra2	72	77.6	59	113	24	33.1	12
+2025-09-08	apple_watch_ultra2	66	74.6	46.00000000000001	110	24	32.0	12
+2025-09-09	apple_watch_ultra2	66	73.1	56	115	24	35.8	12
+2025-09-10	apple_watch_ultra2	70	79.1	58	129	24	52.2	12
+2025-09-11	apple_watch_ultra2	79	86.2	62.00000000000001	147	24	32.0	11
+2025-09-12	apple_watch_ultra2	74	82.2	65	115	23	38.8	12
+2025-09-13	apple_watch_ultra2	68	76.8	62.00000000000001	105	22	34.8	11
+2025-09-14	apple_watch_ultra2	72	77.0	52	133	24	34.2	12
+2025-09-15	apple_watch_ultra2	72	79.1	56	122.99999999999999	24	38.2	12
+2025-09-16	apple_watch_ultra2	68	77.4	59	122.99999999999999	24	44.1	12
+2025-09-17	apple_watch_ultra2	67	76.8	54	115	24	39.8	12
+2025-09-18	apple_watch_ultra2	74	81.1	59	115	24	37.0	12
+2025-09-19	apple_watch_ultra2	73	80.4	47	121	24	31.6	12
+2025-09-20	apple_watch_ultra2	73	80.0	61	113	24	35.0	12
+2025-09-21	apple_watch_ultra2	72	78.8	64	107.00000000000001	23	42.5	12
+2025-09-22	apple_watch_ultra2	72	80.6	59	120	24	31.9	12
+2025-09-23	apple_watch_ultra2	71	81.2	62.00000000000001	104	24	30.2	12
+2025-09-24	apple_watch_ultra2	71	82.7	64	121	23	33.8	12
+2025-09-25	apple_watch_ultra2	73	85.8	64	125.00000000000001	24	28.0	12
+2025-09-26	apple_watch_ultra2	72	88.7	62.00000000000001	127	22	33.3	10
+2025-09-27	apple_watch_ultra2	77.00000000000001	90.4	67	128	24	23.8	12
+2025-09-28	apple_watch_ultra2	84	92.6	67	122.99999999999999	23	23.9	12
+2025-09-29	apple_watch_ultra2	79	87.7	60	149	24	28.4	12
+2025-09-30	apple_watch_ultra2	84	87.1	57	120	24	29.6	12
+2025-10-01	apple_watch_ultra2		89.4	70	130	23	50.1	12
+2025-10-02	apple_watch_ultra2	73	86.4	61	141	24	29.4	11
+2025-10-03	apple_watch_ultra2	79	85.6	59	122.99999999999999	24	29.1	13
+2025-10-04	apple_watch_ultra2	78	87.5	62.00000000000001	139.00000000000003	24	29.9	12
+2025-10-05	apple_watch_ultra2	79	85.4	61	106	24	36.3	11
+2025-10-06	apple_watch_ultra2	76	86.8	67	128	23	33.6	10
+2025-10-07	apple_watch_ultra2	78	85.1	62.00000000000001	122.99999999999999	24	33.4	12
+2025-10-08	apple_watch_ultra2	69	77.1	60	112	24	35.5	12
+2025-10-09	apple_watch_ultra2	67	76.0	60	110	22	39.2	11
+2025-10-10	apple_watch_ultra2	72	81.0	63	127	19	42.0	10
+2025-10-11	apple_watch_ultra2	73	80.7	48	125.00000000000001	23	30.5	12
+2025-10-12	apple_watch_ultra2	73	78.4	59	107.00000000000001	21	33.8	10
+2025-10-13	apple_watch_ultra2	67	79.3	58	114	24	30.3	12
+2025-10-14	apple_watch_ultra2	68	81.4	59	127	22	39.1	12
+2025-10-15	apple_watch_ultra2	67	76.8	56	111	23	41.5	12
+2025-10-16	apple_watch_ultra2	71	81.0	58	128	24	36.2	12
+2025-10-17	apple_watch_ultra2	71	79.8	54	109	24	33.9	9
+2025-10-18	apple_watch_ultra2	71	81.0	58	116	23	39.7	13
+2025-10-19	apple_watch_ultra2	75	86.3	47	127	24	28.6	12
+2025-10-20	apple_watch_ultra2	73	83.8	63	113	24	35.1	11
+2025-10-21	apple_watch_ultra2	73	84.2	58	125.00000000000001	24	27.7	13
+2025-10-22	apple_watch_ultra2	73	81.1	59	110	24	25.9	11
+2025-10-23	apple_watch_ultra2	71	77.5	48	113	24	38.8	13
+2025-10-24	apple_watch_ultra2	71	78.1	60	126	24	38.1	11
+2025-10-25	apple_watch_ultra2	73	89.8	63	138	21	25.5	11
+2025-10-26	apple_watch_ultra2	70	82.4	46.00000000000001	112	24	30.2	12
+2025-10-27	apple_watch_ultra2	70	75.7	55	112	22	42.1	12
+2025-10-28	apple_watch_ultra2	68	75.4	56	122.99999999999999	24	44.5	12
+2025-10-29	apple_watch_ultra2	70	76.2	54	115	24	35.9	12
+2025-10-30	apple_watch_ultra2	79	80.6	60	112	23	29.3	12
+2025-10-31	apple_watch_ultra2	73	81.0	58	106	24	45.3	12
+2025-11-01	apple_watch_ultra2		78.4	59	122	24	40.3	12
+2025-11-02	apple_watch_ultra2	66	74.6	60	114	24	37.6	12
+2025-11-03	apple_watch_ultra2	72	85.6	63	129	22	32.1	10
+2025-11-04	apple_watch_ultra2	69	79.0	62.00000000000001	110	24	35.2	12
+2025-11-05	apple_watch_ultra2	70	79.0	58	113	24	36.2	12
+2025-11-06	apple_watch_ultra2	66	79.1	58	119	24	43.9	12
+2025-11-07	apple_watch_ultra2	71	83.7	61	118	24	37.7	12
+2025-11-08	apple_watch_ultra2	72	78.5	60	108	24	37.4	13
+2025-11-09	apple_watch_ultra2	72	85.1	60	139.00000000000003	23	32.6	11
+2025-11-10	apple_watch_ultra2	74	83.7	68	122	22	35.9	11
+2025-11-11	apple_watch_ultra2	66	75.3	59	117	24	37.7	12
+2025-11-12	apple_watch_ultra2	63	75.1	58	122.99999999999999	22	43.6	10
+2025-11-13	apple_watch_ultra2	69	79.7	58	124.00000000000001	24	38.7	13
+2025-11-14	apple_watch_ultra2	67	78.3	58	121	22	42.2	11
+2025-11-15	apple_watch_ultra2	68	80.1	62.00000000000001	121	24	36.3	12
+2025-11-16	apple_watch_ultra2	72	76.2	59	111	20	40.0	10
+2025-11-17	apple_watch_ultra2	67	75.0	63	118	23	31.3	12
+2025-11-18	apple_watch_ultra2	81	91.5	62.00000000000001	128	24	33.3	9
+2025-11-19	apple_watch_ultra2	67	79.7	59	110	23	29.3	10
+2025-11-20	apple_watch_ultra2	69	77.6	59	115	24	35.8	13
+2025-11-21	apple_watch_ultra2	66	78.5	59	127	24	41.7	12
+2025-11-22	apple_watch_ultra2	72	82.3	58	130	24	44.2	12
+2025-11-23	apple_watch_ultra2	70	84.1	63	132	21	31.1	11
+2025-11-24	apple_watch_ultra2	70	80.8	64	122.99999999999999	24	41.3	12
+2025-11-25	apple_watch_ultra2	64	76.1	60	113	24	37.0	10
+2025-11-26	apple_watch_ultra2	66	73.1	58	109	24	41.2	11
+2025-11-27	apple_watch_ultra2	77.00000000000001	84.4	42	132	24	31.6	11
+2025-11-28	apple_watch_ultra2	65	75.3	54	126	23	44.1	16
+2025-11-29	apple_watch_ultra2	68	76.6	54	119	22	34.3	10
+2025-11-30	apple_watch_ultra2		79.3	43	106	23	40.0	13
+2025-12-01	apple_watch_ultra2	73	78.7	60	105	24	38.4	12
+2025-12-02	apple_watch_ultra2	70	76.0	59	110	19	44.9	9
+2025-12-03	apple_watch_ultra2	70	76.9	59	126	24	38.3	12
+2025-12-04	apple_watch_ultra2	70	78.9	58	125.00000000000001	24	46.0	12
+2025-12-05	apple_watch_ultra2	69	75.1	60	117	22	51.6	11
+2025-12-06	apple_watch_ultra2	71	78.5	43	120	23	34.7	12
+2025-12-07	apple_watch_ultra2	71	76.6	59	143	24	38.7	12
+2025-12-08	apple_watch_ultra2	75	79.3	58	118	23	37.3	12
+2025-12-09	apple_watch_ultra2	68	76.0	49	95	19	38.1	10
+2025-12-10	apple_watch_ultra2	78	82.5	59	125.00000000000001	24	29.5	12
+2025-12-11	apple_watch_ultra2	64	72.1	58	104	24	46.0	11
+2025-12-12	apple_watch_ultra2	66	74.7	60	147	24	46.5	13
+2025-12-13	apple_watch_ultra2	70	77.3	57	118	24	32.6	11
+2025-12-14	apple_watch_ultra2	75	81.7	59	122	24	33.2	11
+2025-12-15	apple_watch_ultra2	63	77.4	59	115	24	42.1	12
+2025-12-16	apple_watch_ultra2	70	78.4	63	110	23	45.2	11
+2025-12-17	apple_watch_ultra2	72	80.3	43	120	24	36.1	12
+2025-12-18	apple_watch_ultra2	68	77.3	58	118	24	30.7	11
+2025-12-19	apple_watch_ultra2	67	80.9	63	119	24	36.0	12
+2025-12-20	apple_watch_ultra2	71	75.7	57	122.99999999999999	23	40.9	10
+2025-12-21	apple_watch_ultra2	70	74.0	59	105	21	44.2	12
+2025-12-22	apple_watch_ultra2	70	77.8	60	116	23	31.9	12
+2025-12-23	apple_watch_ultra2	78	80.5	48	124.00000000000001	23	31.4	10
+2025-12-24	apple_watch_ultra2	74	80.3	50	112	24	30.0	12
+2025-12-25	apple_watch_ultra2	77.00000000000001	83.8	46.00000000000001	119	24	28.8	11
+2025-12-26	apple_watch_ultra2	79	82.7	64	111	23	32.2	12
+2025-12-27	apple_watch_ultra2	76	81.6	47	127	24	34.7	10
+2025-12-28	apple_watch_ultra2	75	81.4	55	113	24	38.1	12
+2025-12-29	apple_watch_ultra2	74	81.9	50	116	24	27.3	11
+2025-12-30	apple_watch_ultra2	82	88.9	65	134	24	34.9	12
+2025-12-31	apple_watch_ultra2		83.9	40	101	24	26.6	11
+2026-01-01	apple_watch_ultra2	77.00000000000001	84.5	66	100	22	35.4	11
+2026-01-02	apple_watch_ultra2	78	80.8	63	112	24	35.7	10
+2026-01-03	apple_watch_ultra2	79	81.9	64	116	23	25.5	13
+2026-01-04	apple_watch_ultra2	80	85.5	57	109	24	24.2	11
+2026-01-05	apple_watch_ultra2	79	82.0	42	130	24	29.2	11
+2026-01-06	apple_watch_ultra2	77.00000000000001	80.8	54	110	24	28.2	11
+2026-01-07	apple_watch_ultra2	79	90.2	63	136	23	36.1	8
+2026-01-08	apple_watch_ultra2	79	91.1	56	134	24	32.4	10
+2026-01-09	apple_watch_ultra2	67	82.2	61.970012664794915	122.99999999999999	23	33.7	12
+2026-01-10	apple_watch_ultra2	71	79.9	62.00000000000001	119	24	48.0	9
+2026-01-11	apple_watch_ultra2	72	80.7	57	126	24	39.5	10
+2026-01-12	apple_watch_ultra2	73	80.5	49	127	24	38.7	12
+2026-01-13	apple_watch_ultra2	68	77.5	63	122.99999999999999	24	43.9	12
+2026-01-14	apple_watch_ultra2	70	77.6	61	114	24	34.1	12
+2026-01-15	apple_watch_ultra2	75	87.2	55	130	24	36.6	12
+2026-01-16	apple_watch_ultra2	80	88.1	60	134	24	26.4	11
+2026-01-17	apple_watch_ultra2	67	82.0	58	118	15	40.7	5
+2026-01-18	apple_watch_ultra2	64	73.8	61	117	24	35.8	10
+2026-01-19	apple_watch_ultra2	66	78.2	48	125.00000000000001	24	36.8	9
+2026-01-20	apple_watch_ultra2	70	78.7	59	126	23	35.9	9
+2026-01-21	apple_watch_ultra2	74	82.8	66	131	24	38.8	12
+2026-01-22	apple_watch_ultra2	73	81.5	62	135	24	35.9	12
+2026-01-23	apple_watch_ultra2	74	86.2	63	135	24	40.1	10
+2026-01-24	apple_watch_ultra2	74	91.3	63	127.9744873046875	24	28.9	12
+2026-01-25	apple_watch_ultra2	70	87.5	63	132	23	43.0	11
+2026-01-26	apple_watch_ultra2	68	80.2	59	138	24	54.1	10
+2026-01-27	apple_watch_ultra2	72	78.5	54	138	24	32.9	12
+2026-01-28	apple_watch_ultra2	70	78.7	63	133	24	34.0	11
+2026-01-29	apple_watch_ultra2	66	75.4	60	138	24	38.1	12
+2026-01-30	apple_watch_ultra2	67	77.8	54	130	24	38.1	12
+2026-01-31	apple_watch_ultra2	67	76.0	59	133	23	40.2	9
+2026-02-01	apple_watch_ultra2		78.0	58	125	23	47.8	11
+2026-02-02	apple_watch_ultra2	64	76.4	57	122	24	44.6	10
+2026-02-03	apple_watch_ultra2	64	75.5	53	129	24	48.2	11
+2026-02-04	apple_watch_ultra2	63	74.2	55	125.00000000000001	24	42.0	8
+2026-02-05	apple_watch_ultra2	68	81.4	59	134	24	31.3	12
+2026-02-06	apple_watch_ultra2	66	79.3	58	127	24	44.6	12
+2026-02-07	apple_watch_ultra2	67	76.5	57	138	24	43.8	12
+2026-02-08	apple_watch_ultra2	65	76.5	60	129	24	37.5	11
+2026-02-09	apple_watch_ultra2	69	76.3	58	127	24	38.6	11
+2026-02-10	apple_watch_ultra2	70	79.9	61	123.99999999999999	22	44.6	10
+2026-02-11	apple_watch_ultra2	72	82.0	51	122.99999999999999	24	37.7	13
+2026-02-12	apple_watch_ultra2	67	79.1	55	116	23	33.6	12
+2026-02-13	apple_watch_ultra2	64	78.0	56	126	24	40.5	11
+2026-02-14	apple_watch_ultra2	64	73.5	61	104	24	43.5	11
+2026-02-15	apple_watch_ultra2	66	78.5	59	139	24	45.4	12
+2026-02-16	apple_watch_ultra2	70	82.1	56	150	24	37.6	11
+2026-02-17	apple_watch_ultra2	74	81.3	53	125	23	34.7	11
+2026-02-18	apple_watch_ultra2	79	85.9	65	124	23	35.7	10
+2026-02-19	apple_watch_ultra2	70	78.2	58	125.00000000000001	24	42.2	12
+2026-02-20	apple_watch_ultra2	80	88.3	60	138	24	43.0	11
+2026-02-21	apple_watch_ultra2	71	79.5	58	125	24	36.7	11
+2026-02-22	apple_watch_ultra2	64	76.2	58	135	23	37.5	12
+2026-02-23	apple_watch_ultra2	77	84.2	64	116	24	29.2	12
+2026-02-24	apple_watch_ultra2	79	85.3	48	129	24	25.3	10
+2026-02-25	apple_watch_ultra2	77	88.7	40	136	23	37.7	10
+2026-02-26	apple_watch_ultra2	84	90.1	54	146	22	26.7	11
+2026-02-27	apple_watch_ultra2	81	91.0	55	135	24	27.8	13
+2026-02-28	apple_watch_ultra2	71	78.7	50	111	24	41.0	9
+2026-03-01	apple_watch_ultra2		81.5	60	110	24	35.2	11
+2026-03-02	apple_watch_ultra2	72	81.3	46	117	24	35.1	9
+2026-03-03	apple_watch_ultra2	72	84.0	57	137	23	34.8	12
+2026-03-04	apple_watch_ultra2	70	79.2	54	135	23	35.6	12
+2026-03-05	apple_watch_ultra2	72	87.0	62	136	16	28.1	8
+2026-03-06	apple_watch_ultra2	73	80.2	50	138	24	40.5	10
+2026-03-07	apple_watch_ultra2	67	79.9	59	118	24	50.4	12
+2026-03-08	apple_watch_ultra2	71	79.3	60	142	24	52.1	12
+2026-03-09	apple_watch_ultra2	72	78.3	58	122	24	47.4	12
+2026-03-10	apple_watch_ultra2	67	82.3	50	132	24	34.6	11
+2026-03-11	apple_watch_ultra2	73	77.4	54	115	24	41.7	11
+2026-03-12	apple_watch_ultra2	72	82.6	58	120	24	39.1	13
+2026-03-13	apple_watch_ultra2	72	89.0	64	130	16	30.5	7
+2026-03-14	apple_watch_ultra2	78	81.0	59	117	23	42.7	10
+2026-03-15	apple_watch_ultra2	72	79.0	59	127	24	43.2	9
+2026-03-16	apple_watch_ultra2	64	75.7	56	110	24	59.3	11
+2026-03-17	apple_watch_ultra2	69	80.3	59	133	24	37.4	12
+2026-03-18	apple_watch_ultra2	67	79.5	55	111	24	25.3	12
+2026-03-19	apple_watch_ultra2	71	79.7	58	139	24	38.6	11
+2026-03-20	apple_watch_ultra2	79	81.1	59	118	23	39.2	11
+2026-03-21	apple_watch_ultra2	79	84.7	46	119	24	28.4	12
+2026-03-22	apple_watch_ultra2	72	79.7	63	110	23	42.5	12
+2026-03-23	apple_watch_ultra2	64	79.4	52	122	23	39.8	11
+2026-03-24	apple_watch_ultra2	71	77.2	58	120	24	41.5	10
+2026-03-25	apple_watch_ultra2	72	80.7	45	120	24	39.0	11
+2026-03-26	apple_watch_ultra2	67	77.8	57	107	22	38.9	12
+2026-03-27	apple_watch_ultra2	65	78.2	60	124	17	36.8	8
+2026-03-28	apple_watch_ultra2	64	74.3	60	113	24	41.9	11
+2026-03-29	apple_watch_ultra2	63	75.7	42	126	22	39.3	10
+2026-03-30	apple_watch_ultra2	68	75.6	60	116	23	38.1	11
+2026-03-31	apple_watch_ultra2	68	80.9	41	123.99999999999999	24	32.8	10
+2026-04-01	apple_watch_ultra2		76.6	61	110	24	33.2	12
+2026-04-02	apple_watch_ultra2	70	80.9	60	136	24	47.2	11
+2026-04-03	apple_watch_ultra2	64	73.5	59	120	24	34.5	12
+2026-04-04	apple_watch_ultra2	68	75.9	59	106	24	36.9	11
+2026-04-05	apple_watch_ultra2	71	79.7	65	113	23	34.0	12
+2026-04-06	apple_watch_ultra2	75	87.1	63	115	23	31.3	11
+2026-04-07	apple_watch_ultra2	71	81.0	64	124	23	34.4	11
+2026-04-08	apple_watch_ultra2	67	80.4	65	123	22	40.9	12
+2026-04-09	apple_watch_ultra2	72	84.0	55	134	24	31.5	12
+2026-04-10	apple_watch_ultra2	71	80.0	58	125	24	38.2	11
+2026-04-11	apple_watch_ultra2	71	78.1	63	118	23	39.1	11
+2026-04-12	apple_watch_ultra2	66	77.4	50	110	24	43.0	10
+2026-04-13	apple_watch_ultra2	63	77.4	58	121	23	53.3	11
+2026-04-14	apple_watch_ultra2	64	76.3	58	116	24	41.6	13
+2026-04-15	apple_watch_ultra2	71	80.8	63	120	23	45.3	11
+2026-04-16	apple_watch_ultra2	67	73.7	63	114	23	36.5	13
+2026-04-17	apple_watch_ultra2	73	84.5	62	121	24	42.5	12
+2026-04-18	apple_watch_ultra2	71	77.9	59	110	24	35.8	12
+2026-04-19	apple_watch_ultra2	71	79.3	58	120	24	43.4	12
+2026-04-20	apple_watch_ultra2	68	78.1	58	118	24	50.9	12
+2026-04-21	apple_watch_ultra2	79	83.6	59	125	24	30.8	12
+2026-04-22	apple_watch_ultra2	72	80.0	63	119	24	39.4	12
+2026-04-23	apple_watch_ultra2	72	82.8	58	153	24	30.7	13
+2026-04-24	apple_watch_ultra2	63	77.1	59	120	23	33.2	10
+2026-04-25	apple_watch_ultra2	66	72.2	54	111	24	40.6	13
+2026-04-26	apple_watch_ultra2	71	84.3	40	125	23	41.7	11
+2026-04-27	apple_watch_ultra2	70	82.7	64	129	24	29.8	13
+2026-04-28	apple_watch_ultra2	70	79.0	63	123	24	32.4	12
+2026-04-29	apple_watch_ultra2	71	77.9	62	114	24	38.1	12
+2026-04-30	apple_watch_ultra2	64	82.2	60	149	23	40.9	11
+2026-05-01	apple_watch_ultra2		74.7	54	117	24	53.0	13
+2026-05-02	apple_watch_ultra2	65	74.1	59	114	23	39.8	11
+2026-05-03	apple_watch_ultra2	68	76.9	58	117	24	39.0	11
+2026-05-04	apple_watch_ultra2	71	77.7	55	122	23	41.4	12
+2026-05-05	apple_watch_ultra2	69	76.8	46	111	24	33.2	12
+2026-05-06	apple_watch_ultra2	73	81.7	59	116	23	33.5	11
+2026-05-07	apple_watch_ultra2	63	73.0	58	106	24	40.5	13
+2026-05-08	apple_watch_ultra2	69	76.7	57	123	23	36.0	11
+2026-05-09	apple_watch_ultra2	72	78.9	62	116	24	31.8	13
+2026-05-10	apple_watch_ultra2	73	79.7	44	114	24	42.7	12
+2026-05-11	apple_watch_ultra2	70	80.4	63	126	24	42.4	12
+2026-05-12	apple_watch_ultra2	72	79.0	60	147	24	47.6	12
+2026-05-13	apple_watch_ultra2	73	82.3	59	126	23	28.2	12
+2026-05-14	apple_watch_ultra2	79	89.5	50	130	24	37.1	11
+2026-05-15	apple_watch_ultra2	72	80.9	60	120	23	30.2	12
+2026-05-16	apple_watch_ultra2	69	80.7	59	119	23	39.4	11
+2026-05-17	apple_watch_ultra2	70	76.8	63	118	23	35.7	12
+2026-05-18	apple_watch_ultra2	77	86.3	60	135	24	34.8	11
+2026-05-19	apple_watch_ultra2	72	82.5	62	116	24	28.1	13
+2026-05-20	apple_watch_ultra2	75	81.0	63	110	24	37.0	12
+2026-05-21	apple_watch_ultra2	73	81.2	64	106	24	32.5	11
+2026-05-22	apple_watch_ultra2	69	82.0	47	121	24	37.8	12
+2026-05-23	apple_watch_ultra2	72	80.3	61	120	23	37.3	12
+2026-05-24	apple_watch_ultra2	71	80.9	64.05227661132812	119	24	46.0	12
+2026-05-25	apple_watch_ultra2	70	79.2	54	119	23	33.4	12
+2026-05-26	apple_watch_ultra2	71	82.2	63	124	24	32.5	12
+2026-05-27	apple_watch_ultra2	73	80.0	63	115	24	37.9	12
+2026-05-28	apple_watch_ultra2	74	82.8	63	121	24	32.4	12
+2026-05-29	apple_watch_ultra2	70	79.8	60	120	24	49.2	12
+2026-05-30	apple_watch_ultra2	71	82.4	63	126	21	33.8	12
+2026-05-31	apple_watch_ultra2	70	78.8	61	146	24	40.6	12
+2026-06-01	apple_watch_ultra2		86.4	59	137	24	37.5	11
+2026-06-02	apple_watch_ultra2	71	81.1	62	133	23	38.6	12
+2026-06-03	apple_watch_ultra2	64	77.3	54	133	24	48.9	12
+2026-06-04	apple_watch_ultra2	72	80.1	63	120	24	31.2	12
+2026-06-05	apple_watch_ultra2	71	80.4	63	120	24	41.9	12
+2026-06-06	apple_watch_ultra2	69	79.7	49	117	24	27.4	12
+2026-06-07	apple_watch_ultra2	76	81.7	66	117	24	29.1	11
+2026-06-08	apple_watch_ultra2	73	80.6	60	120	24	44.9	12
+2026-06-09	apple_watch_ultra2	77	83.4	50	146	24	34.0	11
+2026-06-10	apple_watch_ultra2	71	79.1	67	112	23	32.9	12
+2026-06-11	apple_watch_ultra2	73	83.7	67	119	24	35.9	10
+2026-06-12	apple_watch_ultra2	74	81.8	60	113	24	32.6	9
+2026-06-13	apple_watch_ultra2	75	81.2	59	113	24	37.6	12
+2026-06-14	apple_watch_ultra2	75	82.2	62	122	23	32.7	13
+2026-06-15	apple_watch_ultra2	83	92.4	63	142	23	31.3	10
+2026-06-16	apple_watch_ultra2	83	92.0	59	139	23	30.6	10
+2026-06-17	apple_watch_ultra2	80	90.0	72	122	23	27.7	12
+2026-06-18	apple_watch_ultra2	83	87.2	55	130	24	24.5	12
+2026-06-19	apple_watch_ultra2	74	86.7	60	128	23	35.0	12
+2026-06-20	apple_watch_ultra2	78	87.8	60	146	24	29.3	12
+2026-06-21	apple_watch_ultra2	80	86.9	61	128	23	33.3	12
+2026-06-22	apple_watch_ultra2	75	86.5	63	129	22	33.7	11
+2026-06-23	apple_watch_ultra2	75	83.2	61	134	23	41.9	12
+2026-06-24	apple_watch_ultra2	74	85.4	59	131	23	31.4	12
+2026-06-25	apple_watch_ultra2	76	84.5	47	137	24	35.3	12
+2026-06-26	apple_watch_ultra2	75	81.5	49	123	24	47.2	12
+2026-06-27	apple_watch_ultra2	72	84.2	57	131	24	32.3	12
+2026-06-28	apple_watch_ultra2	70	77.3	47	131	24	36.3	11
+2026-06-29	apple_watch_ultra2	70	78.7	58	114	24	42.6	12
+2026-06-30	apple_watch_ultra2	71	81.4	54	143	23	33.8	11
+2026-07-01	apple_watch_ultra2		79.0	60	113	24	36.9	12
+2026-07-02	apple_watch_ultra2	70	77.1	55	127	24	41.7	11
+2026-07-03	apple_watch_ultra2	67	77.5	54	131	24	38.7	12
+2026-07-04	apple_watch_ultra2	72	79.0	54	129	24	46.5	12
+2026-07-05	apple_watch_ultra2	70	76.7	63	115	23	31.9	11
+2026-07-06	apple_watch_ultra2	75	82.1	54	122	24	29.0	11
+2026-07-07	apple_watch_ultra2	74	78.5	44	115	24	36.6	11
+2026-07-08	apple_watch_ultra2	72	77.5	59	122	24	34.2	12
+2026-07-09	apple_watch_ultra2	71	78.5	57	122	24	40.1	11
+2026-07-10	apple_watch_ultra2	72	78.7	58	147	24	38.5	10
+2026-07-11	apple_watch_ultra2	67	74.9	54	122	23	42.3	12
+2026-07-12	apple_watch_ultra2	65	73.1	59	107	24	33.5	10
+2026-07-13	apple_watch_ultra2	71	79.5	58	130	24	36.1	13
+2026-07-14	apple_watch_ultra2	66	77.8	59	115	23	36.7	10
+2026-07-15	apple_watch_ultra2	72	82.7	66	122	24	43.1	11
+2026-07-16	apple_watch_ultra2	71	79.8	58	131	22	48.4	10
+2026-07-17	apple_watch_ultra2	72	80.4	59	123.99999999999999	22	56.9	12
+2026-07-18	apple_watch_ultra2	70	81.7	63	147	24	33.4	12
+2026-07-19	apple_watch_ultra2	67	80.8	60	115	24	28.1	12
+2026-07-20	apple_watch_ultra2	70	85.5	59	127	24	33.4	12
+2026-07-21	apple_watch_ultra2	64	74.1	59	116	24	41.1	12
+2026-07-22	apple_watch_ultra2	68	76.1	58	118	24	34.2	12
+2026-07-23	apple_watch_ultra2	73	79.2	58	112	24	27.7	11
+2026-07-24	apple_watch_ultra2	72	83.6	65	123	24	34.3	11
+2026-07-25	apple_watch_ultra2	71	78.7	57	117	24	41.5	12
+2026-07-26	apple_watch_ultra2	80	86.5	66	134	20	33.5	10
+2026-07-27	apple_watch_ultra2	72	83.1	61	127	22	32.5	12
+2026-07-28	apple_watch_ultra2	72	79.8	60	113	24	32.7	12
+2026-07-29	apple_watch_ultra2	75	79.9	62	123	23	28.8	11
+2026-07-30	apple_watch_ultra2	76	85.0	57	132	23	37.5	12
+2026-07-31	apple_watch_ultra2	78	81.4	63	118	23	32.2	11
+2026-08-01	apple_watch_ultra2		82.7	63	108	24	41.1	13
+2026-08-02	apple_watch_ultra2	72	79.2	58	123	22	31.0	10
+2026-08-03	apple_watch_ultra2	73	83.5	52	139	23	34.7	13
+2026-08-04	apple_watch_ultra2	77	83.0	56	124	24	30.4	11
+2026-08-05	apple_watch_ultra2	72	79.2	60	110	24	42.6	13
+2026-08-06	apple_watch_ultra2	74	81.4	55	131	24	48.8	11
+2026-08-07	apple_watch_ultra2	79	83.8	60	120	22	31.0	12
+2026-08-08	apple_watch_ultra2	72	79.7	59	124	24	33.9	13
+2026-08-09	apple_watch_ultra2	74	79.7	63	108	23	24.8	11
+2026-08-10	apple_watch_ultra2	73	82.4	57	135	24	25.2	11
+2026-08-11	apple_watch_ultra2	74	81.6	58	127	24	41.4	12
+2026-08-12	apple_watch_ultra2	79	88.7	59	132	24	27.0	12
+2026-08-13	apple_watch_ultra2	81	86.7	60	150	22	27.0	11
+2026-08-14	apple_watch_ultra2	80	83.5	64	123	24	30.9	12
+2026-08-15	apple_watch_ultra2	73	81.9	64	122	23	34.9	12
+2026-08-16	apple_watch_ultra2	79	85.4	59	148	24	25.3	12
+2026-08-17	apple_watch_ultra2	78	82.8	60	137	24	22.3	12
+2026-08-18	apple_watch_ultra2	77	82.5	58	127	23	29.4	12
+2026-08-19	apple_watch_ultra2	72	81.7	63	116	24	35.9	12
+2026-08-20	apple_watch_ultra2	72	81.2	59	105	21	32.1	12
+2026-08-21	apple_watch_ultra2	75	78.0	58	113	24	46.8	12
+2026-08-22	apple_watch_ultra2	72	80.9	59	117	24	29.5	12
+2026-08-23	apple_watch_ultra2	78	82.8	58	120	21	34.4	11
+2026-08-24	apple_watch_ultra2	71	80.8	55	127	23	33.6	11
+2026-08-25	apple_watch_ultra2	77	86.8	66	126	24	31.2	13
+2026-08-26	apple_watch_ultra2	79	85.8	63	122	24	38.4	11
+2026-08-27	apple_watch_ultra2	78	86.2	61	112	23	23.4	11
+2026-08-28	apple_watch_ultra2	72	81.9	65	122	23	30.4	13
+2026-08-29	apple_watch_ultra2	73	80.1	60	137	24	33.4	10
+2026-08-30	apple_watch_ultra2	70	78.6	59	121	24	29.2	12
+2026-08-31	apple_watch_ultra2	78	83.6	60	126	24	29.1	12
+2026-09-01	apple_watch_ultra2		84.0	64	127	24	30.0	12
+2026-09-02	apple_watch_ultra2	79	83.3	63	124	24	37.4	12
+2026-09-03	apple_watch_ultra2	74	80.3	58	117	24	35.5	12
+2026-09-04	apple_watch_ultra2	72	77.1	57	112	24	33.2	12
+2026-09-05	apple_watch_ultra2	73	81.3	58	128	24	40.1	12
+2026-09-06	apple_watch_ultra2	79	85.8	71	121	24	31.8	12
+2026-09-07	apple_watch_ultra2	72	79.0	59	114	23	41.4	12
+2026-09-08	apple_watch_ultra2	73	80.0	58	130	22	38.6	12
+2026-09-09	apple_watch_ultra2	75	81.7	59	118	21	31.3	10
+2026-09-10	apple_watch_ultra2	73	82.1	62	121	24	33.8	13
+2026-09-11	apple_watch_ultra2	73	78.2	61	114	24	39.8	11
+2026-09-12	apple_watch_ultra2	70	79.3	59	122	24	45.2	12
+2026-09-13	apple_watch_ultra2	71	77.7	60	114	24	41.7	11
+2026-09-14	apple_watch_ultra2	76	82.1	59	135	23	38.1	13
+2026-09-15	apple_watch_ultra2	67	77.4	40	111	24	38.8	12
+2026-09-16	apple_watch_ultra2	71	77.8	48	110	23	30.9	12
+2026-09-17	apple_watch_ultra2	71	78.5	60	123	24	40.7	12
+2026-09-18	apple_watch_ultra2	73	86.4	60	143	24	31.9	12
+2026-09-19	apple_watch_ultra2	70	82.4	63	131	24	29.0	12
+2026-09-20	apple_watch_ultra2	66	79.9	63	134	24	39.6	10
+2026-09-21	apple_watch_ultra2	73	82.2	59	133	24	31.9	13
+2026-09-22	apple_watch_ultra2	72	85.5	66	151	23	31.8	9
+2026-09-23	apple_watch_ultra2	78	88.9	58	162	23	33.0	11
+2026-09-24	apple_watch_ultra2	72	82.2	67	126	22	45.0	10
+2026-09-25	apple_watch_ultra2	67	81.3	63	133	16	31.1	6
+2026-09-26	apple_watch_ultra2	67	75.4	60	119	22	44.3	11
+2026-09-27	apple_watch_ultra2	69	74.3	55	113	22	30.0	10
+2026-09-28	apple_watch_ultra2	73	76.8	59	108	24	37.1	12
+2026-09-29	apple_watch_ultra2	80	86.3	60	127	24	37.3	12
+2026-09-30	apple_watch_ultra2	72	82.1	53	120	24	26.9	11
+2026-10-01	apple_watch_ultra2		75.2	56	112	22	35.4	11
+2026-10-02	apple_watch_ultra2	67	75.4	59	126	24	39.9	12
+2026-10-03	apple_watch_ultra2	69	78.7	62	119	23	39.3	11
+2026-10-04	apple_watch_ultra2	66	78.4	62	123	24	43.2	13
+2026-10-05	apple_watch_ultra2	67	75.6	59	110	24	46.3	11
+2026-10-06	apple_watch_ultra2	71	76.1	53	121	24	40.7	12
+2026-10-07	apple_watch_ultra2	72	78.2	59	109	23	40.6	12
+2026-10-08	apple_watch_ultra2	73	77.7	53	113	23	37.9	12
+2026-10-09	apple_watch_ultra2	72	81.5	64	126	24	33.4	12
+2026-10-10	apple_watch_ultra2	67	77.5	63	111	24	40.5	9
+2026-10-11	apple_watch_ultra2	73	80.8	64	125	24	39.6	13
+2026-10-12	apple_watch_ultra2	77	81.1	63	111	24	31.4	12
+2026-10-13	apple_watch_ultra2	70	82.8	62	123	24	31.0	12
+2026-10-14	apple_watch_ultra2	78	79.3	62	112	23	30.2	12
+2026-10-15	apple_watch_ultra2	73	79.7	63	114	23	31.5	12
+2026-10-16	apple_watch_ultra2	75	82.3	60	124	24	26.8	12
+2026-10-17	apple_watch_ultra2	72	79.8	66	123	23	28.7	9
+2026-10-18	apple_watch_ultra2	71	78.2	56	111	24	41.3	11
+2026-10-19	apple_watch_ultra2	72	77.7	60	106	24	32.8	11
+2026-10-20	apple_watch_ultra2	74	85.9	58	131	24	37.6	11
+2026-10-21	apple_watch_ultra2	84	92.4	58	141	24	26.5	11
+2026-10-22	apple_watch_ultra2	71	81.3	68	114	24	29.6	11
+2026-10-23	apple_watch_ultra2	72	83.8	62	124	24	33.4	12
+2026-10-24	apple_watch_ultra2	77	83.8	50	111	24	32.0	12
+2026-10-25	apple_watch_ultra2	80	83.0	62	120	22	28.8	10
+2026-10-26	apple_watch_ultra2	75	85.1	65	120	24	25.3	14
+2026-10-27	apple_watch_ultra2	79	91.0	70	141	24	23.9	12
+2026-10-28	apple_watch_ultra2	72	85.3	60	132	24	24.8	12
+2026-10-29	apple_watch_ultra2	67	75.8	62	114	24	38.8	12
+2026-10-30	apple_watch_ultra2	66	76.6	59	106	24	51.0	12
+2026-10-31	apple_watch_ultra2	72	77.7	59	119	24	31.2	11
+2026-11-01	apple_watch_ultra2		79.7	59	108	24	42.8	11
+2026-11-02	apple_watch_ultra2	66	75.8	60	115	24	40.7	12
+2026-11-03	apple_watch_ultra2	69	76.0	55	120	21	42.8	12
+2026-11-04	apple_watch_ultra2	72	85.7	44	120	23	26.1	12
+2026-11-05	apple_watch_ultra2	74	85.7	64	127	24	29.8	12
+2026-11-06	apple_watch_ultra2	79	86.3	69	124	24	23.5	12
+2026-11-07	apple_watch_ultra2	79	87.5	68	132	24	32.3	12
+2026-11-08	apple_watch_ultra2	79	86.2	66	122	24	28.9	12
+2026-11-09	apple_watch_ultra2	71	82.1	66	118	24	27.0	11
+2026-11-10	apple_watch_ultra2	70	77.6	60	119	24	36.8	12
+2026-11-11	apple_watch_ultra2	71	79.1	62	118	24	33.6	12
+2026-11-12	apple_watch_ultra2	70	77.0	63	115	23	38.6	12
+2026-11-13	apple_watch_ultra2	71	78.1	55	110	24	35.7	11
+2026-11-14	apple_watch_ultra2	72	78.2	57	124	23	35.0	12
+2026-11-15	apple_watch_ultra2	79	85.3	66	124	24	35.1	12
+2026-11-16	apple_watch_ultra2	74	83.2	65	126	24	31.3	12
+2026-11-17	apple_watch_ultra2	71	79.6	62	127	24	37.0	12
+2026-11-18	apple_watch_ultra2	73	83.1	63	139	24	35.6	12
+2026-11-19	apple_watch_ultra2	67	78.8	61	133	24	39.9	13
+2026-11-20	apple_watch_ultra2	67	74.3	59	117	22	37.3	11
+2026-11-21	apple_watch_ultra2	70	76.1	61	127	24	36.1	12
+2026-11-22	apple_watch_ultra2	84	88.8	63	156	24	24.8	10
+2026-11-23	apple_watch_ultra2	71	81.6	60	123	23	37.6	11
+2026-11-24	apple_watch_ultra2	79	84.9	60	137	24	29.6	12
+2026-11-25	apple_watch_ultra2	67	76.9	53	121	24	31.5	16
+2026-11-26	apple_watch_ultra2	60	72.6	55	102	24	38.2	11
+2026-11-27	apple_watch_ultra2	65	72.2	59	100	24	38.3	10
+2026-11-28	apple_watch_ultra2	64	75.1	59	125	24	30.2	12
+2026-11-29	apple_watch_ultra2	63	70.5	59	100	24	43.7	12
+2026-11-30	apple_watch_ultra2		73.7	57	137	23	47.1	12
+2026-12-01	apple_watch_ultra2	64	72.9	51	144	24	33.5	11
+2026-12-02	apple_watch_ultra2	66	75.3	62.90877151489258	104	23	39.1	13
+2026-12-03	apple_watch_ultra2	69	77.1	57	132	23	40.3	11
+2026-12-03	apple_watch_ultra4	69						
+2026-12-04	apple_watch_ultra2	69	74.4	61.99999999999999	94	12	31.5	6
+2026-12-04	apple_watch_ultra4	73	82.5	64.5	122	12	31.3	92
+2026-12-05	apple_watch_ultra4	68	76.2	57	125.00000000000001	24	38.0	164
+2026-12-06	apple_watch_ultra4	70	77.9	59	126	24	37.6	214
+2026-12-07	apple_watch_ultra4	74	85.3	60	137	23	30.9	236
+2026-12-08	apple_watch_ultra4	75	80.8	60	127	24	34.1	229
+2026-12-09	apple_watch_ultra4	69	79.1	56	129	24	39.1	232
+2026-12-10	apple_watch_ultra4	71	77.4	58	114	24	39.0	226
+2026-12-11	apple_watch_ultra4	71	77.2	56	127	24	42.9	167
+2026-12-12	apple_watch_ultra4	68	75.6	60	116	24	38.2	190
+2026-12-13	apple_watch_ultra4	68	75.7	57	123.99999999999999	24	38.1	224
+2026-12-14	apple_watch_ultra4	67	72.4	60	108	14	43.6	115
