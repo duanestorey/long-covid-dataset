@@ -3,7 +3,7 @@
 You are helping someone explore **one long COVID patient's medical data**: lab results, imaging and clinical reports (2020–2026), HLA typing, and blood RNA-seq from 14 timepoints (2025–2026). The patient published it for research. Read this before answering questions about the data.
 
 ## Start here
-1. [`PATIENT.md`](PATIENT.md): who the patient is, the illness timeline, key findings and HLA typing. Read it first for context.
+1. [`PATIENT.md`](PATIENT.md): who the patient is, the illness timeline, key findings and HLA typing. Read it first for context. **Long COVID began in early 2024** (after a December 2023 infection); records from 2020 to 2023 are prior history, not long COVID.
 2. [`data/DICTIONARY.md`](data/DICTIONARY.md): what every column and field means.
 3. For questions about values, **query the data**; don't scan markdown by eye:
    - With the DuckDB MCP server (configured in `.mcp.json`), query the views in `data/longcovid.duckdb`. Labs: `results`, `results_all`, `records`, `analytes`, `series`, `out_of_range`, `il6`, `crp`, `covid_antibodies`. RNA-seq: `rna_samples`, `rna_genes`, `rna_clonotypes`, `rna_cell_types`, `rna_hallmark`, `rna_progeny`, `rna_tf`, `rna_mito`, `rna_te`, `rna_te_families`, `rna_isg_score`, and `rna_lab_pairs` (each RNA sample with lab results within ±3 days).

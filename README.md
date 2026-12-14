@@ -8,7 +8,7 @@ One patient's medical records (labs, imaging and clinical reports, 2020–2026) 
 
 ## What's in it
 
-Six years of one patient's long COVID illness, documented in unusual depth and linked across clinical labs and gene expression.
+One patient's long COVID, documented in unusual depth and linked across clinical labs and gene expression. **Long COVID began in early 2024**, after a SARS-CoV-2 infection in December 2023. Records from 2020 to 2023 are earlier medical history, included for context (baseline labs, a 2021 vaccine reaction, neurological symptoms in 2023).
 
 **Clinical records**
 - **About 4,900 lab results** across **513 distinct lab tests**, from **202 medical documents** (December 2020 to November 2026); 5,105 results in all when Holter, EMG, sleep-study, echo and vital-sign measurements are included

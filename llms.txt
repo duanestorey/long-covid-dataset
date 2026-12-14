@@ -1,6 +1,6 @@
 # Long COVID patient records
 
-> One patient's medical records (202 documents, 5106 results excluding reprints (6047 as printed), 2020-12-23 to 2026-11-19), released as English text for long COVID research. Identifiers and clinicians' names removed.
+> One patient's medical records (202 documents, 5105 results excluding reprints and invalid results (6047 as printed), 2020-12-23 to 2026-11-19), released as English text for long COVID research. Long COVID began in early 2024, after a December 2023 SARS-CoV-2 infection; records from 2020 to 2023 are prior history. Identifiers and clinicians' names removed.
 
 ## Files
 
