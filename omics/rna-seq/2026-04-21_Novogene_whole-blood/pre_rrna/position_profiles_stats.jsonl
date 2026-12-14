@@ -1,0 +1,9 @@
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"proper_fragments","value":2054451}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"duplicate_fragments","value":1764672}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"singleton_or_malformed","value":83974}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"orientation_invalid","value":0}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"duplicate_fraction","value":0.8589506393678895}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"background_radius","value":100}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"exclude_radius","value":5}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"accession","value":"NR_046235.3"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","metric":"coordinate_system","value":"1-based-inclusive-transcript"}

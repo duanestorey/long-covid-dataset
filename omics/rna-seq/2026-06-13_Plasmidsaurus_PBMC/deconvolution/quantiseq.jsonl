@@ -1,0 +1,11 @@
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"B cell","value":0.049791699625021,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M1","value":0,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M2","value":0.141657151969471,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Monocyte","value":0.23652211662688,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Neutrophil","value":0.0911390362416661,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"NK cell","value":0.0464987850871135,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD4+ (non-regulatory)","value":0.0302181951591742,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD8+","value":0.062516210011033,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell regulatory (Tregs)","value":0.00300421591542461,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Myeloid dendritic cell","value":0,"unit":"fraction"}
+{"sample":"2026-06-13_Plasmidsaurus_PBMC","collection_date":"2026-06-13","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"uncharacterized cell","value":0.338652589364216,"unit":"fraction"}

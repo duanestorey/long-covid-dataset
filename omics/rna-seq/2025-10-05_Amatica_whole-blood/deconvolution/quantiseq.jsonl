@@ -1,0 +1,11 @@
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"B cell","value":0.0415840866734076,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M1","value":0,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M2","value":0.0377403568329621,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Monocyte","value":0,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Neutrophil","value":0.780117553949373,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"NK cell","value":0.0476575431203776,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD4+ (non-regulatory)","value":0.0549695913724917,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD8+","value":0.0200262949863906,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell regulatory (Tregs)","value":0.0179045730649973,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Myeloid dendritic cell","value":0,"unit":"fraction"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"uncharacterized cell","value":0,"unit":"fraction"}

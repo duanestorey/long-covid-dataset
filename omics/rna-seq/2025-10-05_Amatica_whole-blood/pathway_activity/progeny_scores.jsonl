@@ -1,0 +1,14 @@
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"JAK-STAT","score":10.0024204946855,"p_value":1.68856506584355e-23}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"Trail","score":-6.82431368967462,"p_value":9.08717096297716e-12}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"PI3K","score":-5.88466274745075,"p_value":4.05220441195946e-09}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"VEGF","score":5.43001861342597,"p_value":5.70037093367594e-08}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"EGFR","score":-5.00669293412007,"p_value":5.58431792461959e-07}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"Estrogen","score":-3.06462931513174,"p_value":0.00218229679524133}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"Androgen","score":2.76958040919718,"p_value":0.00561802052569315}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"Hypoxia","score":2.53345133176828,"p_value":0.0113021030994997}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"TNFa","score":1.94467043404824,"p_value":0.0518286348224346}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"p53","score":-1.93608405099552,"p_value":0.0528714596952469}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"MAPK","score":0.970192844416745,"p_value":0.331962092416949}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"WNT","score":0.492243986065939,"p_value":0.622552268010311}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"NFkB","score":0.367362436963822,"p_value":0.713352568099516}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","source":"TGFb","score":-0.265618053100668,"p_value":0.790536114325678}

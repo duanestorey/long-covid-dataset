@@ -1,0 +1,59 @@
+file,size_bytes,sha256,url,format,description
+README.md,7559,647ee961ff838abfd7c314e603973839c257cab128eff8c16f82bef7b77387d0,,md,Sample description
+circrna/circrna.jsonl.gz,494443,27d318a6ad1caf7ed0e8c27167deece9bafcfe5dd759f01d00afdad9cae0e7f6,,jsonl.gz,JSON Lines version of `circrna.tsv.gz`
+circrna/circrna.tsv.gz,430174,b9a4a76eb4f1a4806e28feddb4392fe23d73d7617f62dc3e6d81e07b05a0d034,,tsv.gz,Circular RNA calls (CIRCexplorer2)
+deconvolution/quantiseq.jsonl,2206,a8c30c8583615a4824e870dc77b7abf9b3a656f6f9f125e713114350854a8134,,jsonl,JSON Lines version of `quantiseq.tsv`
+deconvolution/quantiseq.tsv,742,0c01a03b308324c2221790755abce3f05e16c43241236688221f44fcb3b98fea,,tsv,"quanTIseq immune cell-type estimates: Fraction of all cells (0-1, sums to 1; includes neutrophils and an 'uncharacterized cell' remainder). In blood, its 'Macrophage M1/M2' classes capture monocyte-like signal"
+expression/genes.jsonl.gz,1104828,6598cab15ae640e4ce102e80f318b72c960983f5bc9c4dca58e18297fd97275a,,jsonl.gz,"Gene-level TPM, protein-coding TPM (tpm_pc) and read counts (JSON Lines)"
+expression/genes.tsv.gz,974475,5388b7b82e70022f593d44cd2e58478b98d356d567632b180698852210ae6422,,tsv.gz,"Gene-level TPM, protein-coding TPM (tpm_pc) and read counts"
+expression/transcripts.tsv.gz,3326623,e1e50455a83300d5a2f70f5d79d2e98ef2d53c7c6954f3d98b03d311b5750885,,tsv.gz,Transcript-level TPM and estimated reads (Salmon)
+mito_transcriptome/chrm_fraction.jsonl,156,7b7651bd3755d7ee73c20faff2c755bf55fb54c4161a68897e7f9abfdc6b5cf1,,jsonl,JSON Lines version of `chrm_fraction.txt`
+mito_transcriptome/chrm_fraction.txt,77,8805994deb57b7040b2dc455227c5d2f6d0c160e8987f9611dfaedee38d23552,,txt,Fraction of reads mapping to chrM
+mito_transcriptome/mitonuclear_ratio.jsonl,156,254dd3ebad9fd97360822b5b1831cad0302b868255f41397b5dbf5f22103721e,,jsonl,JSON Lines version of `mitonuclear_ratio.txt`
+mito_transcriptome/mitonuclear_ratio.txt,77,4b17725b8bc19489ed3ef38e4501fe3e5e68704cee929fc7bb85ec0fab24e423,,txt,Mitochondrial vs nuclear OXPHOS expression
+mito_transcriptome/mt_expression.jsonl,2970,2c96692b581b8b04b39c9b736d461f595e1eca3e625d03c5284d9f3bdea7c7c9,,jsonl,JSON Lines version of `mt_expression.tsv`
+mito_transcriptome/mt_expression.tsv,684,e405202d6bc36121a359153aff5cd3c1ba07bd46b852fb90a113654953c1254d,,tsv,Mitochondrial gene expression
+pathway_activity/progeny_scores.jsonl,2078,19c3c7e5a38a39bb0a59ac0f9a961ac04b5c2ed116af6c63b13a91e40f84360f,,jsonl,JSON Lines version of `progeny_scores.tsv`
+pathway_activity/progeny_scores.tsv,629,a24e8f0a434e553827bad4bdd83630733748cd25a3ef0d469a3b56e89c6aeb4c,,tsv,"PROGENy signalling pathway activity (decoupleR multivariate linear model, log2 protein-coding TPM)"
+pathways/ssgsea_hallmark.jsonl,7564,1e5875b53a854d10663e823e069f4e45dc1a2e6df854ed96cdb9ace440f04b07,,jsonl,JSON Lines version of `ssgsea_hallmark.tsv`
+pathways/ssgsea_hallmark.tsv,2239,328f7c560c750a2af37504e1a59e2cf96c8d6d4284c8f957eea87197accb7500,,tsv,"ssGSEA raw enrichment scores (protein-coding genes, unnormalized, comparable across samples), MSigDB Hallmark"
+pathways/ssgsea_immunologic.jsonl.gz,83160,569256a6d5b1564b2ef1cdfb86c4ec64adeb35dc74ffb7e902f66d820953885a,,jsonl.gz,JSON Lines version of `ssgsea_immunologic.tsv.gz`
+pathways/ssgsea_immunologic.tsv.gz,76989,b00f0ca5b1a7c3582474d5b319e5f59d8e8277a2a6f1240e363b628d151684a8,,tsv.gz,"ssGSEA raw enrichment scores (protein-coding genes, unnormalized, comparable across samples), MSigDB immunologic signatures"
+pathways/ssgsea_wikipathways.jsonl.gz,27329,d344c0d68b4171c745951ca5c7c24b29f16e152b4acdc7f45204ab2c03fb33e3,,jsonl.gz,JSON Lines version of `ssgsea_wikipathways.tsv.gz`
+pathways/ssgsea_wikipathways.tsv.gz,23776,ee23ab9071b13fa137f543df91cf69d12bd8bba158eb5f2c54b50f9eac410f45,,tsv.gz,"ssGSEA raw enrichment scores (protein-coding genes, unnormalized, comparable across samples), WikiPathways"
+pre_rrna/coverage_profile.jsonl,25087,a19db1207ef6a57550219927509a8d4bd2d70db007782119733650582d132fba,,jsonl,JSON Lines version of `coverage_profile.tsv`
+pre_rrna/coverage_profile.tsv,5033,71280c1ac2059c7ef470d5c4c01fc5d9f9d4b3d371f6b1c49d290d5c32eb0d12,,tsv,Binned coverage across the 45S pre-rRNA
+pre_rrna/junction_reads.jsonl,1554,d5b9d9e5f2f5e366232d544caaf85b37b56061e6fbbda516a3393c4c05e4eb51,,jsonl,JSON Lines version of `junction_reads.tsv`
+pre_rrna/junction_reads.tsv,398,15d2fbc0d19cb16dee9bd19771e1dbe0e51410debe3649f1ed90f7dd2197df24,,tsv,Reads spanning pre-rRNA processing sites
+pre_rrna/position_profiles.tsv.gz,331142,18256f56d77bcad3303e20ac1d9a8b69801b356db687a292d5d1bf862982c456,,tsv.gz,Per-position depth and fragment ends across the 45S pre-rRNA
+pre_rrna/position_profiles_stats.jsonl,1110,abe03e01fec6d3828dbddc72e8bc047dffa8081606f4684b3367ca2cd32eedd7,,jsonl,JSON Lines version of `position_profiles_stats.tsv`
+pre_rrna/position_profiles_stats.tsv,274,dc5d77333f3a7aac0dc11757220e4fc3330db5340a1becb2e760f1812183b785,,tsv,Summary statistics for the position profiles
+pre_rrna/region_counts.jsonl,1188,15a230963c377c1335d35c1633ea52f6451ae31d7d95bb7cc2138a0faabb719a,,jsonl,JSON Lines version of `region_counts.tsv`
+pre_rrna/region_counts.tsv,331,00c10d466dd55fed295594d962963195737c37aea20f56b384b8749f388384f9,,tsv,Read counts per pre-rRNA region
+pre_rrna/region_ratios.jsonl,854,e56b0d3443fa27df57c05e6d08087e65b150533d6b94002dd338680525557175,,jsonl,JSON Lines version of `region_ratios.tsv`
+pre_rrna/region_ratios.tsv,226,2c29b26faf7f2671b845c3995d79d5248df85195732e42349f8cc24ac9b17ba0,,tsv,pre-rRNA processing ratios
+qc/qc.json,499,2cc2b1bcc67bcfff999788ec3ea36098109915aa98bbb729788cf9c879d12cd1,,json,"Read counts, quality and mapping metrics"
+splicing_productivity/gene_productivity.jsonl.gz,406388,85efc9da785dce3fc65acadefaf957b08a9ed487af50b410ad879acbc994faee,,jsonl.gz,JSON Lines version of `gene_productivity.tsv.gz`
+splicing_productivity/gene_productivity.tsv.gz,333726,ffd3662e1ea19bcbab5db95942aad55e5f2a3df78bfae250436e7b113df94fdd,,tsv.gz,"Per-gene productive, NMD-targeted and retained-intron TPM"
+splicing_productivity/summary.json,455,685b2839abca60e3962ae2bc977f714b6114a079754219655b1e26e77f1d444d,,json,Sample-level splicing productivity summary
+star/Log.final.jsonl,1278,4e3ba8c2395a9e71ceeb8520932235a015a9dec1b654737d2175e76b947528a9,,final.jsonl,JSON Lines version of `Log.final.out`
+star/Log.final.out,2039,a307cdd607cdfb18b0aff22cff1fe446c86aa3f21ce30d7ff46d2e19e8df0feb,,final.out,STAR alignment summary
+star/ReadsPerGene.jsonl.gz,548529,c948204dad7bc50df8f914bf7efa64ac147bd49bcfba7ab22ef034beaabaa43f,,jsonl.gz,JSON Lines version of `ReadsPerGene.out.tab.gz`
+star/ReadsPerGene.out.tab.gz,431109,c154d33765229d3ac9b626ff757ff87b220b1ab1edbda3fe9d51bb020e2f40ab,,out.tab.gz,"STAR gene counts: unstranded, sense and antisense columns"
+star/SJ.out.tab.gz,2820203,14a8000b73b188111569156af6a1b4c66dff5a56250b3d5818a0597c4c280068,,out.tab.gz,STAR splice junctions
+te_expression/class_counts.jsonl,443,41a1332ccc5b6bfb3264fb4c13633d4a899dafad69dcbb6a651d665416957513,,jsonl,JSON Lines version of `class_counts.tsv`
+te_expression/class_counts.tsv,70,f570a68c26a6fdac554ff928b45f5e08710d989ab872d7f56bdda3969d1855f4,,tsv,Transposable element counts per class
+te_expression/family_counts.jsonl,772,11863ee3e9d8c8d2a04c26eebad3bfe8568fc09e26aa252116a8de5c0a53a01d,,jsonl,JSON Lines version of `family_counts.tsv`
+te_expression/family_counts.tsv,102,2853469ab2ed95a78d6c826b353f0196c08ecc38ad9e6e2e6221b5b552f60803,,tsv,Transposable element counts per family
+te_expression/te_counts.jsonl.gz,4368,a2f89c9684c58ceeade9aa8cf87e21a896e3f544953f3b33fae12a7532b140d5,,jsonl.gz,JSON Lines version of `te_counts.tsv.gz`
+te_expression/te_counts.tsv.gz,3400,c1709dba82f9f287ae8a12b01a3bf51e5a8091dbb9fca226c2edd383ca606fbb,,tsv.gz,"Transposable element counts per element (LTR, LINE, retroposon)"
+tf_activity/tf_scores.jsonl.gz,13500,6cc2b9c0fd7a9f0296574229a0b85cea117f861b00649c677bb2925519bbacba,,jsonl.gz,JSON Lines version of `tf_scores.tsv.gz`
+tf_activity/tf_scores.tsv.gz,12127,331b59999fca59b8c1c1c708d47efdfa6fe5b0b84df5adeae0b136e6bba6e026,,tsv.gz,"Transcription factor activity (decoupleR normalized weighted mean, CollecTRI network, log2 protein-coding TPM, seed 42)"
+transcript_stability/extended_counts.jsonl.gz,912942,eb1e8f0c49838ddac07e2a20c872f1b2c4c6a1cf13c4ad2ff84494e06a75711a,,jsonl.gz,JSON Lines version of `extended_counts.tsv.gz`
+transcript_stability/extended_counts.tsv.gz,664804,7414bee226f42656f2cfca84601c6501a81bf27801fbc785cac0f9cdfe9960c8,,tsv.gz,"Per-gene intronic, antisense and 5'/3' counts"
+transcript_stability/intron_exon_ratios.jsonl.gz,329174,25b1e45a40b3d77157d0055bf0500a1ed089c3df61c98b7c938586c1a0e1191c,,jsonl.gz,JSON Lines version of `intron_exon_ratios.tsv.gz`
+transcript_stability/intron_exon_ratios.tsv.gz,273496,4ce100de742152d5f578befe33cb81c75f0206cd07a0911e7259498a33ee7c10,,tsv.gz,Per-gene exonic and intronic counts and their ratio
+transcript_stability/lncrna_counts.jsonl.gz,208032,7ab3ae32e2a00d4bb79d94cc00657cf5e4272cbdcfb324afec905380646c43e8,,jsonl.gz,JSON Lines version of `lncrna_counts.tsv.gz`
+transcript_stability/lncrna_counts.tsv.gz,170960,d8a70bc007c5f85a7dbd388ea5800bb22dca3412a00bed1218e605097f92ea7c,,tsv.gz,lncRNA exonic and antisense counts
+trust4/clonotypes.jsonl,438415,b31f0c71780ce08d72cf307f7be8ed18328243725d38fbe41df3d6d6ebb0d6db,,jsonl,"TCR/BCR clonotypes (TRUST4, JSON Lines)"
+trust4/clonotypes.tsv,148065,776924e769a05e504a3adda6b68039208b0fc6754e9937a4bd734f2fc239279e,,tsv,TCR/BCR clonotypes (TRUST4)

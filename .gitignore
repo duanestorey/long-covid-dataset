@@ -1,0 +1,19 @@
+# Everything local-only (originals, identifiers, build intermediates, working data, venv)
+_private/
+
+
+# Raw data (FASTQ, alignments, imaging) is never committed; available on request
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.dcm
+*.nii
+*.nii.gz
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal Claude Code instructions (loads private notes); not published
+CLAUDE.local.md

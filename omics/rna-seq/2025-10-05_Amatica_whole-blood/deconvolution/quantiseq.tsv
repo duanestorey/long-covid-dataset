@@ -1,0 +1,12 @@
+method	method_version	cell_type	value	unit
+quanTIseq	immunedeconv 2.1.0	B cell	0.0415840866734076	fraction
+quanTIseq	immunedeconv 2.1.0	Macrophage M1	0	fraction
+quanTIseq	immunedeconv 2.1.0	Macrophage M2	0.0377403568329621	fraction
+quanTIseq	immunedeconv 2.1.0	Monocyte	0	fraction
+quanTIseq	immunedeconv 2.1.0	Neutrophil	0.780117553949373	fraction
+quanTIseq	immunedeconv 2.1.0	NK cell	0.0476575431203776	fraction
+quanTIseq	immunedeconv 2.1.0	T cell CD4+ (non-regulatory)	0.0549695913724917	fraction
+quanTIseq	immunedeconv 2.1.0	T cell CD8+	0.0200262949863906	fraction
+quanTIseq	immunedeconv 2.1.0	T cell regulatory (Tregs)	0.0179045730649973	fraction
+quanTIseq	immunedeconv 2.1.0	Myeloid dendritic cell	0	fraction
+quanTIseq	immunedeconv 2.1.0	uncharacterized cell	0	fraction

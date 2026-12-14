@@ -1,0 +1,14 @@
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"JAK-STAT","score":10.7008389970851,"p_value":1.19059408047783e-26}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"Trail","score":-6.79934955731721,"p_value":1.08052833156868e-11}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"PI3K","score":-5.76569067277848,"p_value":8.25199573148122e-09}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"VEGF","score":5.26175774417764,"p_value":1.4415326321164e-07}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"EGFR","score":-4.04966869284571,"p_value":5.1483210871729e-05}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"Estrogen","score":-3.05340239946649,"p_value":0.00226559104001668}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"Hypoxia","score":3.02978517870453,"p_value":0.00245039763737509}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"Androgen","score":2.70700301113078,"p_value":0.00679511988814623}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"TNFa","score":2.56801594071424,"p_value":0.0102354292885336}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"p53","score":-0.990192417485114,"p_value":0.322092039837622}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"WNT","score":0.313318738209275,"p_value":0.754041777844396}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"MAPK","score":0.124312217822236,"p_value":0.901069321403954}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"NFkB","score":-0.0740060114303383,"p_value":0.941006340990354}
+{"sample":"2026-06-15_Novogene_whole-blood","collection_date":"2026-06-15","source":"TGFb","score":-0.0712586295391325,"p_value":0.943192631798282}

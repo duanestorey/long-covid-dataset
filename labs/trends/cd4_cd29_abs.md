@@ -1,0 +1,12 @@
+# Helper-inducer CD4+ T cells, CD4+CD29+ (absolute count)
+
+- **analyte_id:** `cd4_cd29_abs` · **category:** Immune cells (lymphocyte subsets)
+- **Standard unit:** cells/µL
+- **Results:** 2 from 2025-05-19 to 2025-05-22
+
+| Date | Result | Unit | Value (cells/µL) | Reference range | Flag | Lab | Source |
+|---|---|---|---|---|---|---|---|
+| 2025-05-19 | 649 | cells/µL | 649 | 414 - 832 |  | AMB | [2025-05-19_Labs_CBC-CRP-IL6-Cytokines-LymphSubsets_AMB](../../records/2025-05-19_Labs_CBC-CRP-IL6-Cytokines-LymphSubsets_AMB.md) |
+| 2025-05-22 | 528.20 | /µL | 528.2 | 414 - 832 |  | Synlab | [2025-05-22_Labs_LymphSubsets_Synlab](../../records/2025-05-22_Labs_LymphSubsets_Synlab.md) |
+
+‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

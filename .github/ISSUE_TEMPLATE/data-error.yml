@@ -1,0 +1,37 @@
+name: Report a data error
+description: A value, unit, date, translation, test mapping or note looks wrong.
+title: "[Data error] "
+labels: ["data error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make this dataset more accurate. Please don't include personal information about anyone in this report.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release tag or commit you were using (see CHANGELOG.md).
+      placeholder: v0.3.0
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: File and identifier, e.g. a record_id, analyte_id, RNA sample name or file path.
+      placeholder: records/2025-08-16_Labs_IL6_Diagnostyka.md, analyte_id il6
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What looks wrong, and why?
+      description: What the data says, what you expected, and how you noticed (query, comparison, domain knowledge).
+    validations:
+      required: true
+  - type: textarea
+    id: query
+    attributes:
+      label: Query or steps to reproduce (optional)
+      render: sql

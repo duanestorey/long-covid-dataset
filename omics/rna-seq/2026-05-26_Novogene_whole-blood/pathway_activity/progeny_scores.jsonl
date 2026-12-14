@@ -1,0 +1,14 @@
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"JAK-STAT","score":10.6889213322533,"p_value":1.35293456378757e-26}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"EGFR","score":-8.0661121830466,"p_value":7.66242976085148e-16}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"Trail","score":-6.45851066152374,"p_value":1.08167984733746e-10}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"VEGF","score":5.32621427283614,"p_value":1.01363000555915e-07}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"Androgen","score":3.85838645267476,"p_value":0.000114495708004525}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"Hypoxia","score":3.24709300588458,"p_value":0.00116782040004986}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"PI3K","score":-2.71395352281545,"p_value":0.00665423777842492}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"MAPK","score":2.30498784238001,"p_value":0.0211774275387304}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"Estrogen","score":-2.05444591287294,"p_value":0.0399454992563578}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"TNFa","score":1.92055670080832,"p_value":0.0548018003140841}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"p53","score":-1.65678416871886,"p_value":0.0975787818141482}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"WNT","score":1.05423435906188,"p_value":0.291788349938384}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"TGFb","score":-0.570129276171668,"p_value":0.568596414912085}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","source":"NFkB","score":0.545324227416983,"p_value":0.585536616555506}

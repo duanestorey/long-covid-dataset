@@ -1,0 +1,14 @@
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"JAK-STAT","score":8.85698706099274,"p_value":8.89447227507333e-19}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"PI3K","score":-7.13481426007168,"p_value":1.00234520668244e-12}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"Trail","score":-5.22002664427819,"p_value":1.80687887544817e-07}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"TNFa","score":3.05430035182011,"p_value":0.0022588320911825}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"Estrogen","score":-2.67561982251945,"p_value":0.00746520310478939}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"VEGF","score":2.4170100941476,"p_value":0.0156574842304553}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"MAPK","score":-2.23433578012337,"p_value":0.025472008533617}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"p53","score":-2.22758773380691,"p_value":0.0259191174683754}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"Hypoxia","score":1.91558340923545,"p_value":0.0554324077077242}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"NFkB","score":-0.990636695126743,"p_value":0.321875015396614}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"TGFb","score":-0.860384441955388,"p_value":0.389587488105981}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"WNT","score":0.379735601039415,"p_value":0.704145728438117}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"Androgen","score":0.299691719942982,"p_value":0.76441543406623}
+{"sample":"2026-10-30_Plasmidsaurus_PBMC","collection_date":"2026-10-30","source":"EGFR","score":-0.117793654350165,"p_value":0.906232342295148}

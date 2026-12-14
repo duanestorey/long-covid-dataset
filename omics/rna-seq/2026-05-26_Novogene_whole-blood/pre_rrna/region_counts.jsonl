@@ -1,0 +1,7 @@
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"5ETS","count":31462,"length":3654,"rpkm":38666.6521,"reads_per_million_pc":2245.4255}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"18S","count":6878,"length":1869,"rpkm":16526.1487,"reads_per_million_pc":490.8791}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"ITS1","count":10151,"length":1077,"rpkm":42326.4565,"reads_per_million_pc":724.4713}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"5_8S","count":13,"length":157,"rpkm":371.8455,"reads_per_million_pc":0.9278}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"ITS2","count":9375,"length":1167,"rpkm":36076.0689,"reads_per_million_pc":669.0886}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"28S","count":133258,"length":5070,"rpkm":118033.183,"reads_per_million_pc":9510.5498}
+{"sample":"2026-05-26_Novogene_whole-blood","collection_date":"2026-05-26","region":"3ETS","count":31543,"length":363,"rpkm":390225.062,"reads_per_million_pc":2251.2065}

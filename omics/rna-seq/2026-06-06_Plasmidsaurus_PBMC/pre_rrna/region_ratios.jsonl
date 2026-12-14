@@ -1,0 +1,5 @@
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","ratio_name":"5ets_18s","numerator_count":209,"denominator_count":1203,"ratio":0.173732}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","ratio_name":"its1_18s","numerator_count":179,"denominator_count":1203,"ratio":0.148795}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","ratio_name":"its2_28s","numerator_count":60,"denominator_count":2613,"ratio":0.022962}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","ratio_name":"three_ets_28s","numerator_count":19,"denominator_count":2613,"ratio":0.007271}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","ratio_name":"precursor_mature","numerator_count":467,"denominator_count":3858,"ratio":0.121047}

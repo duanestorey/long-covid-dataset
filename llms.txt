@@ -1,0 +1,225 @@
+# Long COVID patient records
+
+> One patient's medical records (202 documents, 5106 results excluding reprints (6047 as printed), 2020-12-23 to 2026-11-19), released as English text for long COVID research. Identifiers and clinicians' names removed.
+
+## Files
+
+- `AGENTS.md`: rules for answering correctly (exclude reprints, match on analyte_id, assay-specific tests, RNA-seq caveats). Read before querying
+- `PATIENT.md`: patient overview, symptom timeline, key findings
+- `data/DICTIONARY.md`: what every column and field means
+- `data/longcovid.duckdb`: DuckDB database of views over all lab and RNA-seq files (open with `duckdb -readonly`); `.mcp.json` configures it as an MCP server
+- `data/results.jsonl`: every lab result as typed JSON, one per line (same rows as `labs/results.csv`)
+- `labs/test-map.md`: how each lab's test names map to a canonical `analyte_id`, standard unit and conversion
+- `records/`: one markdown file per document, named `YYYY-MM-DD_Type_Contents_Source[_Flag].md`
+- `labs/results.csv`: every lab result in one table (best for code-based analysis)
+- `labs/trends/`: one file per test over time
+- `data/records.jsonl`: all records as JSON, one per line
+- `llms-full.txt`: everything in one file, chronological
+- `omics/rna-seq/`: blood RNA-seq from 14 timepoints (expression, cell types, TCR/BCR clonotypes, pathways, QC); see its README
+- `examples/`: runnable DuckDB queries combining labs and RNA-seq
+- `DATASETS.md`: index of datasets; raw data on request
+
+## Documents
+
+- 2020-12-23 · Clinical-ER · Emergency department visit: atypical chest pain · `records/2020-12-23_Clinical-ER_ChestPain_LaFe_EN.md`
+- 2023-07-09 · Labs · Emergency department labs: blood count, chemistry, coagulation, troponin, CRP, urinalysis · `records/2023-07-09_Labs_CBC-Chem-CRP-Troponin-Urine_Vithas.md`
+- 2023-12-21 · Labs · General blood panel, viral serology, autoimmunity and serum protein electrophoresis · `records/2023-12-21_Labs_General-ViralSero-Autoimmune-SPEP_Sanitas.md`
+- 2023-12-25 · Clinical-ER · Emergency department visit: chest pain / epigastric pain · `records/2023-12-25_Clinical-ER_ChestPain_Vithas.md`
+- 2023-12-25 · Labs · Emergency CBC, biochemistry and high-sensitivity troponin · `records/2023-12-25_Labs_CBC-Chem-Troponin_Vithas.md`
+- 2023-12-27 · Labs · CBC, ESR, biochemistry, lipids, thyroid, testosterone, vitamin D, urinalysis and urine culture · `records/2023-12-27_Labs_General-Thyroid-Testosterone-VitD-Urine_Eurofins.md`
+- 2024-01-01 · Clinical-ER · Emergency department visit: palpitations · `records/2024-01-01_Clinical-ER_Palpitations_LaFe.md`
+- 2024-01-04 · Labs · CBC, ESR, basic biochemistry, immunoglobulins, serum protein electrophoresis and immunofixation · `records/2024-01-04_Labs_CBC-ESR-Chem-Immunoglobulins-SPEP_Sanitas.md`
+- 2024-01-04 · Labs · Serum free and total kappa/lambda light chains · `records/2024-01-04_Labs_LightChains_Sanitas.md`
+- 2024-01-04 · Labs · Vitamin D, viral and bacterial serology, autoantibodies and immunoglobulins · `records/2024-01-04_Labs_VitD-ViralSero-Autoimmune-Immunoglobulins_Sanitas.md`
+- 2024-01-05 · Clinical-ER · Emergency department visit: high heart rate and malaise (left before being seen) · `records/2024-01-05_Clinical-ER_Tachycardia_LaFe.md`
+- 2024-01-15 · Labs · HbA1c and 24-hour urine protein immunofixation · `records/2024-01-15_Labs_HbA1c-UrineProtein_Sanitas.md`
+- 2024-01-16 · Clinical-ER · Emergency department visit: palpitations · `records/2024-01-16_Clinical-ER_Palpitations_Peset.md`
+- 2024-01-19 · Cardio-Holter · 24-hour Holter ECG · `records/2024-01-19_Cardio-Holter_24h_Sanitas.md`
+- 2024-01-19 · Labs · Basic chemistry, lipids and thyroid · `records/2024-01-19_Labs_Chem-Lipids-Thyroid_Sanitas.md`
+- 2024-01-19 · Patient-Summary · Patient-prepared comparison of 2021 and 2024 Holter monitor reports · `records/2024-01-19_Patient-Summary_Holter-2021-vs-2024_Patient.md`
+- 2024-01-24 · Imaging-MRI · Lumbar spine MRI · `records/2024-01-24_Imaging-MRI_LumbarSpine_Sanitas.md`
+- 2024-01-26 · Labs · Cortisol and ACTH · `records/2024-01-26_Labs_Cortisol-ACTH_Sanitas.md`
+- 2024-01-26 · Labs · Lipid profile and lipoprotein(a) · `records/2024-01-26_Labs_Lipids-Lpa_Sanitas.md`
+- 2024-01-30 · Labs · PSA (total and free) · `records/2024-01-30_Labs_PSA_Sanitas.md`
+- 2024-02-02 · Labs · Bioavailable testosterone evaluation · `records/2024-02-02_Labs_Testosterone_Eurofins.md`
+- 2024-02-15 · Clinical-ER · Emergency department visit: headache and difficulty thinking · `records/2024-02-15_Clinical-ER_LaFe.md`
+- 2024-02-15 · Imaging-CT · Non-contrast head CT (emergency department) · `records/2024-02-15_Imaging-CT_Head_LaFe.md`
+- 2024-02-17 · Clinical-Inpatient · Psychiatric inpatient discharge report: acute psychotic episode, major depressive disorder · `records/2024-02-17_Clinical-Inpatient_Discharge_Peset_EN.md`
+- 2024-04-04 · Labs · CBC, ESR, basic biochemistry, liver enzymes, lipids and thyroid · `records/2024-04-04_Labs_General-HbA1c-Thyroid_Sanitas.md`
+- 2024-04-19 · Labs · HbA1c, basic biochemistry, lipids, TSH and sex hormones · `records/2024-04-19_Labs_General-HbA1c-Thyroid-SexHormones_Sanitas.md`
+- 2024-05-10 · Imaging-MRI · Radiology second opinion: brain MRI (2023 and 2024) and neck MRI · `records/2024-05-10_Imaging-MRI_Brain-Neck-SecondOpinion_DocPanel.md`
+- 2024-06-06 · Labs · Spot urine chemistry and urinalysis · `records/2024-06-06_Labs_Urine_Sanitas.md`
+- 2024-06-07 · Labs · General blood panel with lipoprotein(a), iron studies, vitamin D, PSA and urinalysis · `records/2024-06-07_Labs_General-Lpa-Iron-VitD-PSA_Sanitas.md`
+- 2024-06-12 · Labs · Urine culture · `records/2024-06-12_Labs_UrineCulture_LifeLabs.md`
+- 2024-06-13 · Labs · Urinalysis · `records/2024-06-13_Labs_Urine_CanadaHosp.md`
+- 2024-06-25 · Clinical-ER · Emergency department visit: cognitive decline · `records/2024-06-25_Clinical-ER_CognitiveDecline_CanadaHosp.md`
+- 2024-06-25 · Imaging-CT · Unenhanced head CT (emergency department) · `records/2024-06-25_Imaging-CT_Head_CanadaHosp.md`
+- 2024-06-25 · Imaging-XR · Chest X-ray · `records/2024-06-25_Imaging-XR_Chest_CanadaHosp.md`
+- 2024-06-25 · Labs · Blood cultures (two sets) · `records/2024-06-25_Labs_BloodCulture_CanadaHosp.md`
+- 2024-06-25 · Labs · Venous blood gas and chemistry panel · `records/2024-06-25_Labs_BloodGas_CanadaHosp.md`
+- 2024-06-25 · Labs · Emergency labs: CBC with differential, chemistry panel, high-sensitivity troponin I, INR · `records/2024-06-25_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md`
+- 2024-06-25 · Labs · CBC, chemistry panel, TSH, aPTT, vitamin B12 and hs-CRP · `records/2024-06-25_Labs_General-Thyroid-B12-CRP_CanadaHosp.md`
+- 2024-06-25 · Labs · HIV, hepatitis B, hepatitis C and syphilis serology · `records/2024-06-25_Labs_HIV-HepB-HepC-Syphilis_PHSA.md`
+- 2024-09-09 · Labs · Hospital labs: CBC with differential, chemistry, calcium, magnesium, TSH, HIV-1 viral load · `records/2024-09-09_Labs_CBC-Chem-Thyroid-HIVLoad_Providence_HealthGateway.md`
+- 2024-09-23 · Labs · Autoimmune encephalitis and paraneoplastic antibody panels · `records/2024-09-23_Labs_EncephAb-ParaneoAb_Mitogen.md`
+- 2024-10-07 · Labs · Serum angiotensin-converting enzyme (ACE) · `records/2024-10-07_Labs_ACE_LifeLabs.md`
+- 2024-10-07 · Labs · General labs: CBC, ESR, HbA1c, chemistry, liver enzymes, CK, protein electrophoresis, TSH, B12, PTH · `records/2024-10-07_Labs_General-HbA1c-Thyroid-B12-SPEP_CanadaHosp.md`
+- 2024-10-07 · Labs · Hepatitis B, hepatitis C and syphilis serology · `records/2024-10-07_Labs_HepB-HepC-Syphilis_PHSA.md`
+- 2024-10-07 · Labs · Lyme disease serology (Borrelia burgdorferi IgG + IgM) · `records/2024-10-07_Labs_Lyme_PHSA.md`
+- 2024-10-07 · Labs · Thyroid peroxidase antibodies · `records/2024-10-07_Labs_TPOAb_Providence_HealthGateway.md`
+- 2024-10-23 · Labs · General labs: CBC, chemistry, liver enzymes, lipids · `records/2024-10-23_Labs_General_CanadaHosp.md`
+- 2024-11-06 · Imaging-MRI · MRI head with contrast · `records/2024-11-06_Imaging-MRI_Brain_AccessMRI.md`
+- 2024-11-18 · Clinical-Neurology · Neurology consultation · `records/2024-11-18_Clinical-Neurology_Consult_IMED.md`
+- 2024-11-19 · Imaging-XR · Chest X-ray (PA and lateral) · `records/2024-11-19_Imaging-XR_Chest_Sanitas.md`
+- 2024-11-19 · Labs · Hepatitis B surface antibody (anti-HBs) · `records/2024-11-19_Labs_HepB_Eurofins.md`
+- 2024-11-20 · Labs · CBC, ESR, iron, biochemistry, lipids, urinalysis and urine culture · `records/2024-11-20_Labs_General-ESR-Iron-Urine_Eurofins.md`
+- 2024-11-20 · Labs · Basal glucose and insulin · `records/2024-11-20_Labs_Insulin_Eurofins.md`
+- 2024-11-20 · Labs · Total and free testosterone · `records/2024-11-20_Labs_Testosterone_Eurofins.md`
+- 2024-11-20 · Labs · Tumour markers: PSA, CEA, CA 19-9, AFP · `records/2024-11-20_Labs_TumorMarkers_Eurofins.md`
+- 2024-11-29 · Labs · Serum estradiol · `records/2024-11-29_Labs_Estradiol_Eurofins.md`
+- 2024-11-29 · Labs · Thyroid profile (T3, free T4, TSH) · `records/2024-11-29_Labs_Thyroid_Eurofins.md`
+- 2024-12-13 · Labs · Coagulation and liver tests · `records/2024-12-13_Labs_Liver-Coag_Eurofins.md`
+- 2024-12-13 · Labs · Total and free testosterone · `records/2024-12-13_Labs_Testosterone_Eurofins.md`
+- 2025-01-27 · Labs · General blood panel with insulin, thyroid, sex hormones and vitamin D · `records/2025-01-27_Labs_General-Insulin-Thyroid-SexHormones-VitD_Eurofins.md`
+- 2025-01-31 · Clinical-ER · Emergency department visit: general malaise and tachycardia · `records/2025-01-31_Clinical-ER_Malaise-Tachycardia_Vithas.md`
+- 2025-02-05 · Clinical-SecondOpinion · Neurosurgery second opinion: pineal cyst · `records/2025-02-05_Clinical-SecondOpinion_Neurosurgery_BICMD.md`
+- 2025-02-06 · Clinical-Cardiology · Cardiology first visit with in-clinic echocardiogram · `records/2025-02-06_Clinical-Cardiology_Consult-Echo_IMED.md`
+- 2025-02-24 · Labs · General panel with insulin, thyroid, sex hormones and vitamin D · `records/2025-02-24_Labs_General-Insulin-Thyroid-SexHormones-VitD_Eurofins.md`
+- 2025-02-28 · Imaging-MRI · Brain MRI (3T): pineal cyst evaluation · `records/2025-02-28_Imaging-MRI_Brain-PinealCyst_Ascires.md`
+- 2025-03-03 · Sleep-PSG · Overnight polysomnography · `records/2025-03-03_Sleep-PSG_Overnight_IMED.md`
+- 2025-04-01 · Labs · CBC, glucose, liver enzymes, lipids, insulin, HbA1c, thyroid and testosterone · `records/2025-04-01_Labs_General-Insulin-HbA1c-Thyroid-SexHormones_Eurofins.md`
+- 2025-04-29 · Labs · CBC, biochemistry, immunoglobulins, coagulation, hormones, IL-6, TNF-α and urinalysis · `records/2025-04-29_Labs_General-Hormones-Coag-CRP-IL6_AMB.md`
+- 2025-04-30 · Clinical-Neurology · Neurology first visit: second opinion on post-vaccine neuropsychiatric illness · `records/2025-04-30_Clinical-Neurology_FirstVisit_CaroSalud.md`
+- 2025-04-30 · Labs · GAD65 antibodies (IgG) · `records/2025-04-30_Labs_GAD65_Eurofins.md`
+- 2025-05-08 · Labs · Autoimmune encephalitis antibodies (CASPR2, LGI1, AMPA) and neurofilament light chain · `records/2025-05-08_Labs_EncephAb-NfL_AMB.md`
+- 2025-05-09 · Labs · CBC, coagulation, biochemistry, lipids, B12/folate, thyroid, ENA, anti-NMDA receptor and onconeural antibodies · `records/2025-05-09_Labs_General-Thyroid-EncephAb-ParaneoAb_IMED.md`
+- 2025-05-09 · Neuro-EMG · Electromyography and nerve conduction study: left upper limb · `records/2025-05-09_Neuro-EMG_LeftArm_IMED.md`
+- 2025-05-13 · Clinical-Neurology · Neurology consultation: psychotic episode under investigation, rule out autoimmune encephalitis · `records/2025-05-13_Clinical-Neurology_Consult_CasaSalud.md`
+- 2025-05-16 · Clinical-Immunology · Clinical immunology consultation · `records/2025-05-16_Clinical-Immunology_Consult_Inmumet.md`
+- 2025-05-19 · Labs · Serum beta-hCG · `records/2025-05-19_Labs_BetaHCG_Synlab.md`
+- 2025-05-19 · Labs · Blood count, CRP, LDH, PSA, cytokines and lymphocyte subsets · `records/2025-05-19_Labs_CBC-CRP-IL6-Cytokines-LymphSubsets_AMB.md`
+- 2025-05-20 · Labs · Viral serology, autoimmunity, antiphospholipid antibodies and tumour markers · `records/2025-05-20_Labs_ViralSero-Autoimmune-Antiphospholipid_Sanitas.md`
+- 2025-05-21 · Labs · Tuberculin skin test (Mantoux) · `records/2025-05-21_Labs_Mantoux_Sanitas.md`
+- 2025-05-22 · Labs · Lymphocyte subset profile (flow cytometry) · `records/2025-05-22_Labs_LymphSubsets_Synlab.md`
+- 2025-05-23 · Labs · Immune status (lymphocyte and myeloid subsets), blood count, CEA, CA 19-9, PSA · `records/2025-05-23_Labs_CBC-LymphSubsets-TumorMarkers_Teletest.md`
+- 2025-05-23 · Labs · SARS-CoV-2 antibodies (spike RBD IgG and IgM) · `records/2025-05-23_Labs_CovidAb_Eurofins.md`
+- 2025-05-23 · Labs · Immune status: lymphocyte subsets, Th subsets, cytokines, COVID-19 antibodies and T-cell response · `records/2025-05-23_Labs_Cytokines-LymphSubsets-CovidAb-CovidTCell_Teletest.md`
+- 2025-05-23 · Labs · Total and free testosterone · `records/2025-05-23_Labs_Testosterone_Eurofins.md`
+- 2025-05-26 · Labs · CBC, free T3, reverse T3, anti-beta-2 glycoprotein I IgA and HHV-6 PCR · `records/2025-05-26_Labs_CBC-Thyroid-HHV6-Antiphospholipid_Eurofins.md`
+- 2025-05-27 · Labs · CSF oligoclonal bands and autoimmune encephalitis antibodies (preliminary report) · `records/2025-05-27_Labs_CSF-OligoBands-EncephAb_Eurofins_Prelim.md`
+- 2025-05-30 · Labs · Immune status: blood count, immune checkpoints, regulatory T cells and viral serology · `records/2025-05-30_Labs_CBC-Checkpoints-NK-ViralSero_Teletest.md`
+- 2025-06-03 · Labs · Complete blood count and paraneoplastic neuronal antibodies · `records/2025-06-03_Labs_CBC-ParaneoAb_Eurofins.md`
+- 2025-06-11 · Labs · Complete blood count and serum IL-6 · `records/2025-06-11_Labs_CBC-IL6_Synlab.md`
+- 2025-06-11 · Labs · C-reactive protein, LDH and creatine kinase · `records/2025-06-11_Labs_CRP-LDH-CK_Synlab.md`
+- 2025-06-23 · Labs · SARS-CoV-2 antibodies (anti-S-RBD IgG and IgM) · `records/2025-06-23_Labs_CovidAb_Eurofins.md`
+- 2025-06-23 · Labs · Blood count, ALT, lipids, vitamin D, thyroid profile and sex hormones · `records/2025-06-23_Labs_General-Thyroid-SexHormones-VitD_Eurofins.md`
+- 2025-06-23 · Labs · Glucose and insulin · `records/2025-06-23_Labs_Insulin_Eurofins.md`
+- 2025-06-25 · Clinical-Neurology · Neurology consultation (second opinion): long COVID · `records/2025-06-25_Clinical-Neurology_FollowUp_CaroSalud.md`
+- 2025-07-03 · Labs · Immune status: lymphocyte and myeloid populations, serology, proteins, cytokines, CBC and COVID-19 antibodies · `records/2025-07-03_Labs_ImmunePanel-CovidAb_Teletest.md`
+- 2025-07-04 · Labs · CBC, glucose, liver enzymes, lipids, CRP, insulin, HbA1c, thyroid profile and estradiol · `records/2025-07-04_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md`
+- 2025-07-17 · Labs · General panel, hormones, IL-6, IL-1β and SARS-CoV-2 antibodies · `records/2025-07-17_Labs_General-Hormones-IL6-Cytokines-CovidAb_AMB.md`
+- 2025-07-21 · Labs · Blood count, HbA1c, CRP, electrolytes, liver tests, thyroid and sex hormones · `records/2025-07-21_Labs_CBC-HbA1c-Thyroid-SexHormones-CRP_Synlab.md`
+- 2025-07-28 · Labs · CBC, ESR, glucose, lipids, renal and liver tests, iron, urinalysis and urine culture · `records/2025-07-28_Labs_General-ESR-Iron-Urine_Synlab.md`
+- 2025-08-04 · Labs · Apolipoprotein A1, apolipoprotein B · `records/2025-08-04_Labs_ApoB-ApoA1_Diagnostyka.md`
+- 2025-08-04 · Labs · Sodium, potassium and lipoprotein(a) · `records/2025-08-04_Labs_Chem-Lpa_Diagnostyka.md`
+- 2025-08-04 · Labs · SARS-CoV-2 nucleocapsid IgG antibodies · `records/2025-08-04_Labs_CovidAb_Diagnostyka.md`
+- 2025-08-04 · Labs · CBC, creatinine, glucose, lipids, liver tests, TSH, cortisol and insulin · `records/2025-08-04_Labs_General-Insulin-Thyroid-Cortisol_Diagnostyka.md`
+- 2025-08-04 · Labs · Iron studies: iron, TIBC, UIBC, transferrin saturation, ferritin · `records/2025-08-04_Labs_Iron_Diagnostyka.md`
+- 2025-08-08 · Labs · CBC, iron, ALT, LDH, thyroid, estradiol, testosterone and vitamin B12 · `records/2025-08-08_Labs_CBC-Iron-Thyroid-SexHormones-B12_Diagnostyka.md`
+- 2025-08-08 · Labs · Complete blood count, fibrinogen, D-dimer, magnesium, glucose, ALT and insulin · `records/2025-08-08_Labs_CBC-Liver-Insulin-Coag_Diagnostyka.md`
+- 2025-08-08 · Labs · High-sensitivity C-reactive protein · `records/2025-08-08_Labs_CRP_Diagnostyka.md`
+- 2025-08-08 · Labs · SARS-CoV-2 anti-spike (trimeric S) IgG, quantitative · `records/2025-08-08_Labs_CovidAb_Diagnostyka.md`
+- 2025-08-08 · Labs · DHEA sulfate and morning cortisol · `records/2025-08-08_Labs_DHEAS-Cortisol_Diagnostyka.md`
+- 2025-08-08 · Labs · Serum IGF-1 · `records/2025-08-08_Labs_IGF1_Diagnostyka.md`
+- 2025-08-08 · Labs · Serum IL-6 · `records/2025-08-08_Labs_IL6_Diagnostyka.md`
+- 2025-08-08 · Labs · Plasma zinc and selenium · `records/2025-08-08_Labs_Zinc-Selenium_Diagnostyka.md`
+- 2025-08-16 · Labs · Complete blood count, glucose, sodium, potassium and insulin · `records/2025-08-16_Labs_CBC-Chem-Insulin_Diagnostyka.md`
+- 2025-08-16 · Labs · High-sensitivity C-reactive protein · `records/2025-08-16_Labs_CRP_Diagnostyka.md`
+- 2025-08-16 · Labs · Magnesium, lipid panel, ionized calcium, transferrin saturation, anti-HBs · `records/2025-08-16_Labs_Chem-Lipids-Iron-HepB_Diagnostyka.md`
+- 2025-08-16 · Labs · Fibrinogen, phosphorus, creatinine/eGFR, liver tests, LDH, CK and ferritin · `records/2025-08-16_Labs_Chem-Liver-Iron-Coag-CK_Diagnostyka.md`
+- 2025-08-16 · Labs · Serum IL-6 · `records/2025-08-16_Labs_IL6_Diagnostyka.md`
+- 2025-08-16 · Labs · Lyme disease serology (Borrelia burgdorferi IgG and IgM) · `records/2025-08-16_Labs_Lyme_Diagnostyka.md`
+- 2025-08-20 · Labs · High-sensitivity C-reactive protein · `records/2025-08-20_Labs_CRP_Diagnostyka.md`
+- 2025-08-20 · Labs · General labs: blood count, ESR, cholesterol, creatinine, glucose, ALT, CRP, TSH · `records/2025-08-20_Labs_General-ESR-Thyroid-CRP_Diagnostyka.md`
+- 2025-08-20 · Labs · HbA1c, liver tests and creatine kinase · `records/2025-08-20_Labs_Liver-HbA1c-CK_Diagnostyka.md`
+- 2025-08-25 · Labs · Complete blood count, creatinine, eGFR and ALT · `records/2025-08-25_Labs_CBC-Chem-Liver_Diagnostyka.md`
+- 2025-08-25 · Labs · Serum interleukin-6 · `records/2025-08-25_Labs_IL6_Diagnostyka.md`
+- 2025-08-25 · Labs · Glucose, lipid profile, estradiol, testosterone and insulin · `records/2025-08-25_Labs_Lipids-Insulin-SexHormones_Diagnostyka.md`
+- 2025-08-25 · Labs · Iron, GGT, ferritin, thyroid tests (TSH, FT3, FT4) and 25-OH vitamin D · `records/2025-08-25_Labs_Liver-Iron-Thyroid-VitD_Diagnostyka.md`
+- 2025-08-29 · Labs · CBC, glucose, ALT, GGT and insulin · `records/2025-08-29_Labs_CBC-Liver-Insulin_Synlab.md`
+- 2025-08-29 · Labs · SARS-CoV-2 IgG antibodies (spike and nucleocapsid) · `records/2025-08-29_Labs_CovidAb_Synlab.md`
+- 2025-09-04 · Labs · CBC, ESR, iron, basic biochemistry, liver enzymes and lipids · `records/2025-09-04_Labs_General-ESR-Iron_Eurofins.md`
+- 2025-09-04 · Labs · CBC, liver and kidney tests, electrolytes, iron studies, coagulation, hs-CRP, IL-8 and IL-1β · `records/2025-09-04_Labs_General-Iron-Coag-CRP-Cytokines_AMB.md`
+- 2025-09-04 · Labs · Basal glucose and insulin · `records/2025-09-04_Labs_Insulin_Eurofins.md`
+- 2025-09-10 · Labs · Serum cytokine panel, varicella-zoster IgG and SARS-CoV-2 antibodies · `records/2025-09-10_Labs_Cytokines-CovidAb-ViralSero_Teletest.md`
+- 2025-09-15 · Labs · CBC, glucose, ALT, LDH, hs-CRP, insulin and HbA1c · `records/2025-09-15_Labs_CBC-Liver-Insulin-HbA1c-CRP_Eurofins.md`
+- 2025-09-15 · Labs · SARS-CoV-2 S-RBD IgG and IgM antibodies · `records/2025-09-15_Labs_CovidAb_Eurofins.md`
+- 2025-10-16 · Labs · SARS-CoV-2 antibodies (spike RBD IgG and IgM) · `records/2025-10-16_Labs_CovidAb_Eurofins.md`
+- 2025-11-07 · Labs · General blood panel with ESR, CK, TSH, hs-CRP and urine studies · `records/2025-11-07_Labs_General-ESR-Thyroid-CRP-Urine_Sanitas.md`
+- 2025-11-13 · Labs · CBC, glucose, insulin, HOMA-IR, HbA1c, estradiol and testosterone · `records/2025-11-13_Labs_CBC-Insulin-HbA1c-SexHormones_Eurofins.md`
+- 2026-01-21 · Labs · Immune status panel: lymphocyte subsets, cytokines, immune checkpoints, NK subsets, serology and COVID antibodies · `records/2026-01-21_Labs_ImmunePanel-Checkpoints-NK-CovidAb_Teletest.md`
+- 2026-01-23 · Labs · SARS-CoV-2 spike RBD IgG and IgM antibodies · `records/2026-01-23_Labs_CovidAb_Eurofins.md`
+- 2026-01-23 · Labs · CBC, ferritin, coagulation, biochemistry, lipids, hs-CRP, insulin, HbA1c, thyroid and testosterone · `records/2026-01-23_Labs_General-Iron-Insulin-Thyroid-CRP_Eurofins.md`
+- 2026-02-04 · Labs · Complete blood count, creatinine, PSA and vitamin D · `records/2026-02-04_Labs_CBC-Chem-VitD-PSA_Eurofins.md`
+- 2026-02-04 · Labs · Lipid panel, apolipoprotein B, glucose and insulin · `records/2026-02-04_Labs_Lipids-ApoB-Insulin_Eurofins.md`
+- 2026-02-17 · Labs · Lyme disease and tick-borne infection serology · `records/2026-02-17_Labs_Lyme-TickBorne_Teletest.md`
+- 2026-02-20 · Labs · General panel: CBC, coagulation, biochemistry, iron, protein electrophoresis, thyroid, tumour markers, vitamins, urine and stool · `records/2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas.md`
+- 2026-02-24 · Labs · CBC, biochemistry, lipids, apolipoprotein B, iron studies, coagulation, hs-CRP, insulin, HbA1c, IL-6 and IL-1β · `records/2026-02-24_Labs_General-ApoB-Insulin-IL6-IL1b_AMB.md`
+- 2026-02-26 · Imaging-US · Kidney, bladder and prostate ultrasound · `records/2026-02-26_Imaging-US_Kidney-Bladder-Prostate_Sanitas.md`
+- 2026-02-26 · Labs · Complete blood count and lipoprotein(a) · `records/2026-02-26_Labs_CBC-Lpa_Eurofins.md`
+- 2026-02-26 · Labs · SARS-CoV-2 antibodies (anti-S-RBD IgG and IgM) · `records/2026-02-26_Labs_CovidAb_Eurofins.md`
+- 2026-03-31 · Labs · CBC, coagulation, biochemistry, protein electrophoresis, hs-CRP, insulin, HbA1c, SARS-CoV-2 antibodies, anticardiolipin and faecal calprotectin · `records/2026-03-31_Labs_General-Insulin-CRP-CovidAb-Calprotectin_Eurofins.md`
+- 2026-04-09 · Labs · Lymphocyte and myeloid populations and SARS-CoV-2 nucleocapsid antibodies · `records/2026-04-09_Labs_LymphSubsets-CovidAb_Teletest.md`
+- 2026-04-14 · Labs · CBC, coagulation, liver and renal tests, LDH, hs-CRP and SARS-CoV-2 spike RBD IgG · `records/2026-04-14_Labs_General-Coag-CRP-LDH-CovidAb_Eurofins.md`
+- 2026-04-20 · Labs · Immune panel: lymphocyte immunophenotyping, cytokines, serology, proteins and SARS-CoV-2 antibodies · `records/2026-04-20_Labs_ImmunePanel-CovidAb_Teletest.md`
+- 2026-04-24 · Labs · CBC, biochemistry, lipids, liver enzymes, iron, thyroid, cortisol, vitamins and urine tests · `records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md`
+- 2026-04-28 · Labs · SARS-CoV-2 spike RBD IgG and IgM antibodies · `records/2026-04-28_Labs_CovidAb_Eurofins.md`
+- 2026-04-28 · Labs · CBC, coagulation, creatinine, bilirubin, liver enzymes, LDH and hs-CRP · `records/2026-04-28_Labs_General-Coag-CRP-LDH_Eurofins.md`
+- 2026-05-08 · Labs · SARS-CoV-2 spike RBD IgG antibodies · `records/2026-05-08_Labs_CovidAb_Eurofins.md`
+- 2026-05-08 · Labs · Blood count, coagulation, liver enzymes, LDH, hs-CRP and thyroid profile · `records/2026-05-08_Labs_General-Thyroid-Coag-CRP-LDH_Eurofins.md`
+- 2026-05-11 · Labs · Immune panel: lymphocyte immunophenotyping, cytokines, serology, proteins, CBC, SARS-CoV-2 antibodies and T-cell response · `records/2026-05-11_Labs_ImmunePanel-CovidAb-CovidTCell_Teletest.md`
+- 2026-05-19 · Labs · SARS-CoV-2 spike RBD IgG antibodies · `records/2026-05-19_Labs_CovidAb_Eurofins.md`
+- 2026-05-19 · Labs · CBC, coagulation, liver and kidney tests, LDH and hs-CRP · `records/2026-05-19_Labs_General-Coag-CRP_Eurofins.md`
+- 2026-05-20 · Labs · SARS-CoV-2 IgM, spike S1 IgG and nucleocapsid IgG · `records/2026-05-20_Labs_CovidAb_Teletest.md`
+- 2026-05-20 · Labs · SARS-CoV-2 IgM antibodies · `records/2026-05-20_Labs_CovidIgM_Teletest.md`
+- 2026-05-27 · Labs · Blood count, ferritin, urinalysis, urine culture and faecal calprotectin · `records/2026-05-27_Labs_CBC-Iron-Urine-Calprotectin_Eurofins.md`
+- 2026-05-27 · Labs · Creatinine, liver panel, LDH, hs-CRP and SARS-CoV-2 IgM/IgG · `records/2026-05-27_Labs_Chem-Liver-CRP-LDH-CovidAb_Teletest.md`
+- 2026-05-27 · Labs · SARS-CoV-2 antibodies (anti-S-RBD IgG) · `records/2026-05-27_Labs_CovidAb_Eurofins.md`
+- 2026-06-02 · Labs · Creatinine, liver tests, SARS-CoV-2 antibodies (IgM, IgG S1, IgG N) and hs-CRP (preliminary) · `records/2026-06-02_Labs_Chem-Liver-CovidAb_Teletest_Prelim.md`
+- 2026-06-04 · Labs · Immune checkpoints (NK, CD8, Treg), lymphocyte subsets and blood count · `records/2026-06-04_Labs_CBC-LymphSubsets-Checkpoints-NK_Teletest.md`
+- 2026-06-05 · Labs · CBC, hs-CRP and SARS-CoV-2 spike RBD IgG · `records/2026-06-05_Labs_CBC-CRP-CovidAb_Eurofins.md`
+- 2026-06-08 · Labs · hs-CRP, LDH and SARS-CoV-2 antibodies (IgM, IgG S1) · `records/2026-06-08_Labs_CRP-LDH-CovidAb_Teletest.md`
+- 2026-06-15 · Labs · Immune panel (lymphocyte subsets, cytokines, serology, proteins), CBC, biochemistry and SARS-CoV-2 antibodies (preliminary) · `records/2026-06-15_Labs_General-ImmunePanel-CovidAb_Teletest_Prelim.md`
+- 2026-06-17 · Labs · CBC, glucose, HbA1c, lipids, ApoB, protein electrophoresis, electrolytes, ferritin, thyroid, sex hormones, insulin and urinalysis (preliminary) · `records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md`
+- 2026-06-19 · Labs · Complete blood count, LDH, SARS-CoV-2 spike IgG and hs-CRP · `records/2026-06-19_Labs_CBC-CRP-LDH-CovidAb_Ramus.md`
+- 2026-06-23 · Labs · Blood count, ESR, lipoprotein(a), thyroid antibodies, hs-CRP and IL-6 · `records/2026-06-23_Labs_CBC-Lpa-CRP-IL6-TPOAb_Ramus.md`
+- 2026-06-29 · Labs · CBC, biochemistry, iron, hs-CRP, IL-6, antiphospholipid tests and SARS-CoV-2 spike IgG · `records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md`
+- 2026-07-10 · Labs · CBC, hs-CRP, immunoglobulins, IL-6 and SARS-CoV-2 spike IgG · `records/2026-07-10_Labs_CBC-CRP-IL6-CovidAb-Immunoglobulins_Ramus.md`
+- 2026-07-22 · Labs · Blood count, liver and kidney tests, glucose, lipids, CRP, TSH, cortisol and insulin · `records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md`
+- 2026-07-22 · Labs · Pro- and anti-inflammatory cytokine profile · `records/2026-07-22_Labs_IL6-Cytokines_Diagnostyka.md`
+- 2026-08-03 · Labs · Extended immune panel: lymphocyte subsets, immune checkpoints, cytokines, viral serology, proteins, CBC and SARS-CoV-2 antibodies · `records/2026-08-03_Labs_ImmunePanel-Checkpoints-CovidAb_Teletest.md`
+- 2026-08-03 · Labs · Q fever serology (Coxiella burnetii phase I and II IgG) · `records/2026-08-03_Labs_QFever_Teletest.md`
+- 2026-08-10 · Labs · CBC, ferritin, coagulation, bilirubin, liver enzymes and hs-CRP · `records/2026-08-10_Labs_CBC-Liver-Iron-Coag-CRP_Eurofins.md`
+- 2026-08-10 · Labs · SARS-CoV-2 anti-S-RBD IgG · `records/2026-08-10_Labs_CovidAb_Eurofins.md`
+- 2026-08-13 · Labs · Complete blood count, high-sensitivity CRP and IL-6 · `records/2026-08-13_Labs_CBC-CRP-IL6_Eurofins.md`
+- 2026-09-02 · Labs · Blood count, hs-CRP and SARS-CoV-2 IgM/IgG (S1, N) · `records/2026-09-02_Labs_CBC-CRP-CovidAb_Teletest.md`
+- 2026-09-08 · Labs · SARS-CoV-2 anti-spike RBD IgG antibodies · `records/2026-09-08_Labs_CovidAb_Eurofins.md`
+- 2026-09-08 · Labs · CBC, coagulation, liver tests, lipids, hs-CRP, insulin, HOMA-IR, HbA1c and thyroid profile · `records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md`
+- 2026-09-14 · Labs · Immune panel: lymphocyte subsets, cytokines, NK status and COVID-19 antibody and T-cell response (preliminary) · `records/2026-09-14_Labs_ImmunePanel-NK-CovidAb-CovidTCell_Teletest_Prelim.md`
+- 2026-09-28 · Labs · SARS-CoV-2 S-RBD IgG antibodies · `records/2026-09-28_Labs_CovidAb_Eurofins.md`
+- 2026-09-28 · Labs · Blood count, ferritin, coagulation, biochemistry, electrolytes and HbA1c · `records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md`
+- 2026-10-06 · Labs · Blood count, iron studies, LDH, vitamin B12, folate, hs-CRP, vitamin D · `records/2026-10-06_Labs_CBC-Iron-VitD-B12-CRP_Eurofins.md`
+- 2026-10-13 · Labs · Ferritin, creatinine/eGFR, liver tests and 25-OH vitamin D · `records/2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest.md`
+- 2026-10-13 · Labs · Lymphocyte and monocyte subsets, COVID-19 antibodies and T-cell response, CBC · `records/2026-10-13_Labs_LymphSubsets-CovidAb-CovidTCell_Teletest_Prelim.md`
+- 2026-10-16 · Labs · Blood count, hs-CRP, thyroid profile and testosterone · `records/2026-10-16_Labs_CBC-Thyroid-Testosterone-CRP_Eurofins.md`
+- 2026-10-16 · Labs · SARS-CoV-2 spike RBD IgG antibodies · `records/2026-10-16_Labs_CovidAb_Eurofins.md`
+- 2026-10-21 · Labs · Complete blood count and high-sensitivity CRP · `records/2026-10-21_Labs_CBC-CRP_Montoro.md`
+- 2026-10-23 · Labs · CBC, LDH and hs-CRP · `records/2026-10-23_Labs_CBC-CRP-LDH_Eurofins.md`
+- 2026-10-23 · Labs · Thyroid profile (free T3, free T4, TSH) · `records/2026-10-23_Labs_Thyroid_Eurofins.md`
+- 2026-10-27 · Cardio-Holter · 24-hour Holter ECG · `records/2026-10-27_Cardio-Holter_24h_IMED.md`
+- 2026-10-28 · Clinical-Cardiology · Transthoracic echocardiogram with colour Doppler · `records/2026-10-28_Clinical-Cardiology_Echo_IMED.md`
+- 2026-11-02 · Labs · CBC, ferritin, coagulation, liver tests, hs-CRP, thyroid profile and SARS-CoV-2 IgG · `records/2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins.md`
+- 2026-11-10 · Labs · Complete blood count, ferritin, CRP and vitamin D · `records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md`
+- 2026-11-10 · Labs · SARS-CoV-2 spike RBD IgG antibodies · `records/2026-11-10_Labs_CovidAb_Eurofins.md`
+- 2026-11-18 · Labs · CBC, ferritin, HHV-6 and HHV-7 serology, COVID-19 antibodies and CRP · `records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md`
+- 2026-11-19 · Labs · Blood count, coagulation, liver tests, CRP and thyroid profile · `records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md`

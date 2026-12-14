@@ -1,0 +1,18 @@
+{
+  "sample": "2026-06-13_Plasmidsaurus_PBMC",
+  "series": "plasmidsaurus",
+  "collection_date": "2026-06-13",
+  "specimen": "PBMC",
+  "library_layout": "single",
+  "raw_reads": 16582754,
+  "reads_after_filtering": 16423140,
+  "read1_mean_length": 91,
+  "q30_rate": 0.9687,
+  "gc_content": 0.4345,
+  "duplication_rate": 0.7268,
+  "star_input_reads": 16423140,
+  "star_uniquely_mapped_pct": 88.56,
+  "star_multimapped_pct": 10.22,
+  "salmon_mapping_pct": 76.65,
+  "salmon_library_type": "SF"
+}

@@ -1,0 +1,10 @@
+metric	value
+proper_fragments	6200952
+duplicate_fragments	5834537
+singleton_or_malformed	85913
+orientation_invalid	0
+duplicate_fraction	0.9409098796442869
+background_radius	100
+exclude_radius	5
+accession	NR_046235.3
+coordinate_system	1-based-inclusive-transcript

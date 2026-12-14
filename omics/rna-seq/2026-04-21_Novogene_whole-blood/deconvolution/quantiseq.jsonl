@@ -1,0 +1,11 @@
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"B cell","value":0.0326874443692195,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M1","value":0,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Macrophage M2","value":0.0470575760279554,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Monocyte","value":0,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Neutrophil","value":0.862203424269361,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"NK cell","value":0.0363109094491426,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD4+ (non-regulatory)","value":0,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD8+","value":0.014284818523577,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"T cell regulatory (Tregs)","value":0.00745582736074475,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"Myeloid dendritic cell","value":0,"unit":"fraction"}
+{"sample":"2026-04-21_Novogene_whole-blood","collection_date":"2026-04-21","method":"quanTIseq","method_version":"immunedeconv 2.1.0","cell_type":"uncharacterized cell","value":0,"unit":"fraction"}

@@ -1,0 +1,44 @@
+name: Request data or commercial use
+description: Ask for original documents, raw sequencing data (FASTQ, alignments), or permission for commercial use.
+title: "[Request] "
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The published data is free for non-commercial use under CC BY-NC 4.0. Use this form to ask for **raw or original data** (held privately) or for **commercial use** (by or for a company, product or paid service).
+        Prefer not to post publicly? Get in touch through [duanestorey.com](https://duanestorey.com) instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you requesting?
+      multiple: true
+      options:
+        - Raw RNA-seq data (FASTQ / alignments / full pipeline outputs)
+        - Original source documents (redacted PDFs)
+        - Whole-genome or other sequencing data
+        - Commercial use of the published data
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: Who you are
+      description: Name, role and organisation (university, hospital, company…).
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: What you plan to do with the data, and how results will be shared (publication, preprint, internal).
+    validations:
+      required: true
+  - type: textarea
+    id: handling
+    attributes:
+      label: Data handling
+      description: Where the data will be stored, who will have access, and confirmation that you won't attempt to re-identify anyone or redistribute raw data.
+    validations:
+      required: true

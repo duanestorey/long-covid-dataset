@@ -1,0 +1,17 @@
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Monocyte conventional","value":12.1,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"NK cell","value":1.37,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD8+ memory","value":1.16,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD4+ naive","value":3.74,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD8+ naive","value":3.59,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"B cell naive","value":2,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell CD4+ memory","value":2.56,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell MAIT","value":2.83,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell gamma delta VD2","value":0.0467,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Neutrophil","value":0.367,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"T cell gamma delta non-VD2","value":0.0139,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Basophil","value":0.385,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Monocyte non-conventional","value":0.288,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"B cell memory","value":1.66,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Myeloid dendritic cell","value":0.627,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"Plasmacytoid dendritic cell","value":0.106,"unit":"abundance_pct"}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","method":"ABIS","method_version":"immunedeconv 2.1.0","cell_type":"B cell plasma immature","value":0.055,"unit":"abundance_pct"}

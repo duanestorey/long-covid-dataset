@@ -1,0 +1,18 @@
+{
+  "sample": "2026-04-21_Novogene_whole-blood",
+  "series": "novogene",
+  "collection_date": "2026-04-21",
+  "specimen": "whole blood",
+  "library_layout": "paired",
+  "raw_reads": 101347076,
+  "reads_after_filtering": 100824828,
+  "read1_mean_length": 150,
+  "q30_rate": 0.9548,
+  "gc_content": 0.4587,
+  "duplication_rate": 0.2061,
+  "star_input_reads": 50412414,
+  "star_uniquely_mapped_pct": 90.07,
+  "star_multimapped_pct": 7.33,
+  "salmon_mapping_pct": 27.97,
+  "salmon_library_type": "ISR"
+}

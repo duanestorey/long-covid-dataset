@@ -1,0 +1,7 @@
+junction	five_prime_region	three_prime_region	junction_pos	window_bp	spanning_reads	window_reads	spanning_fraction
+5ets_18s	5ETS	18S	3654	100	703	5103	0.137762
+18s_its1	18S	ITS1	5523	100	1062	3715	0.285868
+its1_5_8s	ITS1	5_8S	6600	100	68	471	0.144374
+5_8s_its2	5_8S	ITS2	6757	100	276	1476	0.186992
+its2_28s	ITS2	28S	7924	100	173	4380	0.039498
+28s_3ets	28S	3ETS	12994	100	5964	29090	0.205019

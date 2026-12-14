@@ -1,0 +1,3 @@
+mt_oxphos_tpm: 628.51
+nuclear_oxphos_tpm: 89.05
+mitonuclear_ratio: 7.0582

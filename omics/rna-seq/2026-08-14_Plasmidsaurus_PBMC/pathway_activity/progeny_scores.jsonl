@@ -1,0 +1,14 @@
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"JAK-STAT","score":9.06330048122637,"p_value":1.37966610539151e-19}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"PI3K","score":-6.77347373675117,"p_value":1.29225157170621e-11}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"Trail","score":-5.28744321828458,"p_value":1.25342755195239e-07}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"TNFa","score":2.63136177134286,"p_value":0.00851087916739891}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"p53","score":-2.34703533956591,"p_value":0.0189331732615089}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"VEGF","score":2.32945036257727,"p_value":0.0198451380333139}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"Estrogen","score":-2.17255926782214,"p_value":0.0298252250630712}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"MAPK","score":-1.52464660770924,"p_value":0.127363101140057}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"Hypoxia","score":0.948510121590753,"p_value":0.342881300273979}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"TGFb","score":-0.880756190897629,"p_value":0.378460395542732}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"Androgen","score":0.777035672148592,"p_value":0.437146928493318}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"WNT","score":0.257664062936905,"p_value":0.796668838324984}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"NFkB","score":-0.205397643019808,"p_value":0.837263555151764}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","source":"EGFR","score":0.0289895734001938,"p_value":0.976873196005436}

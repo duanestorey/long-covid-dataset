@@ -1,0 +1,7 @@
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"5ETS","count":392,"length":3654,"rpkm":20333.528,"reads_per_million_pc":74.0437}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"18S","count":1419,"length":1869,"rpkm":143902.4895,"reads_per_million_pc":268.0308}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"ITS1","count":336,"length":1077,"rpkm":59131.4852,"reads_per_million_pc":63.4661}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"5_8S","count":28,"length":157,"rpkm":33802.8713,"reads_per_million_pc":5.2888}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"ITS2","count":119,"length":1167,"rpkm":19327.3058,"reads_per_million_pc":22.4776}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"28S","count":2966,"length":5070,"rpkm":110881.3233,"reads_per_million_pc":560.2391}
+{"sample":"2026-08-14_Plasmidsaurus_PBMC","collection_date":"2026-08-14","region":"3ETS","count":16,"length":363,"rpkm":8354.2712,"reads_per_million_pc":3.0222}

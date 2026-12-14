@@ -1,0 +1,14 @@
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"JAK-STAT","score":8.65034936385496,"p_value":5.51628630895349e-18}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"PI3K","score":-6.86770974651173,"p_value":6.7158730927318e-12}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"Trail","score":-5.28055460493061,"p_value":1.30141521377283e-07}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"TNFa","score":2.65585135111608,"p_value":0.00791712985401043}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"p53","score":-2.4919045912624,"p_value":0.0127140626992623}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"VEGF","score":2.34437352995655,"p_value":0.0190688174888577}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"Estrogen","score":-2.21531184329888,"p_value":0.0267499057744964}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"MAPK","score":-1.73028578605308,"p_value":0.0835946768368818}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"Hypoxia","score":1.31192306760463,"p_value":0.189561173905848}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"Androgen","score":1.07390135153734,"p_value":0.282879873204163}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"NFkB","score":-0.813338756003426,"p_value":0.416033559216819}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"WNT","score":0.562779798805418,"p_value":0.573591155470548}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"TGFb","score":-0.274705710231753,"p_value":0.783545185441641}
+{"sample":"2026-06-06_Plasmidsaurus_PBMC","collection_date":"2026-06-06","source":"EGFR","score":0.129254904857561,"p_value":0.897157254448123}

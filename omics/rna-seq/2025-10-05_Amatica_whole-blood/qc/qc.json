@@ -1,0 +1,18 @@
+{
+  "sample": "2025-10-05_Amatica_whole-blood",
+  "series": "amatica",
+  "collection_date": "2025-10-05",
+  "specimen": "whole blood",
+  "library_layout": "paired",
+  "raw_reads": 123877622,
+  "reads_after_filtering": 121646310,
+  "read1_mean_length": 151,
+  "q30_rate": 0.9322,
+  "gc_content": 0.4847,
+  "duplication_rate": 0.1305,
+  "star_input_reads": 60823155,
+  "star_uniquely_mapped_pct": 91.39,
+  "star_multimapped_pct": 7.23,
+  "salmon_mapping_pct": 37.67,
+  "salmon_library_type": "ISF"
+}

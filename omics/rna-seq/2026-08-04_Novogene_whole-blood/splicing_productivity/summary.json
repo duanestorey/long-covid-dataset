@@ -1,0 +1,13 @@
+{
+  "n_genes_analyzed": 13231,
+  "median_productive_fraction": 1.0,
+  "median_nmd_fraction": 0.0,
+  "median_retained_intron_fraction": 0.08659357018901252,
+  "median_any_failure_fraction": 0.14372577809139322,
+  "n_high_nmd_genes": 867,
+  "n_high_retained_intron_genes": 2916,
+  "immune_median_nmd_fraction": 0.0033299047823890904,
+  "housekeeping_median_nmd_fraction": 0.03077607109959156,
+  "immune_n_genes_used": 11,
+  "housekeeping_n_genes_used": 10
+}

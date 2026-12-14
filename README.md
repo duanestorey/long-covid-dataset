@@ -1,0 +1,123 @@
+# Long COVID patient data release
+
+One patient's medical records (labs, imaging and clinical reports, 2020–2026) as structured English text, plus **blood RNA-seq from 14 timepoints** (2025–2026), released for long COVID research.
+
+> **Version 1.0.0**, the first public release. A living dataset: corrections and new data are added in tagged releases (see [Versioning](#versioning-and-stability)). Licensed [CC BY-NC 4.0](LICENSE); commercial use by request.
+
+**Start with [`PATIENT.md`](PATIENT.md)** for the overview, symptom timeline, key findings and HLA typing. AI tools should start with [`llms.txt`](llms.txt).
+
+## What's in it
+
+Six years of one patient's long COVID illness, documented in unusual depth and linked across clinical labs and gene expression.
+
+**Clinical records**
+- **About 4,900 lab results** across **513 distinct lab tests**, from **202 medical documents** (December 2020 to November 2026); 5,105 results in all when Holter, EMG, sleep-study, echo and vital-sign measurements are included
+- **137 tests measured on 10 or more separate days**, so you can follow them over years: white-cell count alone was measured on 88 different days
+- **4 countries** (Spain, Canada, Poland, Bulgaria), **24 laboratories, hospitals and clinics**, **5 original languages**, all translated to English and mapped to canonical test IDs with standard units
+- **9 imaging studies** (MRI, CT, ultrasound, X-ray), **17 clinical reports** (emergency, neurology, inpatient, immunology, cardiology and echocardiography) and **4 physiological studies** (two 24-hour Holters, overnight sleep study, EMG)
+- **288 per-test trend files**, each value linked to its source document
+
+**Blood RNA-seq**
+- **14 samples over 13 months** (October 2025 to October 2026) from 3 providers: whole blood (ribo-depleted total RNA) and PBMC (poly-A)
+- **About 921 million sequencing reads**: 403 million read pairs (whole blood) plus 115 million single-end reads (PBMC), roughly 130 billion bases
+- **61,000 genes and 252,000 transcripts quantified per sample** (3.5 million transcript measurements)
+- **About 5,900 gene sets and 757 transcription factors scored per sample**, plus immune cell-type estimates, TCR/BCR clonotypes, transposable elements including HERVs (688 subfamilies), about 29,600 circular RNAs, pre-rRNA processing and mitochondrial expression
+- **13 of the 14 samples have a blood draw within 3 days**, linking 1,001 lab results to the gene-expression data
+
+**Ready to analyse**: about 9 million rows of RNA tables, a DuckDB database of ready-made views over everything, an MCP server configuration for AI assistants, and 11 worked SQL examples. No download step: clone and query.
+
+## Quick start
+
+```sh
+git clone https://github.com/duanestorey/long-covid-dataset && cd long-covid-dataset
+duckdb -readonly data/longcovid.duckdb -c "SELECT * FROM il6"        # query the data (brew install duckdb)
+duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql   # labs + RNA together
+```
+
+**With an AI assistant:** open the repo in Claude Code (or Codex, Cursor…), approve the DuckDB server it offers (`.mcp.json`). [`AGENTS.md`](AGENTS.md) tells the assistant how to read the data correctly (Claude Code loads it automatically; with other tools, point them to it first). Then ask questions in plain language. Other tools (Claude Desktop, Cursor, Python, R): see [`docs/using-with-ai.md`](docs/using-with-ai.md).
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| [`PATIENT.md`](PATIENT.md) | Patient overview, symptom timeline, key findings, HLA typing |
+| [`records/`](records/) | One English markdown file per source document (202), named `YYYY-MM-DD_Type_Contents_Source[_Flag].md`. YAML front matter, full results tables, translated clinical text, data-quality notes |
+| [`labs/results.csv`](labs/results.csv) | Every lab result in one table (~6,000 rows) |
+| [`data/results.jsonl`](data/results.jsonl) | The same rows as JSON Lines, typed (best for DuckDB / pandas) |
+| [`data/records.jsonl`](data/records.jsonl) | One JSON object per document, results nested (for AI/RAG pipelines) |
+| [`labs/trends/`](labs/trends/) | One file per test over time (288), plus `_<category>.md` overview tables |
+| [`data/longcovid.duckdb`](data/longcovid.duckdb) | Small DuckDB database of ready-made views (defined in [`data/views.sql`](data/views.sql)) over labs (`results`, `analytes`, `series`, …) and RNA-seq (`rna_genes`, `rna_clonotypes`, `rna_lab_pairs`, …) |
+| [`data/DICTIONARY.md`](data/DICTIONARY.md) | Definitions of every column and field |
+| [`labs/test-map.md`](labs/test-map.md) | How each lab's test names map to a canonical `analyte_id`, standard unit and conversion factor |
+| [`llms.txt`](llms.txt) / [`llms-full.txt`](llms-full.txt) | AI-oriented index / everything in one file |
+| [`omics/rna-seq/`](omics/rna-seq/) | Blood RNA-seq, 14 samples: expression, immune cell estimates, TCR/BCR clonotypes, pathway scores, QC (TSV + JSON Lines). See its README |
+| [`examples/`](examples/) | Runnable DuckDB queries combining labs and RNA-seq (cytokines in serum vs mRNA, TCR repertoire over time, cell types vs blood counts…) |
+| [`DATASETS.md`](DATASETS.md) | Index of omics datasets in this repo, with checksums; raw data on request |
+
+## Using the data
+
+Each result keeps the **original value, unit and reference range** exactly as printed, plus:
+- `analyte_id`: a canonical test identifier across labs and languages
+- `value_std` / `std_unit`: the value converted to one standard unit (not for assay-specific tests)
+- `flag`: the lab's own flag, with `flag_source` (printed vs inferred)
+- `derived_flag`: our comparison against the applicable range
+- `reprint`: true for earlier values a lab re-printed in a later report. Exclude these to avoid double-counting.
+- `assay_specific`: true where values from different labs or assays are **not** comparable (e.g. SARS-CoV-2 antibodies)
+
+Example queries with [DuckDB](https://duckdb.org):
+
+```sql
+-- IL-6 over time, all labs
+SELECT date, value, unit, reference_range, source
+FROM 'data/results.jsonl'
+WHERE analyte_id = 'il6' AND NOT reprint
+ORDER BY date;
+
+-- Tests most often outside their reference range
+SELECT analyte_id, count(*) FILTER (WHERE derived_flag IN ('H','L')) AS out_of_range, count(*) AS total
+FROM 'data/results.jsonl'
+WHERE NOT reprint AND derived_flag IS NOT NULL
+GROUP BY 1 HAVING total >= 5
+ORDER BY out_of_range DESC;
+
+-- Testosterone in one unit across labs (ng/mL and ng/dL sources)
+SELECT date, value, unit, value_std, std_unit, source
+FROM 'data/results.jsonl'
+WHERE analyte_id = 'testosterone' AND NOT reprint
+ORDER BY date;
+```
+
+## Versioning and stability
+
+This is a living dataset, refined with each release. **File layouts, field names, test mappings (`analyte_id`), translations and data-quality notes may change between versions** as errors are corrected, new data is added and formats improve. Re-running the same query on a later version can give different results.
+
+- **For reproducible work, pin a version.** Releases are tagged with semantic versions (`v1.0.0`, …). Cite and check out a tag (see [`CHANGELOG.md`](CHANGELOG.md) and [`CITATION.cff`](CITATION.cff)) rather than the latest `main`.
+- **Breaking changes** (renamed fields, removed files, changed IDs) are listed in [`CHANGELOG.md`](CHANGELOG.md) for each release.
+- **Corrections are expected.** If you find an error, please [open an issue](https://github.com/duanestorey/long-covid-dataset/issues/new/choose).
+
+## How the records were made
+
+The source documents (PDFs in Spanish, English, Polish, Bulgarian and Catalan) were redacted and then converted to English structured records. Original values, units, ranges and dates are preserved, and each record carries data-quality notes where the source is ambiguous or contains errors (e.g. wrong sex recorded, implausible units). Values were cross-checked against an independent extraction of the originals.
+
+**Removed:** all personal identifiers (ID, health-card and insurance numbers, date of birth, exact age, addresses, phone numbers, emails, sample/report numbers, online access codes) and the names of clinicians, staff and third parties, who appear as roles ("the neurologist"). The patient's own redactions of some narrative content are preserved as `[redacted]`.
+
+**Original documents and raw sequencing data** are held privately and may be made available to researchers on request: [open a data request](https://github.com/duanestorey/long-covid-dataset/issues/new/choose) or get in touch through [duanestorey.com](https://duanestorey.com).
+
+## Contact
+
+Questions, corrections, collaboration, data or commercial-use requests: [open an issue](https://github.com/duanestorey/long-covid-dataset/issues/new/choose) or get in touch through [duanestorey.com](https://duanestorey.com).
+
+## License and terms of use
+
+The data and documentation are licensed under **[CC BY-NC 4.0](LICENSE)**: free to use, share and adapt for **non-commercial** purposes (research, education, personal learning, analysis with AI tools), with attribution. Please cite this repository and the release version (see [`CITATION.cff`](CITATION.cff)).
+
+**Commercial use** (by or for a company, product or paid service) needs separate written permission. [Open an issue](https://github.com/duanestorey/long-covid-dataset/issues/new/choose) or get in touch through [duanestorey.com](https://duanestorey.com).
+
+**Requests** from the patient. These are not license conditions, but please respect them:
+- Link to this repository rather than re-hosting copies, so everyone uses the current, corrected version.
+- Don't attempt to identify or contact anyone mentioned or implied in the records.
+- Share what you learn: publications and findings are very welcome.
+
+**Data-use labels** ([GA4GH DUO](https://github.com/EBISPOT/DUO)): `HMB` (health/medical/biomedical research), `NCU` (non-commercial use), `PUB` (publication requested).
+
+**Not medical advice.** The records are provided as is, without warranty, for research.

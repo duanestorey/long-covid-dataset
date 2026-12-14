@@ -1,0 +1,18 @@
+method	method_version	cell_type	value	unit
+ABIS	immunedeconv 2.1.0	Monocyte conventional	9.29	abundance_pct
+ABIS	immunedeconv 2.1.0	NK cell	1.45	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell CD8+ memory	2.32	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell CD4+ naive	1.61	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell CD8+ naive	1.31	abundance_pct
+ABIS	immunedeconv 2.1.0	B cell naive	0.452	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell CD4+ memory	-1.14	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell MAIT	0.715	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell gamma delta VD2	0.0357	abundance_pct
+ABIS	immunedeconv 2.1.0	Neutrophil	3.4	abundance_pct
+ABIS	immunedeconv 2.1.0	T cell gamma delta non-VD2	0.0231	abundance_pct
+ABIS	immunedeconv 2.1.0	Basophil	1.7	abundance_pct
+ABIS	immunedeconv 2.1.0	Monocyte non-conventional	-0.531	abundance_pct
+ABIS	immunedeconv 2.1.0	B cell memory	0.728	abundance_pct
+ABIS	immunedeconv 2.1.0	Myeloid dendritic cell	0.409	abundance_pct
+ABIS	immunedeconv 2.1.0	Plasmacytoid dendritic cell	0.159	abundance_pct
+ABIS	immunedeconv 2.1.0	B cell plasma immature	0.0257	abundance_pct

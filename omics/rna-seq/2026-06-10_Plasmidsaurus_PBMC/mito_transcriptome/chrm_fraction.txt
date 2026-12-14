@@ -1,0 +1,3 @@
+chrm_reads: 1459281
+total_mapped_reads: 24356383
+chrm_read_fraction: 0.059914

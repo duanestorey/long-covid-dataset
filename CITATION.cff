@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and include the release version you used."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-14"
+title: "Long COVID patient data release: one patient's medical records (2020–2026)"
+authors:
+  - family-names: Storey
+    given-names: Duane
+repository-code: "https://github.com/duanestorey/long-covid-dataset"
+url: "https://github.com/duanestorey/long-covid-dataset"
+license: CC-BY-NC-4.0
+keywords:
+  - long COVID
+  - post-COVID condition
+  - patient data
+  - laboratory results
+  - neuropsychiatric
+  - HLA
+  - RNA-seq
+  - transcriptomics
+abstract: >-
+  Structured English records of one long COVID patient's laboratory results, imaging and
+  clinical reports from Spain, Canada, Poland and Bulgaria (2020–2026), with harmonised
+  analyte identifiers, standard units and per-test trends, plus processed blood RNA-seq from
+  14 timepoints (omics/rna-seq/, indexed in DATASETS.md).

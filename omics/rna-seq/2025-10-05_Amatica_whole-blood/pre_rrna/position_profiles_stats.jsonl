@@ -1,0 +1,9 @@
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"proper_fragments","value":1003831}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"duplicate_fragments","value":754795}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"singleton_or_malformed","value":16281}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"orientation_invalid","value":0}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"duplicate_fraction","value":0.7519144158727913}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"background_radius","value":100}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"exclude_radius","value":5}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"accession","value":"NR_046235.3"}
+{"sample":"2025-10-05_Amatica_whole-blood","collection_date":"2025-10-05","metric":"coordinate_system","value":"1-based-inclusive-transcript"}
