@@ -16,6 +16,7 @@
 - `data/records.jsonl`: all records as JSON, one per line
 - `llms-full.txt`: everything in one file, chronological
 - `omics/rna-seq/`: blood RNA-seq from 14 timepoints (expression, cell types, TCR/BCR clonotypes, pathways, QC); see its README
+- `wearables/`: heart rate, sleep stages and activity 2021–2026 (Garmin, then Apple Watch), HRV, respiratory rate, SpO2 and wrist temperature 2024–2026, and 209 single-lead ECG waveforms; daily, hourly and per-reading tables (`wearable_*` views); see its README
 - `examples/`: runnable DuckDB queries combining labs and RNA-seq
 - `DATASETS.md`: index of datasets; raw data on request
 
