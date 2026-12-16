@@ -55,12 +55,12 @@ duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql 
 | [`data/results.jsonl`](data/results.jsonl) | The same rows as JSON Lines, typed (best for DuckDB / pandas) |
 | [`data/records.jsonl`](data/records.jsonl) | One JSON object per document, results nested (for AI/RAG pipelines) |
 | [`labs/trends/`](labs/trends/) | One file per test over time (288), plus `_<category>.md` overview tables |
-| [`data/longcovid.duckdb`](data/longcovid.duckdb) | Small DuckDB database of ready-made views (defined in [`data/views.sql`](data/views.sql)) over labs (`results`, `analytes`, `series`, …) and RNA-seq (`rna_genes`, `rna_clonotypes`, `rna_lab_pairs`, …) |
+| [`data/longcovid.duckdb`](data/longcovid.duckdb) | Small DuckDB database of ready-made views (defined in [`data/views.sql`](data/views.sql)) over labs (`results`, `analytes`, `series`, …), RNA-seq (`rna_genes`, `rna_clonotypes`, `rna_lab_pairs`, …) and wearables (`wearable_daily`, `wearable_sleep`, `wearable_ecg`, …, defined separately in [`data/views_wearables.sql`](data/views_wearables.sql)) |
 | [`data/DICTIONARY.md`](data/DICTIONARY.md) | Definitions of every column and field |
 | [`labs/test-map.md`](labs/test-map.md) | How each lab's test names map to a canonical `analyte_id`, standard unit and conversion factor |
 | [`llms.txt`](llms.txt) / [`llms-full.txt`](llms-full.txt) | AI-oriented index / everything in one file |
 | [`omics/rna-seq/`](omics/rna-seq/) | Blood RNA-seq, 14 samples: expression, immune cell estimates, TCR/BCR clonotypes, pathway scores, QC (TSV + JSON Lines). See its README |
-| [`examples/`](examples/) | Runnable DuckDB queries combining labs and RNA-seq (cytokines in serum vs mRNA, TCR repertoire over time, cell types vs blood counts…) |
+| [`examples/`](examples/) | 15 runnable DuckDB queries combining labs, RNA-seq and wearables (cytokines in serum vs mRNA, TCR repertoire over time, cell types vs blood counts, heart rate and HRV around each CRP reading…) |
 | [`wearables/`](wearables/) | Heart rate, sleep and activity (2021–2026), HRV, breathing, SpO2 and wrist temperature (2024–2026) and 209 ECG waveforms from the patient's watches. See its README |
 | [`DATASETS.md`](DATASETS.md) | Index of omics datasets in this repo, with checksums; raw data on request |
 
