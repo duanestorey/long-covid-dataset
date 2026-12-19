@@ -2,7 +2,7 @@
 
 - **analyte_id:** `lymphocytes_abs` · **category:** Complete blood count · **LOINC:** 26474-7
 - **Standard unit:** 10^9/L
-- **Results:** 89 from 2020-12-23 to 2026-11-19
+- **Results:** 92 from 2020-12-23 to 2026-12-18
 - **Note:** Includes the leukocyte differential printed in flow-cytometry immune panels.
 
 | Date | Result | Unit | Value (10^9/L) | Reference range | Flag | Lab | Source |
@@ -96,5 +96,8 @@
 | 2026-11-10 | 1453 | /µL | 1.453 | 1000 - 4500 |  | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 2.25 | 10^3/µL | 2.25 | 1.00/4.20 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 1578 | /µL | 1.578 | 1000 - 4500 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 1.8 | 10^9/L | 1.8 | 1.0-4.0 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 1.3 | 10^9/L | 1.3 | 1.0-4.0 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 1.6 | 10^9/L | 1.6 | 1.0-4.0 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

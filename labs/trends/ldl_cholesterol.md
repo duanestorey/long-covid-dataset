@@ -2,7 +2,7 @@
 
 - **analyte_id:** `ldl_cholesterol` · **category:** Lipids
 - **Standard unit:** mmol/L
-- **Results:** 33 from 2023-12-21 to 2026-09-08
+- **Results:** 34 from 2023-12-21 to 2026-12-18
 - **Note:** Calculated (Friedewald, Sampson-NIH) and direct LDL-C mapped together; the method is in the test name/result.
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
@@ -40,5 +40,6 @@
 | 2026-06-29 | 2.13 | mmol/L | 2.13 | <3.60; recommended values <3.0 |  | Ramus | [2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus](../../records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md) |
 | 2026-07-22 | 2.90 | mmol/L | 2.9 | Recommended: <3.0 (healthy, low CV risk); <2.6 (moderate); <1.8 (high); <1.4 (very high); <1.0 (extreme) |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-08 | 94 | mg/dL | 2.431 | < 116 Para pacientes con riesgo CV bajo; < 100 Para pacientes con riesgo CV moderado; < 70 Para pacientes con riesgo CV elevado; < 55 Para pacientes con riesgo CV muy elevado |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
+| 2026-12-18 | 1.8 | mmol/L | 1.8 | 1.5-3.4 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

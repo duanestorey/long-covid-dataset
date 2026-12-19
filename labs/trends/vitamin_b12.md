@@ -2,7 +2,7 @@
 
 - **analyte_id:** `vitamin_b12` · **category:** Vitamins · **LOINC:** 14685-2
 - **Standard unit:** pmol/L
-- **Results:** 9 from 2024-02-21 to 2026-10-06
+- **Results:** 10 from 2024-02-21 to 2026-12-18
 
 | Date | Result | Unit | Value (pmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -15,5 +15,6 @@
 | 2026-02-20 | Not performed | pg/mL |  | (187 - 883) |  | Sanitas | [2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas](../../records/2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas.md) |
 | 2026-04-24 | Not performed | pg/mL |  | (187 - 883) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-10-06 | 581 | pg/mL | 428.7 | 187 - 883 |  | Eurofins | [2026-10-06_Labs_CBC-Iron-VitD-B12-CRP_Eurofins](../../records/2026-10-06_Labs_CBC-Iron-VitD-B12-CRP_Eurofins.md) |
+| 2026-12-18 | 387 | pmol/L | 387 | 133-675 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

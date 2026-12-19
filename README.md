@@ -2,7 +2,7 @@
 
 One patient's medical records (labs, imaging and clinical reports, 2020–2026) as structured English text, plus **blood RNA-seq from 14 timepoints** (2025–2026) and **wearable data** (heart rate and sleep from 2021, HRV and ECGs from 2024), released for long COVID research.
 
-> **Version 2.0.0** adds wearable data: heart rate, HRV, sleep, activity, breathing, blood oxygen, temperature and ECGs from the patient's watches. A living dataset: corrections and new data are added in tagged releases (see [Versioning](#versioning-and-stability)). Licensed [CC BY-NC 4.0](LICENSE); commercial use by request.
+> **Version 2.0.1** adds six documents: a 2021 treadmill stress test, a 2022 coronary CT angiogram and three December 2026 lab reports plus a chest X-ray. **Version 2.0.0** added wearable data: heart rate, HRV, sleep, activity, breathing, blood oxygen, temperature and ECGs from the patient's watches. A living dataset: corrections and new data are added in tagged releases (see [Versioning](#versioning-and-stability)). Licensed [CC BY-NC 4.0](LICENSE); commercial use by request.
 
 **Start with [`PATIENT.md`](PATIENT.md)** for the overview, symptom timeline, key findings and HLA typing. AI tools should start with [`llms.txt`](llms.txt).
 
@@ -11,10 +11,10 @@ One patient's medical records (labs, imaging and clinical reports, 2020–2026) 
 One patient's long COVID, documented in unusual depth and linked across clinical labs and gene expression. **Long COVID began in early 2024**, after a SARS-CoV-2 infection in December 2023. Records from 2020 to 2023 are earlier medical history, included for context (baseline labs, a 2021 vaccine reaction, neurological symptoms in 2023).
 
 **Clinical records**
-- **About 4,900 lab results** across **513 distinct lab tests**, from **202 medical documents** (December 2020 to November 2026); 5,105 results in all when Holter, EMG, sleep-study, echo and vital-sign measurements are included
-- **137 tests measured on 10 or more separate days**, so you can follow them over years: white-cell count alone was measured on 88 different days
-- **4 countries** (Spain, Canada, Poland, Bulgaria), **24 laboratories, hospitals and clinics**, **5 original languages**, all translated to English and mapped to canonical test IDs with standard units
-- **9 imaging studies** (MRI, CT, ultrasound, X-ray), **17 clinical reports** (emergency, neurology, inpatient, immunology, cardiology and echocardiography) and **4 physiological studies** (two 24-hour Holters, overnight sleep study, EMG)
+- **About 5,000 lab results** across **513 distinct lab tests**, from **208 medical documents** (December 2020 to December 2026); 5,208 results in all when Holter, stress-test, EMG, sleep-study, echo, cardiac CT and vital-sign measurements are included
+- **138 tests measured on 10 or more separate days**, so you can follow them over years: white-cell count alone was measured on 91 different days
+- **4 countries** (Spain, Canada, Poland, Bulgaria), **25 laboratories, hospitals and clinics**, **5 original languages**, all translated to English and mapped to canonical test IDs with standard units
+- **11 imaging studies** (MRI, CT including coronary CT angiography, ultrasound, X-ray), **17 clinical reports** (emergency, neurology, inpatient, immunology, cardiology and echocardiography) and **5 physiological studies** (two 24-hour Holters, a treadmill stress test, overnight sleep study, EMG)
 - **288 per-test trend files**, each value linked to its source document
 
 **Blood RNA-seq**
@@ -31,7 +31,7 @@ One patient's long COVID, documented in unusual depth and linked across clinical
 - **Activity on 2,078 days** from April 2021 (14.6 million steps, active energy and exercise minutes, by day and by hour)
 - **Breathing, blood oxygen and temperature during sleep** (Apple Watch, from late 2024): 38,073 respiratory-rate readings, 18,605 SpO2 readings and 658 nights of wrist temperature
 - **209 single-lead ECG recordings** (September 2024 to December 2026): about 104 minutes of 512 Hz waveforms, **3.2 million voltage samples**, each with Apple's rhythm classification
-- **116 lab blood-draw dates linked** to the week of watch data before them
+- **121 lab dates linked** to the week of watch data before them
 
 **Ready to analyse**: about 9 million rows of RNA tables plus 3.4 million rows of wearable data, a DuckDB database of ready-made views over everything, an MCP server configuration for AI assistants, and 15 worked SQL examples. No download step: clone and query.
 
@@ -50,7 +50,7 @@ duckdb -readonly data/longcovid.duckdb < examples/03_cytokines_blood_vs_rna.sql 
 | Path | What it is |
 |---|---|
 | [`PATIENT.md`](PATIENT.md) | Patient overview, symptom timeline, key findings, HLA typing |
-| [`records/`](records/) | One English markdown file per source document (202), named `YYYY-MM-DD_Type_Contents_Source[_Flag].md`. YAML front matter, full results tables, translated clinical text, data-quality notes |
+| [`records/`](records/) | One English markdown file per source document (208), named `YYYY-MM-DD_Type_Contents_Source[_Flag].md`. YAML front matter, full results tables, translated clinical text, data-quality notes |
 | [`labs/results.csv`](labs/results.csv) | Every lab result in one table (~6,000 rows) |
 | [`data/results.jsonl`](data/results.jsonl) | The same rows as JSON Lines, typed (best for DuckDB / pandas) |
 | [`data/records.jsonl`](data/records.jsonl) | One JSON object per document, results nested (for AI/RAG pipelines) |

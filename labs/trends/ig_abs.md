@@ -2,7 +2,7 @@
 
 - **analyte_id:** `ig_abs` · **category:** Complete blood count
 - **Standard unit:** 10^9/L
-- **Results:** 13 from 2023-12-21 to 2026-07-22
+- **Results:** 16 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (10^9/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -19,5 +19,8 @@
 | 2025-08-20 | 0.06 | 10^3/µL | 0.06 | 0.00 - 0.07 |  | Diagnostyka | [2025-08-20_Labs_General-ESR-Thyroid-CRP_Diagnostyka](../../records/2025-08-20_Labs_General-ESR-Thyroid-CRP_Diagnostyka.md) |
 | 2025-08-25 | 0.02 | 10^3/µL | 0.02 | 0.00 - 0.07 |  | Diagnostyka | [2025-08-25_Labs_CBC-Chem-Liver_Diagnostyka](../../records/2025-08-25_Labs_CBC-Chem-Liver_Diagnostyka.md) |
 | 2026-07-22 | 0.02 | 10^3/µL | 0.02 | 0.00 - 0.07 |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
+| 2026-12-05 | 0.0 | 10^9/L | 0 | 0.0-0.1 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 0.1 | 10^9/L | 0.1 | 0.0-0.1 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | < 0.1 | 10^9/L | 0.1 | 0.0-0.1 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

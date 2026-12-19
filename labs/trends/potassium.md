@@ -2,7 +2,7 @@
 
 - **analyte_id:** `potassium` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 2823-3
 - **Standard unit:** mmol/L
-- **Results:** 29 from 2020-12-23 to 2026-09-28
+- **Results:** 32 from 2020-12-23 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -35,5 +35,8 @@
 | 2026-04-24 | 5.3 | mmol/L | 5.3 | (3.5 - 5.5) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-06-17 | Pending *prelim* | mEq/L |  | [ 3.5 - 5.1 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
 | 2026-09-28 | 4.6 | mmol/L | 4.6 | 3.5 - 5.1 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-05 | 4.5 | mmol/L | 4.5 | 3.5-5.0 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 3.7 | mmol/L | 3.7 | 3.5-5.0 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 4.1 | mmol/L | 4.1 | 3.5-5.0 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

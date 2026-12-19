@@ -2,7 +2,7 @@
 
 - **analyte_id:** `hba1c_ngsp` · **category:** Metabolic (insulin, HbA1c) · **LOINC:** 4548-4
 - **Standard unit:** %
-- **Results:** 22 from 2024-01-15 to 2026-09-28
+- **Results:** 24 from 2024-01-15 to 2026-12-18
 - **Note:** NGSP % and IFCC mmol/mol are separate IDs (non-proportional relation: IFCC = 10.929 x (NGSP - 2.15)); labs often print both for one sample.
 
 | Date | Result | Unit | Value (%) | Reference range | Flag | Lab | Source |
@@ -29,5 +29,7 @@
 | 2026-06-17 | 4.7 *prelim* | % | 4.7 | [ < 5.7 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
 | 2026-09-08 | 4.9 | % | 4.9 | < 5.7; 5.7 - 6.4 Aumento riesgo diabetes (Prediabetes) (ADA 2022); > 6.4 Diabetes Mellitus (ADA 2022) |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
 | 2026-09-28 | 5.0 | % | 5 | <5.7; 5.7-6.4 increased diabetes risk (prediabetes) (ADA 2022)*; >6.4 diabetes mellitus (ADA 2022)* |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-05 | 5.2 | % | 5.2 | 4.5-5.9 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-18 | 4.7 | % | 4.7 | 4.2-6.0 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

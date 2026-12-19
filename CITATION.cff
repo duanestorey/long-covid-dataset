@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and include the release version you used."
 type: dataset
-version: "2.0.0"
-date-released: "2026-12-16"
+version: "2.0.1"
+date-released: "2026-12-19"
 title: "Long COVID patient data release: one patient's medical records, RNA-seq and wearable data (2020–2026)"
 authors:
   - family-names: Storey

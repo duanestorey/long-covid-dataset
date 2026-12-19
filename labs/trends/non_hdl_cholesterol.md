@@ -2,7 +2,7 @@
 
 - **analyte_id:** `non_hdl_cholesterol` · **category:** Lipids
 - **Standard unit:** mmol/L
-- **Results:** 14 from 2023-12-21 to 2026-07-22
+- **Results:** 15 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -20,5 +20,6 @@
 | 2026-02-20 | Not calculable | mg/dL |  | (Inf. 145) |  | Sanitas | [2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas](../../records/2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas.md) |
 | 2026-04-24 | Not calculable | mg/dL |  | (Inf. 145) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-07-22 | 3.40 | mmol/L | 3.4 | Recommended: <3.4 (moderate CV risk); <2.6 (high risk); <2.2 (very high risk); <1.8 (extreme risk) |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
+| 2026-12-18 | 2.2 | mmol/L | 2.2 | <4.3 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

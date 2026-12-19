@@ -2,7 +2,7 @@
 
 - **analyte_id:** `inr` · **category:** Coagulation · **LOINC:** 6301-6
 - **Standard unit:** ratio
-- **Results:** 22 from 2020-12-23 to 2026-11-19
+- **Results:** 23 from 2020-12-23 to 2026-12-07
 
 | Date | Result | Unit | Value (ratio) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -28,5 +28,6 @@
 | 2026-09-28 | 1.00 |  | 1 | 0.9 - 1.1 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
 | 2026-11-02 | 1.00 |  | 1 | 0.9 - 1.1 |  | Eurofins | [2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins](../../records/2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins.md) |
 | 2026-11-19 | 1.00 |  | 1 | 0.9 - 1.1 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-07 | 1.0 |  | 1 | 0.8-1.2 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

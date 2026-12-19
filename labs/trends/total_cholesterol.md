@@ -2,7 +2,7 @@
 
 - **analyte_id:** `total_cholesterol` · **category:** Lipids · **LOINC:** 14647-2
 - **Standard unit:** mmol/L
-- **Results:** 34 from 2023-12-21 to 2026-09-08
+- **Results:** 35 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -40,5 +40,6 @@
 | 2026-06-29 | 3.72 | mmol/L | 3.72 | <5.18 desirable; 5.18-6.19 borderline; >=6.22 high |  | Ramus | [2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus](../../records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md) |
 | 2026-07-22 | 4.46 | mmol/L | 4.46 | 3.00 - 4.90 |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-08 | 160 | mg/dL | 4.138 | < 200 |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
+| 2026-12-18 | 3.22 | mmol/L | 3.22 | 2.00-5.20 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

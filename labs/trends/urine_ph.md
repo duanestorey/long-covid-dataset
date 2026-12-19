@@ -2,7 +2,7 @@
 
 - **analyte_id:** `urine_ph` · **category:** Urine · **LOINC:** 5803-2
 - **Standard unit:** pH
-- **Results:** 15 from 2023-07-09 to 2026-06-17
+- **Results:** 16 from 2023-07-09 to 2026-12-18
 
 | Date | Result | Unit | Value (pH) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -21,5 +21,6 @@
 | 2026-04-24 | 5.0 |  | 5 | (4.5 - 7.5) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-05-27 | 5 |  | 5 | 4.5 - 7.5 |  | Eurofins | [2026-05-27_Labs_CBC-Iron-Urine-Calprotectin_Eurofins](../../records/2026-05-27_Labs_CBC-Iron-Urine-Calprotectin_Eurofins.md) |
 | 2026-06-17 | Pending *prelim* |  |  | [ 5 - 8 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
+| 2026-12-18 | 6.0 |  | 6 | 5-7 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

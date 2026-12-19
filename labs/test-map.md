@@ -52,6 +52,7 @@ How each test name used in `records/` maps to a canonical analyte, standard unit
 | Paraneoplastic antibody profile | `paraneoplastic_profile` | autoimmunity |  |  |  |  | Qualitative result. |
 | Rheumatoid factor | `rheumatoid_factor` | autoimmunity | IU/mL | IU/mL×1 |  |  |  |
 | VGKC complex antibodies (LGI1, CASPR2) | `vgkc_ab` | autoimmunity |  |  |  |  | Qualitative result. |
+| Coronary artery calcium score (Agatston) | `cac_agatston` | cardiac |  |  |  |  | Cardiac CT calcium score. |
 | Creatine kinase | `ck` | cardiac | U/L | U/L×1 |  | 2157-6 |  |
 | Creatine kinase (CK) | `ck` | cardiac | U/L | U/L×1; IU/L×1 |  | 2157-6 |  |
 | Creatine kinase (CK), total | `ck` | cardiac | U/L | IU/L×1 |  | 2157-6 |  |
@@ -113,6 +114,17 @@ How each test name used in `records/` maps to a canonical analyte, standard unit
 | Ventricular runs (salvos) | `holter_ventricular_runs_salvos` | cardiac | count | ∅×1 |  |  | 24-h Holter ECG summary value. Count (no unit printed). |
 | Ventricular tachycardia episodes (>4 beats) | `holter_ventricular_tachycardia_episodes_4_beats` | cardiac | count | ∅×1 |  |  | 24-h Holter ECG summary value. Count (no unit printed). |
 | Ventricular triplets | `holter_ventricular_triplets` | cardiac | count | ∅×1 |  |  | 24-h Holter ECG summary value. Count (no unit printed). |
+| Exercise test: arrhythmia counts (device) | `stress_arrhythmia_counts` | cardiac |  |  |  |  | Treadmill exercise ECG (stress test) summary value. Automated device counts, not a clinical reading. |
+| Exercise test: maximum blood pressure | `stress_bp_max` | cardiac |  |  |  |  | Treadmill exercise ECG (stress test) summary value. Systolic/diastolic, mmHg. |
+| Exercise test: resting blood pressure | `stress_bp_rest` | cardiac |  |  |  |  | Treadmill exercise ECG (stress test) summary value. Systolic/diastolic, mmHg. |
+| Exercise test: exercise time (Bruce protocol) | `stress_exercise_time` | cardiac |  |  |  |  | Treadmill exercise ECG (stress test) summary value. Printed as min:s. |
+| Exercise test: maximum heart rate | `stress_hr_max` | cardiac | bpm | bpm×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: maximum heart rate (% of predicted) | `stress_hr_max_pct_predicted` | cardiac | % | %×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: resting heart rate | `stress_hr_rest` | cardiac | bpm | bpm×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: maximum workload | `stress_mets_max` | cardiac | METs | METs×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: maximum rate-pressure product | `stress_rpp_max` | cardiac | mmHg·bpm | mmHg·bpm×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: ST/HR index | `stress_st_hr_index` | cardiac | µV/bpm | µV/bpm×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
+| Exercise test: maximum ST change | `stress_st_max_change` | cardiac | mV | mV×1 |  |  | Treadmill exercise ECG (stress test) summary value. |
 | Troponin (high sensitivity) | `troponin_hs` | cardiac |  |  | yes |  | Vithas did not state troponin I vs T; hs-troponin assays are not interchangeable. The lab prints each result twice (ng/L and µg/L). Units kept as printed (assay-specific, not converted): ng/L, µg/L. |
 | Troponin I (high sensitivity) | `troponin_i_hs` | cardiac |  |  | yes |  | hs-troponin I assays are not standardised between manufacturers (ng/L = pg/mL within an assay). Units kept as printed (assay-specific, not converted): ng/L, pg/mL. |
 | Troponin T (high sensitivity) | `troponin_t_hs` | cardiac | ng/L | ng/L×1 |  |  |  |
@@ -758,6 +770,7 @@ How each test name used in `records/` maps to a canonical analyte, standard unit
 | Amylase | `amylase` | other | U/L | U/L×1 |  | 1798-8 |  |
 | Beta-2 microglobulin | `beta2_microglobulin` | other | mg/L | mg/L×1 |  |  |  |
 | Blood culture | `blood_culture` | other |  |  |  |  | Microbiology culture result. |
+| Radiation dose (effective) | `ct_radiation_dose` | other | mSv | mSv×1 |  |  | Imaging exposure, not a patient measurement. |
 | Left extensor digitorum communis: mean MUP amplitude (all MUPs) | `emg_left_extensor_digitorum_communis_mean_mup_amplitude_all_mups` | other | µV | µV×1 |  |  | Needle EMG value (single study). |
 | Left extensor digitorum communis: mean MUP amplitude (simple MUPs) | `emg_left_extensor_digitorum_communis_mean_mup_amplitude_simple_mups` | other | µV | µV×1 |  |  | Needle EMG value (single study). |
 | Left extensor digitorum communis: mean MUP area (all MUPs) | `emg_left_extensor_digitorum_communis_mean_mup_area_all_mups` | other | µVms | µVms×1 |  |  | Needle EMG value (single study). |

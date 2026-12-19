@@ -2,7 +2,7 @@
 
 - **analyte_id:** `creatinine` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 14682-9
 - **Standard unit:** µmol/L
-- **Results:** 50 from 2020-12-23 to 2026-10-13
+- **Results:** 53 from 2020-12-23 to 2026-12-18
 - **Note:** The single 'g/dL' row (Vithas 2025-01-31, 32.6, ref 33-36) is an MCHC value printed under the label 'Creatinina'; not converted.
 
 | Date | Result | Unit | Value (µmol/L) | Reference range | Flag | Lab | Source |
@@ -57,5 +57,8 @@
 | 2026-07-22 | 77.56 | µmol/L | 77.56 | 53.00 - 114.90 |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-28 | 0.93 | mg/dL | 82.21 | 0.72 - 1.18 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
 | 2026-10-13 | 0.81 | mg/dL | 71.6 | 0.50 - 1.40 |  | Teletest | [2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest](../../records/2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest.md) |
+| 2026-12-05 | 67 | µmol/L | 67 | 45-110 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 67 | µmol/L | 67 | 45-110 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 74 | µmol/L | 74 | 45-110 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

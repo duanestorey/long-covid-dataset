@@ -2,6 +2,20 @@
 
 All notable changes to this dataset. Versions follow [semantic versioning](https://semver.org/). **1.0.0** is the first public release. This is a living dataset: corrections and new data are expected, and changes that break existing queries are marked **Breaking**.
 
+## [2.0.1]: 2026-12-19, new documents
+
+Six new source documents; no changes to existing records, fields or IDs.
+
+### Added
+- `2021-08-30_Cardio-Stress_Bruce_Cardiavant`: treadmill exercise ECG (Bruce protocol), before the COVID-19 illness; negative for ischaemia. New record type `Cardio-Stress`, with summary values as results (`stress_*` analyte IDs).
+- `2022-05-09_Imaging-CT_CoronaryAngio-CAC_Ascires`: coronary CT angiography with calcium score (Agatston 0, CAD-RADS 0). New analytes `cac_agatston` and `ct_radiation_dose`.
+- `2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs`: blood count, HbA1c, electrolytes, creatinine, hs-CRP.
+- `2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp` and `2026-12-07_Imaging-XR_Chest_CanadaHosp`: emergency department labs (including high-sensitivity troponin I) and chest X-ray for chest pain and shortness of breath.
+- `2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp`: blood count, ferritin (26 µg/L, flagged by the lab as probable iron deficiency), vitamin B12, HbA1c, chemistry, liver tests, lipids, TSH and urinalysis.
+
+### Changed
+- README statistics: 208 documents, 5,208 results (about 5,000 lab results across 513 lab tests), 138 tests measured on 10 or more days, 11 imaging studies, 5 physiological studies, 121 lab dates linked to watch data.
+
 ## [2.0.0]: 2026-12-16, wearables
 
 A new data type: continuous watch data alongside the clinical records and RNA-seq. Nothing was removed or renamed; the major version marks the new dataset.
@@ -89,5 +103,6 @@ First internal release.
 - Body-weight-related details removed at the patient's request.
 - Licensed CC BY-NC 4.0; commercial use by request.
 
+[2.0.1]: https://github.com/duanestorey/long-covid-dataset/releases/tag/v2.0.1
 [2.0.0]: https://github.com/duanestorey/long-covid-dataset/releases/tag/v2.0.0
 [1.0.0]: https://github.com/duanestorey/long-covid-dataset/releases/tag/v1.0.0

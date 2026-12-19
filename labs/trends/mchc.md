@@ -2,7 +2,7 @@
 
 - **analyte_id:** `mchc` · **category:** Complete blood count · **LOINC:** 786-4
 - **Standard unit:** g/L
-- **Results:** 84 from 2020-12-23 to 2026-11-19
+- **Results:** 85 from 2020-12-23 to 2026-12-05
 
 | Date | Result | Unit | Value (g/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -90,5 +90,6 @@
 | 2026-11-10 | 34.1 | g/dL | 341 | 31 - 35.5 |  | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 34.1 | g/dL | 341 | 32.0/36.0 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 34.0 | g/dL | 340 | 31 - 35.5 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 336 | g/L | 336 | 300-370 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report
