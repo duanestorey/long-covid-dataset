@@ -2,7 +2,7 @@
 
 - **analyte_id:** `glucose` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 14749-6
 - **Standard unit:** mmol/L
-- **Results:** 48 from 2020-12-23 to 2026-09-08
+- **Results:** 49 from 2020-12-23 to 2026-12-07
 - **Note:** Fasting and random results mapped together; fasting status is per record. One Eurofins 2026-05-27 row valued 'Negative' (no unit) is a urine-dipstick result printed as 'Glucosa'; one CanadaHosp row is labelled 'Glucose; Bld'.
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
@@ -55,5 +55,6 @@
 | 2026-06-17 | 91 *prelim* | mg/dL | 5.051 | [ 74 - 106 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
 | 2026-07-22 | 4.50 | mmol/L | 4.5 | 3.90 - 5.50 |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-08 | 70 | mg/dL | 3.885 | 60 - 100 |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
+| 2026-12-07 | 6.7 | mmol/L | 6.7 | 3.6-7.8 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

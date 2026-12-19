@@ -2,7 +2,7 @@
 
 - **analyte_id:** `sodium` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 2951-2
 - **Standard unit:** mmol/L
-- **Results:** 28 from 2020-12-23 to 2026-09-28
+- **Results:** 31 from 2020-12-23 to 2026-12-18
 - **Note:** A few CanadaHosp rows are labelled 'Sodium; Bld'; one narrative value (no unit) is taken as mmol/L.
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
@@ -35,5 +35,8 @@
 | 2026-04-24 | 138 | mmol/L | 138 | (135 - 147) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-06-17 | 146 *prelim* | mEq/L | 146 | [ 136 - 146 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
 | 2026-09-28 | 139 | mmol/L | 139 | 136 - 146 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-05 | 140 | mmol/L | 140 | 135-145 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 139 | mmol/L | 139 | 135-145 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 137 | mmol/L | 137 | 135-145 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

@@ -2,7 +2,7 @@
 
 - **analyte_id:** `calcium` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 2000-8
 - **Standard unit:** mmol/L
-- **Results:** 11 from 2023-12-27 to 2026-03-31
+- **Results:** 12 from 2023-12-27 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -17,5 +17,6 @@
 | 2025-11-07 | 9.10 | mg/dL | 2.27 | (8.4 - 10.2) |  | Sanitas | [2025-11-07_Labs_General-ESR-Thyroid-CRP-Urine_Sanitas](../../records/2025-11-07_Labs_General-ESR-Thyroid-CRP-Urine_Sanitas.md) |
 | 2026-02-20 | 9.50 | mg/dL | 2.37 | (8.4 - 10.2) |  | Sanitas | [2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas](../../records/2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas.md) |
 | 2026-03-31 | 9.5 | mg/dL | 2.37 | 8.2 - 10.6 |  | Eurofins | [2026-03-31_Labs_General-Insulin-CRP-CovidAb-Calprotectin_Eurofins](../../records/2026-03-31_Labs_General-Insulin-CRP-CovidAb-Calprotectin_Eurofins.md) |
+| 2026-12-18 | 2.34 | mmol/L | 2.34 | 2.10-2.60 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

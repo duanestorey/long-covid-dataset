@@ -19,31 +19,31 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 
 - [Creatine kinase (CK), total](ck.md): 13 results, 2020-12-23 to 2026-02-20
 - [Troponin, high-sensitivity (I/T not stated)](troponin_hs.md): 4 results, 2023-07-09 to 2023-12-25
-- [Troponin I, high-sensitivity](troponin_i_hs.md): 2 results, 2024-01-16 to 2024-06-25
+- [Troponin I, high-sensitivity](troponin_i_hs.md): 3 results, 2024-01-16 to 2026-12-07
 
 ## Complete blood count · [overview](_cbc.md)
 
 - [Antibody-synthesising lymphocytes, Sysmex AS-LYMP (absolute count)](as_lymp_abs.md): 6 results, 2025-08-04 to 2025-08-25
 - [Antibody-synthesising lymphocytes, Sysmex AS-LYMP (%)](as_lymp_pct.md): 6 results, 2025-08-04 to 2025-08-25
-- [Basophils (absolute count)](basophils_abs.md): 86 results, 2020-12-23 to 2026-11-19
+- [Basophils (absolute count)](basophils_abs.md): 89 results, 2020-12-23 to 2026-12-18
 - [Basophils (% of leukocytes)](basophils_pct.md): 90 results, 2020-12-23 to 2026-11-19
-- [Eosinophils (absolute count)](eosinophils_abs.md): 86 results, 2020-12-23 to 2026-11-19
+- [Eosinophils (absolute count)](eosinophils_abs.md): 89 results, 2020-12-23 to 2026-12-18
 - [Eosinophils (% of leukocytes)](eosinophils_pct.md): 86 results, 2020-12-23 to 2026-11-19
-- [Hematocrit](hematocrit.md): 89 results, 2020-12-23 to 2026-11-19
-- [Hemoglobin](hemoglobin.md): 89 results, 2020-12-23 to 2026-11-19
-- [Immature granulocytes (absolute count)](ig_abs.md): 13 results, 2023-12-21 to 2026-07-22
+- [Hematocrit](hematocrit.md): 92 results, 2020-12-23 to 2026-12-18
+- [Hemoglobin](hemoglobin.md): 92 results, 2020-12-23 to 2026-12-18
+- [Immature granulocytes (absolute count)](ig_abs.md): 16 results, 2023-12-21 to 2026-12-18
 - [Immature granulocytes (%)](ig_pct.md): 12 results, 2023-12-21 to 2026-07-22
-- [Lymphocytes (absolute count)](lymphocytes_abs.md): 89 results, 2020-12-23 to 2026-11-19
+- [Lymphocytes (absolute count)](lymphocytes_abs.md): 92 results, 2020-12-23 to 2026-12-18
 - [Lymphocytes (% of leukocytes)](lymphocytes_pct.md): 88 results, 2020-12-23 to 2026-11-19
-- [Mean corpuscular hemoglobin (MCH)](mch.md): 85 results, 2020-12-23 to 2026-11-19
-- [Mean corpuscular hemoglobin concentration (MCHC)](mchc.md): 84 results, 2020-12-23 to 2026-11-19
-- [Mean corpuscular volume (MCV)](mcv.md): 88 results, 2020-12-23 to 2026-11-19
-- [Monocytes (absolute count)](monocytes_abs.md): 86 results, 2020-12-23 to 2026-11-19
+- [Mean corpuscular hemoglobin (MCH)](mch.md): 86 results, 2020-12-23 to 2026-12-05
+- [Mean corpuscular hemoglobin concentration (MCHC)](mchc.md): 85 results, 2020-12-23 to 2026-12-05
+- [Mean corpuscular volume (MCV)](mcv.md): 91 results, 2020-12-23 to 2026-12-18
+- [Monocytes (absolute count)](monocytes_abs.md): 89 results, 2020-12-23 to 2026-12-18
 - [Monocytes (% of leukocytes)](monocytes_pct.md): 86 results, 2020-12-23 to 2026-11-19
 - [Mean platelet volume (MPV)](mpv.md): 81 results, 2020-12-23 to 2026-11-19
 - [Neutrophil granularity intensity (Sysmex NEUT-GI)](neut_gi.md): 6 results, 2025-08-04 to 2025-08-25
 - [Neutrophil reactivity intensity (Sysmex NEUT-RI)](neut_ri.md): 6 results, 2025-08-04 to 2025-08-25
-- [Neutrophils (absolute count)](neutrophils_abs.md): 84 results, 2020-12-23 to 2026-11-19
+- [Neutrophils (absolute count)](neutrophils_abs.md): 87 results, 2020-12-23 to 2026-12-18
 - [Neutrophils (% of leukocytes)](neutrophils_pct.md): 84 results, 2020-12-23 to 2026-11-19
 - [Segmented neutrophils (absolute count)](neutrophils_seg_abs.md): 2 results, 2023-12-21 to 2026-10-21
 - [Segmented neutrophils (%)](neutrophils_seg_pct.md): 2 results, 2023-12-21 to 2026-10-21
@@ -52,28 +52,28 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 - [Platelet large cell ratio (P-LCR)](p_lcr.md): 10 results, 2020-12-23 to 2026-07-22
 - [Platelet distribution width (PDW)](pdw.md): 17 results, 2020-12-23 to 2026-10-21
 - [Plateletcrit (PCT)](plateletcrit.md): 5 results, 2023-12-27 to 2026-10-21
-- [Platelets](platelets.md): 89 results, 2020-12-23 to 2026-11-19
-- [Red blood cells (erythrocytes)](rbc.md): 88 results, 2020-12-23 to 2026-11-19
-- [Red cell distribution width, CV (RDW-CV)](rdw_cv.md): 83 results, 2020-12-23 to 2026-11-19
+- [Platelets](platelets.md): 92 results, 2020-12-23 to 2026-12-18
+- [Red blood cells (erythrocytes)](rbc.md): 91 results, 2020-12-23 to 2026-12-18
+- [Red cell distribution width, CV (RDW-CV)](rdw_cv.md): 86 results, 2020-12-23 to 2026-12-18
 - [Red cell distribution width, SD (RDW-SD)](rdw_sd.md): 4 results, 2020-12-23 to 2026-07-22
 - [Reactive lymphocytes, Sysmex RE-LYMP (absolute count)](re_lymp_abs.md): 6 results, 2025-08-04 to 2025-08-25
 - [Reactive lymphocytes, Sysmex RE-LYMP (%)](re_lymp_pct.md): 6 results, 2025-08-04 to 2025-08-25
-- [White blood cells (leukocytes)](wbc.md): 93 results, 2020-12-23 to 2026-11-19
+- [White blood cells (leukocytes)](wbc.md): 96 results, 2020-12-23 to 2026-12-18
 
 ## Chemistry (renal, electrolytes, glucose) · [overview](_chemistry.md)
 
-- [Anion gap](anion_gap.md): 2 results, 2024-06-25 to 2024-06-25
+- [Anion gap](anion_gap.md): 3 results, 2024-06-25 to 2026-12-07
 - [Base excess, actual (venous blood gas)](base_excess_venous.md): 2 results, 2024-01-16 to 2024-06-25
-- [Bicarbonate (serum)](bicarbonate.md): 2 results, 2024-06-25 to 2024-06-25
-- [Calcium, total (serum)](calcium.md): 11 results, 2023-12-27 to 2026-03-31
+- [Bicarbonate (serum)](bicarbonate.md): 3 results, 2024-06-25 to 2026-12-07
+- [Calcium, total (serum)](calcium.md): 12 results, 2023-12-27 to 2026-12-18
 - [Calcium, albumin-corrected](calcium_corrected.md): 2 results, 2024-02-21 to 2026-02-20
 - [Calcium, ionised (measured)](calcium_ionized.md): 2 results, 2025-08-16 to 2026-02-20
-- [Chloride (serum)](chloride.md): 21 results, 2020-12-23 to 2026-09-28
-- [Creatinine (serum)](creatinine.md): 50 results, 2020-12-23 to 2026-10-13
-- [eGFR (equation not stated)](egfr.md): 7 results, 2023-07-09 to 2024-10-23
+- [Chloride (serum)](chloride.md): 22 results, 2020-12-23 to 2026-12-07
+- [Creatinine (serum)](creatinine.md): 53 results, 2020-12-23 to 2026-12-18
+- [eGFR (equation not stated)](egfr.md): 10 results, 2023-07-09 to 2026-12-18
 - [eGFR (CKD-EPI, creatinine)](egfr_ckdepi.md): 21 results, 2020-12-23 to 2026-10-13
 - [eGFR (MDRD)](egfr_mdrd.md): 4 results, 2025-08-04 to 2025-08-25
-- [Glucose (serum/plasma)](glucose.md): 48 results, 2020-12-23 to 2026-09-08
+- [Glucose (serum/plasma)](glucose.md): 49 results, 2020-12-23 to 2026-12-07
 - [Bicarbonate, actual (venous blood gas)](hco3_venous.md): 2 results, 2024-01-16 to 2024-06-25
 - [Lactate (venous whole blood)](lactate.md): 2 results, 2024-01-16 to 2024-06-25
 - [Magnesium (serum)](magnesium.md): 7 results, 2023-12-21 to 2026-02-20
@@ -81,9 +81,9 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 - [pCO2 (venous blood)](pco2_venous.md): 2 results, 2024-01-16 to 2024-06-25
 - [pH (venous blood)](ph_venous.md): 2 results, 2024-01-16 to 2024-06-25
 - [Phosphate, inorganic (serum)](phosphate.md): 9 results, 2023-12-21 to 2026-02-20
-- [Potassium (serum)](potassium.md): 29 results, 2020-12-23 to 2026-09-28
-- [Sodium (serum)](sodium.md): 28 results, 2020-12-23 to 2026-09-28
-- [Urea (serum)](urea.md): 23 results, 2020-12-23 to 2026-09-28
+- [Potassium (serum)](potassium.md): 32 results, 2020-12-23 to 2026-12-18
+- [Sodium (serum)](sodium.md): 31 results, 2020-12-23 to 2026-12-18
+- [Urea (serum)](urea.md): 24 results, 2020-12-23 to 2026-12-07
 - [Uric acid (serum)](uric_acid.md): 16 results, 2023-12-21 to 2026-06-29
 
 ## Coagulation · [overview](_coagulation.md)
@@ -93,7 +93,7 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 - [D-dimer](d_dimer.md): 5 results, 2023-07-09 to 2025-08-08
 - [Fibrinogen (Clauss)](fibrinogen.md): 5 results, 2024-01-16 to 2025-08-16
 - [Fibrinogen (PT-derived)](fibrinogen_derived.md): 2 results, 2020-12-23 to 2024-02-15
-- [International normalized ratio (INR)](inr.md): 22 results, 2020-12-23 to 2026-11-19
+- [International normalized ratio (INR)](inr.md): 23 results, 2020-12-23 to 2026-12-07
 - [Prothrombin activity (Quick, %)](pt_activity.md): 21 results, 2020-12-23 to 2026-11-19
 - [Prothrombin time ratio](pt_ratio.md): 16 results, 2020-12-23 to 2026-11-19
 - [Prothrombin time (seconds)](pt_seconds.md): 21 results, 2020-12-23 to 2026-11-19
@@ -259,14 +259,14 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 
 ## Inflammation markers · [overview](_inflammation.md)
 
-- [C-reactive protein (CRP, standard and high-sensitivity)](crp.md): 60 results, 2023-07-09 to 2026-11-19
+- [C-reactive protein (CRP, standard and high-sensitivity)](crp.md): 61 results, 2023-07-09 to 2026-12-05
 - [Erythrocyte sedimentation rate (ESR, 1st hour)](esr.md): 15 results, 2023-12-27 to 2026-06-29
 - [Haptoglobin](haptoglobin.md): 7 results, 2025-07-03 to 2026-09-14
 - [Alpha-1 acid glycoprotein (orosomucoid)](orosomucoid.md): 7 results, 2025-07-03 to 2026-09-14
 
 ## Iron studies · [overview](_iron.md)
 
-- [Ferritin](ferritin.md): 23 results, 2023-12-21 to 2026-11-18
+- [Ferritin](ferritin.md): 24 results, 2023-12-21 to 2026-12-18
 - [Iron (serum)](iron.md): 16 results, 2023-12-27 to 2026-10-06
 - [Total iron-binding capacity (TIBC)](tibc.md): 3 results, 2025-08-04 to 2026-10-06
 - [Transferrin](transferrin.md): 11 results, 2024-06-07 to 2026-10-06
@@ -275,35 +275,35 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 ## Lipids · [overview](_lipids.md)
 
 - [Apolipoprotein B](apob.md): 4 results, 2025-08-04 to 2026-06-17
-- [HDL cholesterol](hdl_cholesterol.md): 32 results, 2023-12-21 to 2026-09-08
-- [LDL cholesterol](ldl_cholesterol.md): 33 results, 2023-12-21 to 2026-09-08
+- [HDL cholesterol](hdl_cholesterol.md): 33 results, 2023-12-21 to 2026-12-18
+- [LDL cholesterol](ldl_cholesterol.md): 34 results, 2023-12-21 to 2026-12-18
 - [LDL/HDL ratio](ldl_hdl_ratio.md): 18 results, 2023-12-21 to 2026-09-08
 - [Lipoprotein(a)](lpa.md): 7 results, 2024-01-26 to 2026-06-23
-- [Non-HDL cholesterol](non_hdl_cholesterol.md): 14 results, 2023-12-21 to 2026-07-22
+- [Non-HDL cholesterol](non_hdl_cholesterol.md): 15 results, 2023-12-21 to 2026-12-18
 - [Total cholesterol/HDL ratio (Castelli index)](tc_hdl_ratio.md): 19 results, 2023-12-21 to 2026-09-08
-- [Total cholesterol](total_cholesterol.md): 34 results, 2023-12-21 to 2026-09-08
-- [Triglycerides](triglycerides.md): 33 results, 2023-12-21 to 2026-09-08
+- [Total cholesterol](total_cholesterol.md): 35 results, 2023-12-21 to 2026-12-18
+- [Triglycerides](triglycerides.md): 34 results, 2023-12-21 to 2026-12-18
 - [VLDL cholesterol](vldl_cholesterol.md): 2 results, 2024-01-26 to 2024-02-21
 
 ## Liver · [overview](_liver.md)
 
 - [Albumin/globulin ratio](ag_ratio.md): 11 results, 2023-12-21 to 2026-09-14
-- [Albumin (serum)](albumin.md): 19 results, 2023-12-27 to 2026-09-28
-- [Alkaline phosphatase (ALP)](alp.md): 30 results, 2023-12-21 to 2026-11-19
-- [Alanine aminotransferase (ALT)](alt.md): 52 results, 2023-12-21 to 2026-11-19
-- [Aspartate aminotransferase (AST)](ast.md): 43 results, 2023-12-21 to 2026-11-19
+- [Albumin (serum)](albumin.md): 20 results, 2023-12-27 to 2026-12-18
+- [Alkaline phosphatase (ALP)](alp.md): 31 results, 2023-12-21 to 2026-12-18
+- [Alanine aminotransferase (ALT)](alt.md): 53 results, 2023-12-21 to 2026-12-18
+- [Aspartate aminotransferase (AST)](ast.md): 44 results, 2023-12-21 to 2026-12-18
 - [Bilirubin, direct (conjugated)](bilirubin_direct.md): 19 results, 2024-06-07 to 2026-11-19
 - [Bilirubin, indirect (unconjugated)](bilirubin_indirect.md): 4 results, 2026-05-27 to 2026-10-13
-- [Bilirubin, total](bilirubin_total.md): 32 results, 2024-01-01 to 2026-11-19
-- [Gamma-glutamyl transferase (GGT)](ggt.md): 45 results, 2023-12-21 to 2026-11-19
+- [Bilirubin, total](bilirubin_total.md): 33 results, 2024-01-01 to 2026-12-18
+- [Gamma-glutamyl transferase (GGT)](ggt.md): 46 results, 2023-12-21 to 2026-12-18
 - [Lactate dehydrogenase (LDH)](ldh.md): 26 results, 2024-01-04 to 2026-11-19
 - [Prealbumin (transthyretin)](prealbumin.md): 7 results, 2025-07-03 to 2026-09-14
-- [Total protein (serum)](total_protein.md): 13 results, 2023-12-21 to 2026-06-17
+- [Total protein (serum)](total_protein.md): 14 results, 2023-12-21 to 2026-12-18
 
 ## Metabolic (insulin, HbA1c) · [overview](_metabolic.md)
 
 - [Hemoglobin A1c (IFCC, mmol/mol)](hba1c_ifcc.md): 16 results, 2024-02-21 to 2026-09-28
-- [Hemoglobin A1c (NGSP/DCCT, %)](hba1c_ngsp.md): 22 results, 2024-01-15 to 2026-09-28
+- [Hemoglobin A1c (NGSP/DCCT, %)](hba1c_ngsp.md): 24 results, 2024-01-15 to 2026-12-18
 - [HOMA-IR](homa_ir.md): 9 results, 2025-01-27 to 2026-09-08
 - [Insulin (fasting/basal)](insulin.md): 23 results, 2024-11-20 to 2026-09-08
 
@@ -318,7 +318,7 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 - [Free thyroxine (free T4)](free_t4.md): 25 results, 2023-12-27 to 2026-11-19
 - [Reverse T3](reverse_t3.md): 2 results, 2025-05-26 to 2025-06-23
 - [Triiodothyronine, total (T3)](total_t3.md): 4 results, 2023-12-27 to 2026-06-17
-- [Thyroid-stimulating hormone (TSH)](tsh.md): 36 results, 2023-12-27 to 2026-11-19
+- [Thyroid-stimulating hormone (TSH)](tsh.md): 37 results, 2023-12-27 to 2026-12-18
 
 ## Tumour markers · [overview](_tumor_markers.md)
 
@@ -330,7 +330,7 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 
 ## Urine · [overview](_urine.md)
 
-- [Urine pH](urine_ph.md): 15 results, 2023-07-09 to 2026-06-17
+- [Urine pH](urine_ph.md): 16 results, 2023-07-09 to 2026-12-18
 - [Urine specific gravity](urine_sg.md): 14 results, 2023-07-09 to 2026-06-17
 
 ## Viral serology · [overview](_viral_serology.md)
@@ -359,6 +359,6 @@ One file per test (≥2 results). `_<category>.md` files are overview matrices.
 
 - [Folate (serum)](folate.md): 6 results, 2024-02-21 to 2026-10-06
 - [Selenium](selenium.md): 2 results, 2025-08-08 to 2026-02-20
-- [Vitamin B12 (cobalamin)](vitamin_b12.md): 9 results, 2024-02-21 to 2026-10-06
+- [Vitamin B12 (cobalamin)](vitamin_b12.md): 10 results, 2024-02-21 to 2026-12-18
 - [25-hydroxyvitamin D](vitamin_d_25oh.md): 15 results, 2023-12-21 to 2026-11-10
 - [Zinc](zinc.md): 2 results, 2025-08-08 to 2026-02-20

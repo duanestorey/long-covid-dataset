@@ -2,7 +2,7 @@
 
 - **analyte_id:** `crp` · **category:** Inflammation markers
 - **Standard unit:** mg/L
-- **Results:** 60 from 2023-07-09 to 2026-11-19
+- **Results:** 61 from 2023-07-09 to 2026-12-05
 - **Note:** hs-CRP and standard CRP mapped together (same analyte, mg/L); the assay is noted per result.
 
 | Date | Result | Unit | Value (mg/L) | Reference range | Flag | Lab | Source |
@@ -67,5 +67,6 @@
 | 2026-11-10 | 1.17 | mg/dL | 11.7 | <0.5 | H | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 0.15 | mg/dL | 1.5 | ≤0.60 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 0.19 | mg/dL | 1.9 | < 0.5 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 1.9 | mg/L | 1.9 | <5.0 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

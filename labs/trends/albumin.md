@@ -2,7 +2,7 @@
 
 - **analyte_id:** `albumin` · **category:** Liver · **LOINC:** 1751-7
 - **Standard unit:** g/L
-- **Results:** 19 from 2023-12-27 to 2026-09-28
+- **Results:** 20 from 2023-12-27 to 2026-12-18
 
 | Date | Result | Unit | Value (g/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -25,5 +25,6 @@
 | 2026-08-03 | 4.60 | g/dL | 46 | 3.50 - 5.20 |  | Teletest | [2026-08-03_Labs_ImmunePanel-Checkpoints-CovidAb_Teletest](../../records/2026-08-03_Labs_ImmunePanel-Checkpoints-CovidAb_Teletest.md) |
 | 2026-09-14 | 4.70 *prelim* | g/dL | 47 | 3.50 - 5.20 |  | Teletest | [2026-09-14_Labs_ImmunePanel-NK-CovidAb-CovidTCell_Teletest_Prelim](../../records/2026-09-14_Labs_ImmunePanel-NK-CovidAb-CovidTCell_Teletest_Prelim.md) |
 | 2026-09-28 | 3.99 | g/dL | 39.9 | 3.5 - 5.2 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-18 | 39 | g/L | 39 | 35-50 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

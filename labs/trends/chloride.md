@@ -2,7 +2,7 @@
 
 - **analyte_id:** `chloride` · **category:** Chemistry (renal, electrolytes, glucose) · **LOINC:** 2075-0
 - **Standard unit:** mmol/L
-- **Results:** 21 from 2020-12-23 to 2026-09-28
+- **Results:** 22 from 2020-12-23 to 2026-12-07
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -27,5 +27,6 @@
 | 2026-04-24 | 103 | mmol/L | 103 | (87 - 110) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-06-17 | 97 *prelim* | mEq/L | 97 | [ 99 - 109 ] | L | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
 | 2026-09-28 | 103 | mmol/L | 103 | 90 - 110 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-07 | 104 | mmol/L | 104 | 98-108 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

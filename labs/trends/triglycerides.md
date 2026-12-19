@@ -2,7 +2,7 @@
 
 - **analyte_id:** `triglycerides` · **category:** Lipids · **LOINC:** 14927-8
 - **Standard unit:** mmol/L
-- **Results:** 33 from 2023-12-21 to 2026-09-08
+- **Results:** 34 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -39,5 +39,6 @@
 | 2026-06-29 | 1.05 | mmol/L | 1.05 | Adults: <1.70; 1.70-2.25 borderline high; 2.26-5.64 high; >=5.65 very high |  | Ramus | [2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus](../../records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md) |
 | 2026-07-22 | 1.19 | mmol/L | 1.19 | Recommended: below 1.1 (fasting); below 1.4 (non-fasting) |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-08 | 104 | mg/dL | 1.174 | < 150 Tras ayuno de 8 - 10 horas; < 175 Sin ayuno de 8 - 10 horas |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
+| 2026-12-18 | 0.82 | mmol/L | 0.82 | <2.30 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

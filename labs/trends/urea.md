@@ -2,7 +2,7 @@
 
 - **analyte_id:** `urea` · **category:** Chemistry (renal, electrolytes, glucose)
 - **Standard unit:** mmol/L
-- **Results:** 23 from 2020-12-23 to 2026-09-28
+- **Results:** 24 from 2020-12-23 to 2026-12-07
 - **Note:** Urea mg/dL x 0.1665 = mmol/L. BUN (urea nitrogen) mg/dL x 0.357 = urea mmol/L and is mapped here with its own factor.
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
@@ -30,5 +30,6 @@
 | 2026-04-24 | 27 | mg/dL | 4.495 | (19 - 44) |  | Sanitas | [2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas](../../records/2026-04-24_Labs_General-Iron-Thyroid-Cortisol-Urine_Sanitas.md) |
 | 2026-06-29 | 4 | mmol/L | 4 | 3.2-7.4 m; 2.5-6.7 f |  | Ramus | [2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus](../../records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md) |
 | 2026-09-28 | 32 | mg/dL | 5.328 | 17 - 51 |  | Eurofins | [2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins](../../records/2026-09-28_Labs_General-Iron-HbA1c-Coag_Eurofins.md) |
+| 2026-12-07 | 3.2 | mmol/L | 3.2 | 2.0-9.0 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

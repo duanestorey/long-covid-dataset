@@ -2,7 +2,7 @@
 
 - **analyte_id:** `alp` · **category:** Liver · **LOINC:** 6768-6
 - **Standard unit:** U/L
-- **Results:** 30 from 2023-12-21 to 2026-11-19
+- **Results:** 31 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (U/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -36,5 +36,6 @@
 | 2026-10-13 | 69 | U/L | 69 | 30 - 120 |  | Teletest | [2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest](../../records/2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest.md) |
 | 2026-11-02 | 64 | U/L | 64 | 38 - 126 |  | Eurofins | [2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins](../../records/2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins.md) |
 | 2026-11-19 | 76 | U/L at 37 °C | 76 | 38 - 126 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-18 | 54 | U/L | 54 | 40-130 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

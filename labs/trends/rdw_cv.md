@@ -2,7 +2,7 @@
 
 - **analyte_id:** `rdw_cv` · **category:** Complete blood count · **LOINC:** 788-0
 - **Standard unit:** %
-- **Results:** 83 from 2020-12-23 to 2026-11-19
+- **Results:** 86 from 2020-12-23 to 2026-12-18
 - **Note:** RDW reported in % is the coefficient-of-variation form (RDW-CV); 'RDW' and 'RDW-CV' mapped together. RDW-SD (fL) is a separate analyte.
 
 | Date | Result | Unit | Value (%) | Reference range | Flag | Lab | Source |
@@ -90,5 +90,8 @@
 | 2026-11-10 | 12.6 | % | 12.6 | 11 - 18 |  | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 13.3 | % | 13.3 | 10.0/16.0 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 12.6 | % | 12.6 | 11 - 18 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 12.5 | % | 12.5 | 11.5-14.5 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 12.3 | % | 12.3 | <14.5 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 12.3 | % | 12.3 | <14.5 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

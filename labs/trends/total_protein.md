@@ -2,7 +2,7 @@
 
 - **analyte_id:** `total_protein` · **category:** Liver · **LOINC:** 2885-2
 - **Standard unit:** g/L
-- **Results:** 13 from 2023-12-21 to 2026-06-17
+- **Results:** 14 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (g/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -19,5 +19,6 @@
 | 2026-02-20 | 7.10 | g/dL | 71 | (6.3 - 7.9) |  | Sanitas | [2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas](../../records/2026-02-20_Labs_General-Iron-SPEP-TumorMarkers-Stool_Sanitas.md) |
 | 2026-03-31 | 6.8 | g/dL | 68 | 6 - 8.3 |  | Eurofins | [2026-03-31_Labs_General-Insulin-CRP-CovidAb-Calprotectin_Eurofins](../../records/2026-03-31_Labs_General-Insulin-CRP-CovidAb-Calprotectin_Eurofins.md) |
 | 2026-06-17 | 77 *prelim* | g/L | 77 | [ 64 - 83 ] |  | Synlab | [2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim](../../records/2026-06-17_Labs_General-ApoB-Insulin-Hormones-SPEP_Synlab_Prelim.md) |
+| 2026-12-18 | 70 | g/L | 70 | 55-80 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

@@ -24,3 +24,4 @@ Values in standard units; one column per test. Multiple results on the same date
 | 2026-10-06 | 109.3 | 19.71 |  | 428.7 |  |
 | 2026-10-13 | 114.3 |  |  |  |  |
 | 2026-11-10 | 125.3 |  |  |  |  |
+| 2026-12-18 |  |  |  | 387 |  |

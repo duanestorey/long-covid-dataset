@@ -2,7 +2,7 @@
 
 - **analyte_id:** `hdl_cholesterol` · **category:** Lipids · **LOINC:** 14646-4
 - **Standard unit:** mmol/L
-- **Results:** 32 from 2023-12-21 to 2026-09-08
+- **Results:** 33 from 2023-12-21 to 2026-12-18
 
 | Date | Result | Unit | Value (mmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -38,5 +38,6 @@
 | 2026-06-29 | 0.99 | mmol/L | 0.99 | >=1.55; <1.04 major risk factor for heart disease in adults |  | Ramus | [2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus](../../records/2026-06-29_Labs_General-CRP-IL6-CovidAb-Antiphospholipid_Ramus.md) |
 | 2026-07-22 | 1.06 | mmol/L | 1.06 | Recommended: above 1.0 |  | Diagnostyka | [2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka](../../records/2026-07-22_Labs_General-Insulin-Thyroid-Cortisol-CRP_Diagnostyka.md) |
 | 2026-09-08 | 45 | mg/dL | 1.164 | > 40 |  | Eurofins | [2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins](../../records/2026-09-08_Labs_General-Insulin-HbA1c-Thyroid-CRP_Eurofins.md) |
+| 2026-12-18 | 1.02 | mmol/L | 1.02 | >0.99 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

@@ -1,6 +1,6 @@
 # Long COVID patient records
 
-> One patient's medical records (202 documents, 5105 results excluding reprints and invalid results (6047 as printed), 2020-12-23 to 2026-11-19), released as English text for long COVID research. Long COVID began in early 2024, after a December 2023 SARS-CoV-2 infection; records from 2020 to 2023 are prior history. Identifiers and clinicians' names removed.
+> One patient's medical records (208 documents, 5208 results excluding reprints and invalid results (6150 as printed), 2020-12-23 to 2026-12-18), released as English text for long COVID research. Long COVID began in early 2024, after a December 2023 SARS-CoV-2 infection; records from 2020 to 2023 are prior history. Identifiers and clinicians' names removed.
 
 ## Files
 
@@ -23,6 +23,8 @@
 ## Documents
 
 - 2020-12-23 · Clinical-ER · Emergency department visit: atypical chest pain · `records/2020-12-23_Clinical-ER_ChestPain_LaFe_EN.md`
+- 2021-08-30 · Cardio-Stress · Treadmill exercise stress test (Bruce protocol) · `records/2021-08-30_Cardio-Stress_Bruce_Cardiavant.md`
+- 2022-05-09 · Imaging-CT · Coronary CT angiography with coronary calcium score · `records/2022-05-09_Imaging-CT_CoronaryAngio-CAC_Ascires.md`
 - 2023-07-09 · Labs · Emergency department labs: blood count, chemistry, coagulation, troponin, CRP, urinalysis · `records/2023-07-09_Labs_CBC-Chem-CRP-Troponin-Urine_Vithas.md`
 - 2023-12-21 · Labs · General blood panel, viral serology, autoimmunity and serum protein electrophoresis · `records/2023-12-21_Labs_General-ViralSero-Autoimmune-SPEP_Sanitas.md`
 - 2023-12-25 · Clinical-ER · Emergency department visit: chest pain / epigastric pain · `records/2023-12-25_Clinical-ER_ChestPain_Vithas.md`
@@ -224,3 +226,7 @@
 - 2026-11-10 · Labs · SARS-CoV-2 spike RBD IgG antibodies · `records/2026-11-10_Labs_CovidAb_Eurofins.md`
 - 2026-11-18 · Labs · CBC, ferritin, HHV-6 and HHV-7 serology, COVID-19 antibodies and CRP · `records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md`
 - 2026-11-19 · Labs · Blood count, coagulation, liver tests, CRP and thyroid profile · `records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md`
+- 2026-12-05 · Labs · CBC with differential, HbA1c, electrolytes, creatinine and hs-CRP · `records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md`
+- 2026-12-07 · Imaging-XR · Chest X-ray · `records/2026-12-07_Imaging-XR_Chest_CanadaHosp.md`
+- 2026-12-07 · Labs · Emergency labs: CBC with differential, chemistry panel, high-sensitivity troponin I, INR · `records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md`
+- 2026-12-18 · Labs · CBC with differential, ferritin, vitamin B12, HbA1c, chemistry, liver tests, lipids, TSH and urinalysis · `records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md`

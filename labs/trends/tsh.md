@@ -2,7 +2,7 @@
 
 - **analyte_id:** `tsh` · **category:** Thyroid · **LOINC:** 3016-3
 - **Standard unit:** mIU/L
-- **Results:** 36 from 2023-12-27 to 2026-11-19
+- **Results:** 37 from 2023-12-27 to 2026-12-18
 
 | Date | Result | Unit | Value (mIU/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -42,5 +42,6 @@
 | 2026-10-23 | 2.74 | µIU/mL | 2.74 | 0.35 - 4.94 |  | Eurofins | [2026-10-23_Labs_Thyroid_Eurofins](../../records/2026-10-23_Labs_Thyroid_Eurofins.md) |
 | 2026-11-02 | 2.75 | µIU/mL | 2.75 | 0.35 - 4.94 |  | Eurofins | [2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins](../../records/2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins.md) |
 | 2026-11-19 | 1.74 | µIU/mL | 1.74 | 0.35 - 4.94 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-18 | 2.34 | mU/L | 2.34 | 0.30-5.50 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

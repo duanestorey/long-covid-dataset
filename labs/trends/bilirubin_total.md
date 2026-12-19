@@ -2,7 +2,7 @@
 
 - **analyte_id:** `bilirubin_total` · **category:** Liver · **LOINC:** 14631-6
 - **Standard unit:** µmol/L
-- **Results:** 32 from 2024-01-01 to 2026-11-19
+- **Results:** 33 from 2024-01-01 to 2026-12-18
 
 | Date | Result | Unit | Value (µmol/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -38,5 +38,6 @@
 | 2026-10-13 | 0.30 | mg/dL | 5.13 | 0.20 - 1.20 |  | Teletest | [2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest](../../records/2026-10-13_Labs_Chem-Liver-Iron-VitD_Teletest.md) |
 | 2026-11-02 | 0.42 | mg/dL | 7.182 | 0.3 - 1.2 |  | Eurofins | [2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins](../../records/2026-11-02_Labs_CBC-Liver-Thyroid-CRP-CovidAb_Eurofins.md) |
 | 2026-11-19 | 0.43 | mg/dL | 7.353 | 0.3 - 1.2 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-18 | 7 | µmol/L | 7 | 2-17 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

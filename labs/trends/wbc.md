@@ -2,7 +2,7 @@
 
 - **analyte_id:** `wbc` · **category:** Complete blood count · **LOINC:** 26464-8
 - **Standard unit:** 10^9/L
-- **Results:** 93 from 2020-12-23 to 2026-11-19
+- **Results:** 96 from 2020-12-23 to 2026-12-18
 
 | Date | Result | Unit | Value (10^9/L) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -99,5 +99,8 @@
 | 2026-11-10 | 7.81 | 10^3/µL | 7.81 | 4.00 - 11.00 |  | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 7.98 | 10^3/µL | 7.98 | 3.70/12.00 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 7.41 | 10^3/µL | 7.41 | 4.00 - 11.00 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 8.9 | 10^9/L | 8.9 | 4.0-10.0 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 11.4 | 10^9/L | 11.4 | 4.0-11.0 | H | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 8.9 | 10^9/L | 8.9 | 4.0-11.0 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report

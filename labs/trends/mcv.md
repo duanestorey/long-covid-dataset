@@ -2,7 +2,7 @@
 
 - **analyte_id:** `mcv` · **category:** Complete blood count · **LOINC:** 787-2
 - **Standard unit:** fL
-- **Results:** 88 from 2020-12-23 to 2026-11-19
+- **Results:** 91 from 2020-12-23 to 2026-12-18
 
 | Date | Result | Unit | Value (fL) | Reference range | Flag | Lab | Source |
 |---|---|---|---|---|---|---|---|
@@ -94,5 +94,8 @@
 | 2026-11-10 | 87.0 | fL | 87 | 80 - 100 |  | Eurofins | [2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins](../../records/2026-11-10_Labs_CBC-Iron-VitD-CRP_Eurofins.md) |
 | 2026-11-18 | 89.1 | fL | 89.1 | 78.9/101.0 |  | Teletest | [2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest](../../records/2026-11-18_Labs_CBC-CRP-CovidAb-HHV6-HHV7_Teletest.md) |
 | 2026-11-19 | 87.3 | fL | 87.3 | 80 - 100 |  | Eurofins | [2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins](../../records/2026-11-19_Labs_CBC-Liver-Thyroid-Coag-CRP_Eurofins.md) |
+| 2026-12-05 | 88 | fL | 88 | 82-98 |  | LifeLabs | [2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs](../../records/2026-12-05_Labs_CBC-HbA1c-Chem-CRP_LifeLabs.md) |
+| 2026-12-07 | 85 | fL | 85 | 80-100 |  | CanadaHosp | [2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp](../../records/2026-12-07_Labs_CBC-Chem-Coag-Troponin_CanadaHosp.md) |
+| 2026-12-18 | 86 | fL | 86 | 80-100 |  | CanadaHosp | [2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp](../../records/2026-12-18_Labs_CBC-Ferritin-B12-Lipids-Liver_CanadaHosp.md) |
 
 ‡ value re-printed in a later report (no original report in the set for that date) · † lab reports a method change · *prelim* preliminary report
